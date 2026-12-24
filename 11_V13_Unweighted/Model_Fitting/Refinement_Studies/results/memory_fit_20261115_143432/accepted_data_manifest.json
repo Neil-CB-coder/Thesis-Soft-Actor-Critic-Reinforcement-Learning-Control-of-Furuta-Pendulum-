@@ -1,0 +1,199 @@
+{
+  "status": "development data only; reserved validation_v2 remains unrun",
+  "accepted": [
+    {
+      "role": "passive_damping_verification",
+      "used_in_numerical_fit": false,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Passive_Damping\\Side_A\\passive_side_a_20261112_151022\\trial.csv",
+      "sha256": "13969590ae9c591c8663f6a0488fc813e8214a46e7d6b6af4f4c447d27d85d14"
+    },
+    {
+      "role": "passive_damping_verification",
+      "used_in_numerical_fit": false,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Passive_Damping\\Side_A\\passive_side_a_20261112_151145\\trial.csv",
+      "sha256": "e81b5b1a771a3329adfd020bc5df971ff6a45ba6add03592cf0961bbeb39df3e"
+    },
+    {
+      "role": "passive_damping_verification",
+      "used_in_numerical_fit": false,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Passive_Damping\\Side_A\\passive_side_a_20261113_114829\\trial.csv",
+      "sha256": "4cb6c122b9f62251f3765262848e42c0a514b8a0a9271cb7f2e17762b739c1da"
+    },
+    {
+      "role": "passive_damping_verification",
+      "used_in_numerical_fit": false,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Passive_Damping\\Side_B\\passive_side_b_20261113_115300\\trial.csv",
+      "sha256": "9ac80245cdb588751164f796ac6f15e21d2b777d0f1cd2d12e673bd336897a4c"
+    },
+    {
+      "role": "passive_damping_verification",
+      "used_in_numerical_fit": false,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Passive_Damping\\Side_B\\passive_side_b_20261113_115325\\trial.csv",
+      "sha256": "365844c202b4aa3548baf9c49b8e98402841422060d39e6b30bbc8c4b0f0645c"
+    },
+    {
+      "role": "passive_damping_verification",
+      "used_in_numerical_fit": false,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Passive_Damping\\Side_B\\passive_side_b_20261113_115349\\trial.csv",
+      "sha256": "c43c752cf011e2120460b6d50bafe8cf62ad1a942ae12711252fe77fc1dc7a4a"
+    },
+    {
+      "role": "legacy_powered_verification",
+      "used_in_numerical_fit": false,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\p80\\p80_20261113_133306\\trial.csv",
+      "sha256": "638c8d36f71894643fe6c4677f0707210b3a00cff4e69b95756d9de1f1b0b5a3"
+    },
+    {
+      "role": "legacy_powered_verification",
+      "used_in_numerical_fit": false,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\p80\\p80_20261113_133450\\trial.csv",
+      "sha256": "30515e6eda868317caf0d25cb4f0d7c67d7d6e35e5436ebf2a7554b3821db34f"
+    },
+    {
+      "role": "legacy_powered_verification",
+      "used_in_numerical_fit": false,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\n80\\n80_20261113_133330\\trial.csv",
+      "sha256": "d5c4dc9243622ff778828c03346410e8fd2bdfa1735efcb91833030d46af1755"
+    },
+    {
+      "role": "legacy_powered_verification",
+      "used_in_numerical_fit": false,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\n80\\n80_20261113_133515\\trial.csv",
+      "sha256": "ac70e64421b1d45806d7995530ef582b762169fbb429efa984dc3eb411aefc55"
+    },
+    {
+      "role": "legacy_powered_verification",
+      "used_in_numerical_fit": false,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\p100\\p100_20261113_133354\\trial.csv",
+      "sha256": "5710e519924c279b1c9111b0d450cbf53e479c551f242cd5e07346827d393b24"
+    },
+    {
+      "role": "legacy_powered_verification",
+      "used_in_numerical_fit": false,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\p100\\p100_20261113_133540\\trial.csv",
+      "sha256": "2fe6b7cde4c2f177bbb7a5865698d55e87ee53c6d4080e2b0e69799881cd0df6"
+    },
+    {
+      "role": "legacy_powered_verification",
+      "used_in_numerical_fit": false,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\n100\\n100_20261113_133417\\trial.csv",
+      "sha256": "1de18e1c10e38f7bfcf67bd640cd3533d304db5ea6b79df7e566361e9765fce7"
+    },
+    {
+      "role": "legacy_powered_verification",
+      "used_in_numerical_fit": false,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\n100\\n100_20261113_133601\\trial.csv",
+      "sha256": "84c5735288a912b970fa7419216fd4e400d9c4180551160ba4480c584ead1c1c"
+    },
+    {
+      "role": "legacy_powered_verification",
+      "used_in_numerical_fit": false,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Delay_Calibration\\delay_short\\delay_short_20261113_135538\\trial.csv",
+      "sha256": "e1eebde8fd08d6ffc448c4a81f34a80162fbca8a9cb136fe17cde919a3bc4be6"
+    },
+    {
+      "role": "legacy_powered_verification",
+      "used_in_numerical_fit": false,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Delay_Calibration\\delay_reference\\delay_reference_20261113_135617\\trial.csv",
+      "sha256": "3c4167671246d92ad46c8aafdef36345ef5d11629a40aaa36a68be2cf5c0faca"
+    },
+    {
+      "role": "legacy_powered_verification",
+      "used_in_numerical_fit": false,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Delay_Calibration\\delay_long\\delay_long_20261113_135711\\trial.csv",
+      "sha256": "040d344879f7751ad89c712e415bc067751fa68273a593979cdeeb8663428f6f"
+    },
+    {
+      "role": "actuator_memory_identification",
+      "used_in_numerical_fit": true,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hysteresis_Identification\\Hardware_Logs\\coast_pos_20261115_134208\\trial.csv",
+      "sha256": "eae40394fe4e5e6d5eb524a4f0acf7deebf3265b230212046db641cf2344dd04"
+    },
+    {
+      "role": "actuator_memory_identification",
+      "used_in_numerical_fit": true,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hysteresis_Identification\\Hardware_Logs\\coast_pos_20261115_134852\\trial.csv",
+      "sha256": "e7595998bb276c90619009476e748d70152d0812ebc5235cddb27dfabf0b3e56"
+    },
+    {
+      "role": "actuator_memory_identification",
+      "used_in_numerical_fit": true,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hysteresis_Identification\\Hardware_Logs\\coast_neg_20261115_135209\\trial.csv",
+      "sha256": "57ecbe31c3d1bd99faccaac5e6bba3f96d90c7f94cbff5863ec962ba1146d8fa"
+    },
+    {
+      "role": "actuator_memory_identification",
+      "used_in_numerical_fit": true,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hysteresis_Identification\\Hardware_Logs\\coast_neg_20261115_135617\\trial.csv",
+      "sha256": "c33e0953c4b73540ac027b57910d209a6dc79dd89254a513b234bea178bf699a"
+    },
+    {
+      "role": "actuator_memory_identification",
+      "used_in_numerical_fit": true,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hysteresis_Identification\\Hardware_Logs\\memory_pos_20261115_135845\\trial.csv",
+      "sha256": "30a8f7da45e68bf1b96cd4f78230cc926583f81f8bb63edf9a3ae43f84a4dae1"
+    },
+    {
+      "role": "actuator_memory_identification",
+      "used_in_numerical_fit": true,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hysteresis_Identification\\Hardware_Logs\\memory_pos_20261115_140035\\trial.csv",
+      "sha256": "49c87a77500e607c578cac26aa2776784315ce29c1629b55647e84714b3830d4"
+    },
+    {
+      "role": "actuator_memory_identification",
+      "used_in_numerical_fit": true,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hysteresis_Identification\\Hardware_Logs\\memory_neg_20261115_140245\\trial.csv",
+      "sha256": "cda62bb5af6c11134567baea9b6cb59465498c5bc5b7c584b2c4a9fd584bb5d2"
+    },
+    {
+      "role": "actuator_memory_identification",
+      "used_in_numerical_fit": true,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hysteresis_Identification\\Hardware_Logs\\memory_neg_20261115_140608\\trial.csv",
+      "sha256": "7d6602d2a5301c0d3f6ac06a69572ffab7914db7d6e08171dafb3b5cc440b3ad"
+    },
+    {
+      "role": "actuator_memory_identification",
+      "used_in_numerical_fit": true,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hysteresis_Identification\\Hardware_Logs\\breakaway_pos_20261115_141538\\trial.csv",
+      "sha256": "e250d93c5c4da70d4b5b391905c18919c62b7941726aa04f2c84af6f47fa296c"
+    },
+    {
+      "role": "actuator_memory_identification",
+      "used_in_numerical_fit": true,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hysteresis_Identification\\Hardware_Logs\\breakaway_pos_20261115_142146\\trial.csv",
+      "sha256": "da48d7c147aacf555db06c309adb281e06705792d371881676534ea3daffdef0"
+    },
+    {
+      "role": "actuator_memory_identification",
+      "used_in_numerical_fit": true,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hysteresis_Identification\\Hardware_Logs\\breakaway_neg_20261115_142249\\trial.csv",
+      "sha256": "3005f4810ae1cd13aa955577104de6c8425d06998854ffeff70d492a5dd0f6b8"
+    },
+    {
+      "role": "actuator_memory_identification",
+      "used_in_numerical_fit": true,
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hysteresis_Identification\\Hardware_Logs\\breakaway_neg_20261115_142315\\trial.csv",
+      "sha256": "d855be4043c13c06ac114ca7e5680df9b7ab368079652da0fd41dc4fcd1990cd"
+    }
+  ],
+  "excluded_from_numerical_fit": [
+    {
+      "role": "previous_failed_validation",
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Validation\\validation_20261115_121917\\trial.csv",
+      "sha256": "b2c7ac4a2f72515694d3e95371471e531bd4f40475ba3f00c90d5acaf4861acc",
+      "reason": "influenced structure choice but cannot validate this revision"
+    },
+    {
+      "role": "previous_failed_validation_metadata",
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Validation\\validation_20261115_121917\\metadata.json",
+      "sha256": "6a1f0f657ef6c92cb2479b44dfb3dce564b3e04618d1fe1e4268aff117d6ad6d",
+      "reason": "provenance only"
+    }
+  ],
+  "reserved_validation_v2": {
+    "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v13_model_refinement\\reserved_validation_v2.json",
+    "sha256": "33ae8970b856d3eea729d6c01b05287a78326be1b81955680a3b147ef079c0b7",
+    "used_in_fit": false,
+    "run_allowed": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "format": "furuta_v11_delay_aware_deterministic_actor_numpy_v1",
+  "checkpoint_step": 240000,
+  "state_order": [
+    "theta_over_limit",
+    "sin_alpha",
+    "cos_alpha",
+    "theta_dot_over_scale",
+    "alpha_dot_over_scale",
+    "pending_command_1",
+    "pending_command_2"
+  ],
+  "theta_limit_deg": 155.0,
+  "observation_theta_scale_deg": 155.0,
+  "theta_velocity_scale_deg_s": 400.0,
+  "alpha_velocity_scale_deg_s": 800.0,
+  "nominal_command_delay_steps": 2,
+  "command_queue_observation_steps": 2,
+  "theta_guard_deg": 130.0
+}

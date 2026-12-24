@@ -1,0 +1,7 @@
+{
+  "source_checkpoint": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v18_observation_aware\\training_runs\\v20_delay_centered_hard_extended_20261121\\best_observed_ratio_160.pt",
+  "separate_from_initialized_actor": true,
+  "upright_weight": 10.0,
+  "swing_weight": 200.0,
+  "upright_angle_deg": 30.0
+}

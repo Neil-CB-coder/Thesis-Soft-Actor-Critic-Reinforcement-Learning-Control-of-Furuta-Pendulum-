@@ -1,0 +1,13 @@
+{
+  "status": "RESERVED_UNSEEN_DO_NOT_RUN_UNTIL_REFINED_MODEL_IS_FROZEN",
+  "profile_name": "validation_v2_reserved",
+  "duration_s": 6.5,
+  "software_theta_limit_deg": 30.0,
+  "segments": [
+    [0.75, 0.93, 85],
+    [1.60, 1.75, -95],
+    [2.55, 2.80, 65],
+    [3.65, 3.85, -60]
+  ],
+  "rule": "Do not collect or inspect this profile until the revised candidate and all fitting decisions are frozen."
+}

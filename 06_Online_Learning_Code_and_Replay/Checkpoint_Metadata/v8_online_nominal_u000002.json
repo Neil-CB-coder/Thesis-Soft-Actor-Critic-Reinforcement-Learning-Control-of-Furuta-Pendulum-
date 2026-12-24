@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "source_checkpoint": "checkpoints\\v8_online_nominal_u000001.pt",
+  "source_checkpoint_sha256": "833788DDB592F92E6492B07298A7C55C936FB6E849E1FE2A6D716063A2151030",
+  "updates_executed": 1,
+  "saved": true,
+  "batch_size": 256,
+  "learning_rate_scale": 0.1,
+  "effective_learning_rates": {
+    "actor": 2.9999999999999997e-05,
+    "critic_1": 2.9999999999999997e-05,
+    "critic_2": 2.9999999999999997e-05,
+    "alpha": 2.9999999999999997e-05
+  },
+  "simulation_replay_count": 90000,
+  "condition_counts": {
+    "nominal_no_payload": 7500
+  },
+  "newly_imported_hardware_datasets": [
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\datasets\\nominal_u000001_ep01.npz",
+      "sha256": "2D74DE155B1D5E0103BAE1ED63A4D0AF17D2496C92864F0D486B36AF09C4AFD8",
+      "transition_count": 997,
+      "condition_counts": {
+        "nominal_no_payload": 997
+      }
+    },
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\datasets\\nominal_u000001_ep02.npz",
+      "sha256": "2A9D760BAA5163AD3C8A61E6818749DE9471C8D536B0D757FAEAC5B25F78A16D",
+      "transition_count": 997,
+      "condition_counts": {
+        "nominal_no_payload": 997
+      }
+    },
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\datasets\\nominal_u000001_ep03.npz",
+      "sha256": "3234E123F70C14C12B54591AA2818E31624C9A47C3371047DD944BC118DCE4CB",
+      "transition_count": 997,
+      "condition_counts": {
+        "nominal_no_payload": 997
+      }
+    },
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\datasets\\nominal_u000001_ep04.npz",
+      "sha256": "B3911383C42D03818CC1481C10E80FDFBFCECB3A1141CF4248CF272DE6BE34F5",
+      "transition_count": 997,
+      "condition_counts": {
+        "nominal_no_payload": 997
+      }
+    },
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\datasets\\nominal_u000001_ep05.npz",
+      "sha256": "3EE53BE21780B0E9B6467BEA3D864DED56E2994B0726D9B16F380A04F8E3761D",
+      "transition_count": 997,
+      "condition_counts": {
+        "nominal_no_payload": 997
+      }
+    }
+  ],
+  "hardware_transition_count": 8148,
+  "validation_state_count": 256,
+  "deterministic_action_change_mean": 0.0007550200680270791,
+  "deterministic_action_change_max": 0.0039808484725654125,
+  "latest_losses": {
+    "critic_1_loss": 14536.5634765625,
+    "critic_2_loss": 10909.666015625,
+    "actor_loss": -1745.381591796875,
+    "alpha_loss": 0.07950304448604584,
+    "alpha": 0.9446223974227905
+  },
+  "output": "checkpoints\\v8_online_nominal_u000002.pt",
+  "output_sha256": "FB59EA21776A87C6C1C67AF83B493F141362E132BA0C67038757C16C1BCDF989"
+}

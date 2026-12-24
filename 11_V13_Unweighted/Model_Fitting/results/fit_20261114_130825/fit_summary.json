@@ -1,0 +1,26 @@
+{
+  "selected_delay_steps": 2,
+  "selected_cost": 0.694185348533191,
+  "parameters": {
+    "K_tau_positive": 0.15364659124476546,
+    "K_tau_negative": 0.19722917600395481,
+    "b_theta": 0.022853323150611938,
+    "b_alpha": 0.001627798781208244,
+    "positive_deadzone_pwm": 59.02695134756734,
+    "negative_deadzone_pwm": 65.36912751677846,
+    "theta_stiffness": 0.0014837237037409717,
+    "theta_frictionloss": 0.00015568732760551173
+  },
+  "mean_powered_rmse": {
+    "theta_rmse_deg": 1.543274752761105,
+    "alpha_rmse_deg": 3.601798139433562,
+    "theta_dot_rmse_deg_s": 7.547678687228171,
+    "alpha_dot_rmse_deg_s": 23.01472673843267
+  },
+  "mean_passive_rmse": {
+    "theta_rmse_deg": 0.59335208518403,
+    "alpha_rmse_deg": 2.7827627178887444,
+    "theta_dot_rmse_deg_s": 3.6373295861292774,
+    "alpha_dot_rmse_deg_s": 10.922409894255674
+  }
+}

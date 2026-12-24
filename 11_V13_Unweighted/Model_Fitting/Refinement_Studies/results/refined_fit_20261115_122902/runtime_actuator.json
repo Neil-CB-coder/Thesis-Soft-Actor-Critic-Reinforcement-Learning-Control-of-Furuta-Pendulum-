@@ -1,0 +1,10 @@
+{
+  "implementation_required": true,
+  "theta_friction_switch": {
+    "powered_when": "absolute mapped action > 0",
+    "powered_frictionloss": 2.1903739191472572e-05,
+    "idle_frictionloss": 0.0001318951967532632
+  },
+  "alpha_frictionloss": 0.0008706952233243643,
+  "warning": "candidate.xml stores idle theta friction. The MuJoCo environment must switch to powered friction while a nonzero mapped action is applied."
+}

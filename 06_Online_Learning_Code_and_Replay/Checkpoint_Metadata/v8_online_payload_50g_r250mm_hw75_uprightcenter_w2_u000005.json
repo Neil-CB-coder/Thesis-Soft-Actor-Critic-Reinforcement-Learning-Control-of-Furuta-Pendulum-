@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "source_checkpoint": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\checkpoints\\v8_online_payload_50g_r250mm_hw75_u000005.pt",
+  "source_checkpoint_sha256": "828EDC3E4CB0FB57FC141F12E09BC591725B8AF04FBF65428C7E2676EB7F2FD7",
+  "hardware_reward_override": {
+    "format": "furuta_v8_hardware_reward_override_v1",
+    "theta_observation_normalization_deg": 155.0,
+    "theta_guard_deg": 130.0,
+    "theta_guard_limit_deg": 155.0,
+    "theta_guard_penalty_weight": 3.0,
+    "terminal_penalty": 750.0,
+    "upright_theta_center_weight": 2.0,
+    "upright_theta_center_sigma_deg": 20.0,
+    "upright_theta_center_limit_deg": 100.0,
+    "scope": "hardware replay conditions only; simulation replay unchanged"
+  },
+  "conditions": {
+    "nominal_no_payload": {
+      "transition_count": 7500,
+      "terminal_count": 8,
+      "guard_affected_count": 0,
+      "upright_center_affected_count": 6737,
+      "upright_center_component_mean": -0.0918405614285551,
+      "upright_center_component_min": -2.3765469282691662,
+      "old_reward_mean": 1.6687385056919728,
+      "new_reward_mean": 1.576897943310068,
+      "reward_change_mean": -0.09184056238190491,
+      "reward_change_min": -2.376516560658388,
+      "reward_change_max": 1.1521880294296238e-07
+    },
+    "payload_50g_r250mm": {
+      "transition_count": 1941,
+      "terminal_count": 14,
+      "guard_affected_count": 0,
+      "upright_center_affected_count": 899,
+      "upright_center_component_mean": -0.019436349043650974,
+      "upright_center_component_min": -1.0128178452381593,
+      "old_reward_mean": -4.9508021749701925,
+      "new_reward_mean": -4.970238484703355,
+      "reward_change_mean": -0.019436309733161534,
+      "reward_change_min": -1.0128178286972767,
+      "reward_change_max": 2.6142409069507266e-05
+    }
+  },
+  "output": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\checkpoints\\v8_online_payload_50g_r250mm_hw75_uprightcenter_w2_u000005.pt",
+  "output_sha256": "7ADFCEB1EEAAACBD73783C95169C26532B3BACED987610D17B81E8E28732994A"
+}

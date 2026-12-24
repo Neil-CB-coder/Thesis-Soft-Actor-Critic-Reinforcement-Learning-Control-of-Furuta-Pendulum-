@@ -1,0 +1,57 @@
+{
+  "source_csv": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\04_Hardware_Logs\\V17\\hardware_logs\\commissioning_20261116_144025.csv",
+  "samples": 177,
+  "best_lag_samples": 1,
+  "best_lag_ms_from_device_period": 10.004,
+  "device_period_ms_median": 10.004,
+  "device_period_ms_min": 10.0,
+  "device_period_ms_max": 10.008,
+  "host_receive_period_ms_median": 10.002017499971316,
+  "host_receive_period_ms_p95": 10.585994000024357,
+  "sequence_increment_one_pct": 100.0,
+  "lag_comparison": [
+    {
+      "lag_samples": 0,
+      "comparison_count": 177,
+      "exact_match_pct": 36.15819209039548,
+      "mean_absolute_pwm_error": 28.6045197740113,
+      "max_absolute_pwm_error": 510
+    },
+    {
+      "lag_samples": 1,
+      "comparison_count": 176,
+      "exact_match_pct": 100.0,
+      "mean_absolute_pwm_error": 0.0,
+      "max_absolute_pwm_error": 0
+    },
+    {
+      "lag_samples": 2,
+      "comparison_count": 175,
+      "exact_match_pct": 36.57142857142857,
+      "mean_absolute_pwm_error": 24.748571428571427,
+      "max_absolute_pwm_error": 510
+    },
+    {
+      "lag_samples": 3,
+      "comparison_count": 174,
+      "exact_match_pct": 32.758620689655174,
+      "mean_absolute_pwm_error": 47.81609195402299,
+      "max_absolute_pwm_error": 510
+    },
+    {
+      "lag_samples": 4,
+      "comparison_count": 173,
+      "exact_match_pct": 28.32369942196532,
+      "mean_absolute_pwm_error": 70.73410404624278,
+      "max_absolute_pwm_error": 510
+    },
+    {
+      "lag_samples": 5,
+      "comparison_count": 172,
+      "exact_match_pct": 25.0,
+      "mean_absolute_pwm_error": 92.6046511627907,
+      "max_absolute_pwm_error": 510
+    }
+  ],
+  "interpretation": "A best lag of 1 means the command computed from sample k is reported as applied in telemetry sample k+1."
+}

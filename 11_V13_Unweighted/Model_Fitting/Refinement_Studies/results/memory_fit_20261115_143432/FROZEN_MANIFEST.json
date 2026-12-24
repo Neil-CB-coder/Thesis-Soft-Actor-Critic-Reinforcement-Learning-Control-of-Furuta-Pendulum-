@@ -1,0 +1,19 @@
+{
+  "candidate": "memory_fit_20261115_143432",
+  "status": "FROZEN FOR RESERVED V2 HARDWARE VALIDATION",
+  "frozen_local_time": "2026-11-15T14:38:53+08:00",
+  "artifacts": {
+    "candidate.xml": "AB82A1AC4DD4067F9C52938A142C75D9068BF53E894BF73DB417B22C648E8036",
+    "parameters.json": "179AF5EEB3E1EBB880F6FFF3E4F15C50531EDA4129F98C4B255A9117B57FC1B6",
+    "runtime_actuator.json": "1AFED583727B3DDD852F0ABCEEF890BF79594E3DBB01EB89ED105AB953FF0795",
+    "fit_summary.json": "15E0FE401E7782885E37D464EB145FF7D6420BFF8849569EB7E60FAEF26F7576",
+    "accepted_data_manifest.json": "675A980F4185BC2A71B687F7D0C969BD22D76AB610693074DE0526B907E6186D",
+    "reserved_validation_v2.json": "33AE8970B856D3EEA729D6C01B05287A78326BE1B81955680A3B147EF079C0B7"
+  },
+  "rules": [
+    "Do not modify the frozen artifacts before validation.",
+    "Run the reserved V2 hardware profile once.",
+    "Do not use the V2 record for refitting this candidate.",
+    "Document a separate accept or reject decision after waveform review."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "logged_15hz": {
+    "mean_abs_action": 0.7911165367081332,
+    "sign_changes": 81
+  },
+  "replayed_2hz": {
+    "mean_abs_action": 0.7329419053633485,
+    "sign_changes": 53,
+    "action_rmse_vs_logged": 0.6917983646371949,
+    "max_abs_theta_dot_deg_s": 318.5435780450111,
+    "max_abs_alpha_dot_deg_s": 566.2983203489389
+  },
+  "replayed_3hz": {
+    "mean_abs_action": 0.750305192704945,
+    "sign_changes": 55,
+    "action_rmse_vs_logged": 0.6181200095112848,
+    "max_abs_theta_dot_deg_s": 371.63763782554315,
+    "max_abs_alpha_dot_deg_s": 588.6326255150316
+  },
+  "replayed_5hz": {
+    "mean_abs_action": 0.7652564604998914,
+    "sign_changes": 65,
+    "action_rmse_vs_logged": 0.47368811213514506,
+    "max_abs_theta_dot_deg_s": 410.01569937992946,
+    "max_abs_alpha_dot_deg_s": 630.046537607147
+  },
+  "replayed_8hz": {
+    "mean_abs_action": 0.7775116261458934,
+    "sign_changes": 75,
+    "action_rmse_vs_logged": 0.3234094710211589,
+    "max_abs_theta_dot_deg_s": 424.5363771993716,
+    "max_abs_alpha_dot_deg_s": 654.9945295133982
+  },
+  "replayed_10hz": {
+    "mean_abs_action": 0.7783951055909738,
+    "sign_changes": 79,
+    "action_rmse_vs_logged": 0.21948804599630464,
+    "max_abs_theta_dot_deg_s": 429.3182675261211,
+    "max_abs_alpha_dot_deg_s": 663.731751964874
+  },
+  "replayed_12hz": {
+    "mean_abs_action": 0.784481186609958,
+    "sign_changes": 79,
+    "action_rmse_vs_logged": 0.10640923320631257,
+    "max_abs_theta_dot_deg_s": 432.0482523208034,
+    "max_abs_alpha_dot_deg_s": 667.8025501267524
+  },
+  "replayed_15hz": {
+    "mean_abs_action": 0.7911165361386026,
+    "sign_changes": 81,
+    "action_rmse_vs_logged": 1.3117212556920678e-07,
+    "max_abs_theta_dot_deg_s": 434.38837096041965,
+    "max_abs_alpha_dot_deg_s": 670.5104777493481
+  },
+  "replayed_20hz": {
+    "mean_abs_action": 0.8031476075867662,
+    "sign_changes": 83,
+    "action_rmse_vs_logged": 0.13520770484827607,
+    "max_abs_theta_dot_deg_s": 436.3239567022056,
+    "max_abs_alpha_dot_deg_s": 672.3633694144343
+  }
+}

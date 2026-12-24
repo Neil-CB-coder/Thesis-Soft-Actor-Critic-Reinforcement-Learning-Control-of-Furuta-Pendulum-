@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "source_checkpoint": "checkpoints\\v8_online_payload_50g_r250mm_hw75_u000005.pt",
+  "source_checkpoint_sha256": "828EDC3E4CB0FB57FC141F12E09BC591725B8AF04FBF65428C7E2676EB7F2FD7",
+  "updates_executed": 0,
+  "update_mode": "full",
+  "saved": true,
+  "batch_size": 256,
+  "learning_rate_scale": 0.1,
+  "source_simulation_batch_fraction": 0.25,
+  "simulation_batch_fraction": 0.25,
+  "effective_learning_rates": {
+    "actor": 2.9999999999999997e-05,
+    "critic_1": 2.9999999999999997e-05,
+    "critic_2": 2.9999999999999997e-05,
+    "alpha": 2.9999999999999997e-05
+  },
+  "simulation_replay_count": 90000,
+  "condition_counts": {
+    "nominal_no_payload": 7500,
+    "payload_50g_r250mm": 3211
+  },
+  "priority_sampling": {
+    "condition": "payload_50g_r250mm",
+    "fraction": 0.5,
+    "upright_deg": 20.0,
+    "priority_pool_count": 125,
+    "condition_transition_count": 3211
+  },
+  "newly_imported_hardware_datasets": [
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\datasets\\payload_50g_r250mm_u000005_batch04.npz",
+      "sha256": "CDBDBDEA48C7B4AE47E237FEE2C8366C20DCF5024E75F7524350CE193C6EC580",
+      "transition_count": 649,
+      "condition_counts": {
+        "payload_50g_r250mm": 649
+      }
+    },
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\datasets\\payload_50g_r250mm_u000005_batch05.npz",
+      "sha256": "CF4F4D92AF61C9C9AE39BBE19A04093BF96C7D5045715C5A17322D2A5923C8B9",
+      "transition_count": 621,
+      "condition_counts": {
+        "payload_50g_r250mm": 621
+      }
+    }
+  ],
+  "hardware_transition_count": 15518,
+  "source_online_update_count": 5,
+  "source_critic_recalibration_update_count": 0,
+  "validation_state_count": 384,
+  "deterministic_action_change_mean": 0.0,
+  "deterministic_action_change_max": 0.0,
+  "latest_losses": null,
+  "output": "checkpoints\\v8_online_payload_50g_r250mm_hw75_batch05_u000005.pt",
+  "output_sha256": "D468705DC84EE75F3E2525371D32F05BFECB261D08F8D427F53A2D76A32886B2"
+}

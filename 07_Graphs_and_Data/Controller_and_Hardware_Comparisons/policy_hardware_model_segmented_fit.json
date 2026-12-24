@@ -1,0 +1,278 @@
+{
+  "window_duration_s": 0.2,
+  "window_stride_s": 0.1,
+  "fit_window_count": 46,
+  "holdout_window_count": 20,
+  "holdout_log": "commissioning_20261002_152615",
+  "model": "C:\\Users\\Neil Christian\\Desktop\\Furuta V8 Complete Package 2026-09-13\\models\\furuta_hardware_supported_v3.xml",
+  "baseline_window_errors": {
+    "0": {
+      "commissioning_20260930_110534": {
+        "windows": 8,
+        "theta_endpoint_rmse_deg": 5.137989905173111,
+        "alpha_endpoint_rmse_deg": 8.684722466343656
+      },
+      "commissioning_20260930_111747": {
+        "windows": 38,
+        "theta_endpoint_rmse_deg": 7.347310590988931,
+        "alpha_endpoint_rmse_deg": 14.803661536138899
+      },
+      "commissioning_20261002_152615": {
+        "windows": 20,
+        "theta_endpoint_rmse_deg": 15.186215568926903,
+        "alpha_endpoint_rmse_deg": 33.76085388962336
+      }
+    },
+    "1": {
+      "commissioning_20260930_110534": {
+        "windows": 8,
+        "theta_endpoint_rmse_deg": 6.624066016377139,
+        "alpha_endpoint_rmse_deg": 9.818044701967457
+      },
+      "commissioning_20260930_111747": {
+        "windows": 38,
+        "theta_endpoint_rmse_deg": 7.487068566129126,
+        "alpha_endpoint_rmse_deg": 14.916024569837557
+      },
+      "commissioning_20261002_152615": {
+        "windows": 20,
+        "theta_endpoint_rmse_deg": 15.494833532780783,
+        "alpha_endpoint_rmse_deg": 35.61840620571543
+      }
+    },
+    "2": {
+      "commissioning_20260930_110534": {
+        "windows": 8,
+        "theta_endpoint_rmse_deg": 8.30656868236604,
+        "alpha_endpoint_rmse_deg": 10.973945937951678
+      },
+      "commissioning_20260930_111747": {
+        "windows": 38,
+        "theta_endpoint_rmse_deg": 7.857037196329806,
+        "alpha_endpoint_rmse_deg": 15.225305277125484
+      },
+      "commissioning_20261002_152615": {
+        "windows": 20,
+        "theta_endpoint_rmse_deg": 16.040823647724167,
+        "alpha_endpoint_rmse_deg": 37.55064185630333
+      }
+    },
+    "3": {
+      "commissioning_20260930_110534": {
+        "windows": 8,
+        "theta_endpoint_rmse_deg": 10.029631763391642,
+        "alpha_endpoint_rmse_deg": 12.125797385605653
+      },
+      "commissioning_20260930_111747": {
+        "windows": 38,
+        "theta_endpoint_rmse_deg": 8.374601594647421,
+        "alpha_endpoint_rmse_deg": 15.737637021692917
+      },
+      "commissioning_20261002_152615": {
+        "windows": 20,
+        "theta_endpoint_rmse_deg": 16.865654402029747,
+        "alpha_endpoint_rmse_deg": 39.4515076112982
+      }
+    },
+    "4": {
+      "commissioning_20260930_110534": {
+        "windows": 8,
+        "theta_endpoint_rmse_deg": 11.768315874595409,
+        "alpha_endpoint_rmse_deg": 13.259186309927387
+      },
+      "commissioning_20260930_111747": {
+        "windows": 38,
+        "theta_endpoint_rmse_deg": 8.963186910756184,
+        "alpha_endpoint_rmse_deg": 16.367951214831642
+      },
+      "commissioning_20261002_152615": {
+        "windows": 20,
+        "theta_endpoint_rmse_deg": 17.856536839572417,
+        "alpha_endpoint_rmse_deg": 41.13955627089875
+      }
+    }
+  },
+  "candidate_fits": [
+    {
+      "delay_samples": 0,
+      "delay_ms": 0,
+      "cost": 65.21054889256514,
+      "success": true,
+      "at_bound": false,
+      "scales": {
+        "positive_motor_gear": 1.2932263820080303,
+        "negative_motor_gear": 1.1564344712524914,
+        "theta_damping": 1.1295281998613207,
+        "alpha_damping": 0.40524901346305403
+      },
+      "window_errors": {
+        "commissioning_20260930_110534": {
+          "windows": 8,
+          "theta_endpoint_rmse_deg": 4.094730300266185,
+          "alpha_endpoint_rmse_deg": 4.8750087999974445
+        },
+        "commissioning_20260930_111747": {
+          "windows": 38,
+          "theta_endpoint_rmse_deg": 6.184282631534165,
+          "alpha_endpoint_rmse_deg": 13.080874467140717
+        },
+        "commissioning_20261002_152615": {
+          "windows": 20,
+          "theta_endpoint_rmse_deg": 13.201810915230647,
+          "alpha_endpoint_rmse_deg": 17.863159050783796
+        }
+      }
+    },
+    {
+      "delay_samples": 1,
+      "delay_ms": 10,
+      "cost": 60.99301924951234,
+      "success": true,
+      "at_bound": false,
+      "scales": {
+        "positive_motor_gear": 1.4078815642095124,
+        "negative_motor_gear": 1.2587117802639567,
+        "theta_damping": 1.1662575888139162,
+        "alpha_damping": 0.3430827018446739
+      },
+      "window_errors": {
+        "commissioning_20260930_110534": {
+          "windows": 8,
+          "theta_endpoint_rmse_deg": 3.8571512921223365,
+          "alpha_endpoint_rmse_deg": 4.8738317146804535
+        },
+        "commissioning_20260930_111747": {
+          "windows": 38,
+          "theta_endpoint_rmse_deg": 5.9260346977042495,
+          "alpha_endpoint_rmse_deg": 12.76773007698459
+        },
+        "commissioning_20261002_152615": {
+          "windows": 20,
+          "theta_endpoint_rmse_deg": 12.227733139872889,
+          "alpha_endpoint_rmse_deg": 16.68764989716273
+        }
+      }
+    },
+    {
+      "delay_samples": 2,
+      "delay_ms": 20,
+      "cost": 59.40378177767258,
+      "success": true,
+      "at_bound": false,
+      "scales": {
+        "positive_motor_gear": 1.5264499650113021,
+        "negative_motor_gear": 1.3515149795427592,
+        "theta_damping": 1.185743308352375,
+        "alpha_damping": 0.2819419407878319
+      },
+      "window_errors": {
+        "commissioning_20260930_110534": {
+          "windows": 8,
+          "theta_endpoint_rmse_deg": 3.653007525078644,
+          "alpha_endpoint_rmse_deg": 4.852359762545867
+        },
+        "commissioning_20260930_111747": {
+          "windows": 38,
+          "theta_endpoint_rmse_deg": 5.856013755868089,
+          "alpha_endpoint_rmse_deg": 12.620836974448299
+        },
+        "commissioning_20261002_152615": {
+          "windows": 20,
+          "theta_endpoint_rmse_deg": 11.59276662851928,
+          "alpha_endpoint_rmse_deg": 16.21850130474936
+        }
+      }
+    },
+    {
+      "delay_samples": 3,
+      "delay_ms": 30,
+      "cost": 62.28546067251629,
+      "success": true,
+      "at_bound": false,
+      "scales": {
+        "positive_motor_gear": 1.6660006801832714,
+        "negative_motor_gear": 1.4625192291023235,
+        "theta_damping": 1.2165956906841269,
+        "alpha_damping": 0.24421663136924512
+      },
+      "window_errors": {
+        "commissioning_20260930_110534": {
+          "windows": 8,
+          "theta_endpoint_rmse_deg": 3.6706362682627427,
+          "alpha_endpoint_rmse_deg": 4.8866941914315065
+        },
+        "commissioning_20260930_111747": {
+          "windows": 38,
+          "theta_endpoint_rmse_deg": 6.035260064292658,
+          "alpha_endpoint_rmse_deg": 12.874287204857696
+        },
+        "commissioning_20261002_152615": {
+          "windows": 20,
+          "theta_endpoint_rmse_deg": 11.161016606174494,
+          "alpha_endpoint_rmse_deg": 16.99861681060242
+        }
+      }
+    },
+    {
+      "delay_samples": 4,
+      "delay_ms": 40,
+      "cost": 69.96493640216136,
+      "success": true,
+      "at_bound": false,
+      "scales": {
+        "positive_motor_gear": 1.7923297056240206,
+        "negative_motor_gear": 1.5567401897258835,
+        "theta_damping": 1.221215148590097,
+        "alpha_damping": 0.23094951775462402
+      },
+      "window_errors": {
+        "commissioning_20260930_110534": {
+          "windows": 8,
+          "theta_endpoint_rmse_deg": 3.9242934886007497,
+          "alpha_endpoint_rmse_deg": 4.894866394720375
+        },
+        "commissioning_20260930_111747": {
+          "windows": 38,
+          "theta_endpoint_rmse_deg": 6.477148309926621,
+          "alpha_endpoint_rmse_deg": 13.505927128847452
+        },
+        "commissioning_20261002_152615": {
+          "windows": 20,
+          "theta_endpoint_rmse_deg": 11.302287643579012,
+          "alpha_endpoint_rmse_deg": 18.97494481550585
+        }
+      }
+    }
+  ],
+  "best_candidate": {
+    "delay_samples": 2,
+    "delay_ms": 20,
+    "cost": 59.40378177767258,
+    "success": true,
+    "at_bound": false,
+    "scales": {
+      "positive_motor_gear": 1.5264499650113021,
+      "negative_motor_gear": 1.3515149795427592,
+      "theta_damping": 1.185743308352375,
+      "alpha_damping": 0.2819419407878319
+    },
+    "window_errors": {
+      "commissioning_20260930_110534": {
+        "windows": 8,
+        "theta_endpoint_rmse_deg": 3.653007525078644,
+        "alpha_endpoint_rmse_deg": 4.852359762545867
+      },
+      "commissioning_20260930_111747": {
+        "windows": 38,
+        "theta_endpoint_rmse_deg": 5.856013755868089,
+        "alpha_endpoint_rmse_deg": 12.620836974448299
+      },
+      "commissioning_20261002_152615": {
+        "windows": 20,
+        "theta_endpoint_rmse_deg": 11.59276662851928,
+        "alpha_endpoint_rmse_deg": 16.21850130474936
+      }
+    }
+  },
+  "status": "IDENTIFICATION CANDIDATE; must pass held-out replay before retraining"
+}

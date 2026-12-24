@@ -1,0 +1,102 @@
+{
+  "candidate": "memory_fit_20261115_143432",
+  "validation_trial": "validation_v2_reserved_20261115_144524",
+  "validation_trial_sha256": "5E37EA5139B02F0C25E3BE21357E429F5349ECAB4D562F00489A0A0E969B997A",
+  "validation_metadata_sha256": "AE747D981D7F50B5EF13506F86FE200329E3ECD7571E2FC2FA7DC3C5D721564A",
+  "candidate_hashes_verified": true,
+  "profile_complete": true,
+  "metrics": {
+    "theta_rmse_deg": 3.072774547164162,
+    "alpha_rmse_deg": 7.332996617861602,
+    "theta_dot_rmse_deg_s": 7.7703121099203765,
+    "alpha_dot_rmse_deg_s": 35.419089081237196
+  },
+  "settled_theta_stages": [
+    {
+      "stage": "after_positive_85",
+      "window_s": [
+        1.15,
+        1.55
+      ],
+      "hardware_theta_deg": 13.24072265625,
+      "simulation_theta_deg": 12.309936458006916,
+      "theta_error_deg": -0.9307861982430836,
+      "settled_sign_match": true
+    },
+    {
+      "stage": "after_negative_95",
+      "window_s": [
+        2.05,
+        2.5
+      ],
+      "hardware_theta_deg": -6.152343749999998,
+      "simulation_theta_deg": -1.9850371674458784,
+      "theta_error_deg": 4.16730658255412,
+      "settled_sign_match": true
+    },
+    {
+      "stage": "after_positive_65",
+      "window_s": [
+        3.15,
+        3.6
+      ],
+      "hardware_theta_deg": 4.472656249999998,
+      "simulation_theta_deg": 5.901464406445312,
+      "theta_error_deg": 1.4288081564453137,
+      "settled_sign_match": true
+    },
+    {
+      "stage": "after_negative_60",
+      "window_s": [
+        4.25,
+        6.4
+      ],
+      "hardware_theta_deg": -2.3730468750000004,
+      "simulation_theta_deg": 1.3773449695137145,
+      "theta_error_deg": 3.750391844513715,
+      "settled_sign_match": false
+    },
+    {
+      "stage": "final_tail",
+      "window_s": [
+        5.95,
+        6.45
+      ],
+      "hardware_theta_deg": -2.373046875,
+      "simulation_theta_deg": 1.3773405894548056,
+      "theta_error_deg": 3.7503874644548056,
+      "settled_sign_match": false
+    }
+  ],
+  "development_context": {
+    "theta_rmse_deg": {
+      "validation": 3.072774547164162,
+      "development_mean": 1.662145242931792,
+      "development_maximum": 2.760323754491514,
+      "validation_to_mean_ratio": 1.8486799274798735,
+      "within_development_maximum": false
+    },
+    "alpha_rmse_deg": {
+      "validation": 7.332996617861602,
+      "development_mean": 6.160684676750729,
+      "development_maximum": 7.9971271990155275,
+      "validation_to_mean_ratio": 1.1902892296265315,
+      "within_development_maximum": true
+    },
+    "theta_dot_rmse_deg_s": {
+      "validation": 7.7703121099203765,
+      "development_mean": 5.979948243553477,
+      "development_maximum": 7.410465203851863,
+      "validation_to_mean_ratio": 1.2993945421345332,
+      "within_development_maximum": false
+    },
+    "alpha_dot_rmse_deg_s": {
+      "validation": 35.419089081237196,
+      "development_mean": 25.862429934478673,
+      "development_maximum": 33.33453223283145,
+      "validation_to_mean_ratio": 1.3695189961256502,
+      "within_development_maximum": false
+    }
+  },
+  "formal_acceptance": "No preregistered numerical pass threshold exists. Make a documented engineering decision from waveform direction, residual theta, and development-error context without refitting."
+}

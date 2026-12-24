@@ -1,0 +1,27 @@
+{
+  "status": "expanded_deterministic_validation_failed",
+  "selected_checkpoint": "candidate_u001000_a0125.pt",
+  "sha256": "2A7532E0C7B9F24A7BC39AE6FB0E8C75CD23E1A7B7E02346B4EEA5256C281FDE",
+  "critic_warmup_updates": 2000,
+  "adaptation_updates": 1000,
+  "actor_updates": 125,
+  "actor_anchor_mse": 7.962612791345691e-09,
+  "simulation_evaluation_episodes_per_condition": 5,
+  "unweighted_v20": {
+    "swing_up_success_rate_pct": 100.0,
+    "balance_time_mean_s": 4.987999999999938,
+    "theta_limit_rate_pct": 0.0
+  },
+  "weighted_v11": {
+    "swing_up_success_rate_pct": 100.0,
+    "balance_time_mean_s": 9.05199999999985,
+    "theta_limit_rate_pct": 0.0
+  },
+  "expanded_validation": {
+    "total_candidate_episodes": 60,
+    "success_rate_all_groups_pct": 100.0,
+    "theta_limit_rate_all_groups_pct": 0.0,
+    "failed_criterion": "unweighted upright mean balance 6.786 s was below the predefined 8 s threshold"
+  },
+  "deployment_status": "not deployable; expanded deterministic simulation gate failed"
+}

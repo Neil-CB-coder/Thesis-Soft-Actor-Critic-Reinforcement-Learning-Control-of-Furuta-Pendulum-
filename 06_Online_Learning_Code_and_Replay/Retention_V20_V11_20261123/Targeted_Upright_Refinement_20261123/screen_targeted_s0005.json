@@ -1,0 +1,291 @@
+{
+  "label": "targeted_s0005",
+  "distillation_steps": 5,
+  "actor_hash": "E4F8081411F9CAB9095E67CBB03C8E11D02E1EF69C299F5310DD129A2DB9CC10",
+  "actor_source_mse": 7.967640840433887e-07,
+  "unweighted_downward": {
+    "condition": "unweighted_v20",
+    "initialization_mode": "downward",
+    "episodes": 5,
+    "swing_up_success_rate_pct": 100.0,
+    "swing_up_time_mean_s": 1.2000000000000008,
+    "stabilization_time_mean_s": 7.166666666666404,
+    "balance_time_mean_s": 4.927999999999939,
+    "theta_limit_rate_pct": 0.0,
+    "max_abs_theta_mean_deg": 99.98317365198456,
+    "cumulative_reward_mean": 16196.206326815183,
+    "episodes_detail": [
+      {
+        "episode": 1,
+        "steps": 1000,
+        "swing_up_success": true,
+        "swing_up_time_s": 1.2300000000000009,
+        "stabilization_time_s": 9.249999999999758,
+        "balance_time_s": 3.039999999999979,
+        "theta_limit_reached": false,
+        "max_abs_theta_deg": 106.98075436610031,
+        "cumulative_reward": 11101.539286653693
+      },
+      {
+        "episode": 2,
+        "steps": 1000,
+        "swing_up_success": true,
+        "swing_up_time_s": 1.1500000000000008,
+        "stabilization_time_s": null,
+        "balance_time_s": 5.179999999999934,
+        "theta_limit_reached": false,
+        "max_abs_theta_deg": 103.08932921856642,
+        "cumulative_reward": 17009.937735825817
+      },
+      {
+        "episode": 3,
+        "steps": 1000,
+        "swing_up_success": true,
+        "swing_up_time_s": 1.2100000000000009,
+        "stabilization_time_s": 3.4399999999998427,
+        "balance_time_s": 7.489999999999885,
+        "theta_limit_reached": false,
+        "max_abs_theta_deg": 79.76473180678228,
+        "cumulative_reward": 23043.130994426214
+      },
+      {
+        "episode": 4,
+        "steps": 1000,
+        "swing_up_success": true,
+        "swing_up_time_s": 1.2300000000000009,
+        "stabilization_time_s": 8.809999999999611,
+        "balance_time_s": 4.139999999999956,
+        "theta_limit_reached": false,
+        "max_abs_theta_deg": 107.08977784563206,
+        "cumulative_reward": 13846.987190409454
+      },
+      {
+        "episode": 5,
+        "steps": 1000,
+        "swing_up_success": true,
+        "swing_up_time_s": 1.1800000000000008,
+        "stabilization_time_s": null,
+        "balance_time_s": 4.789999999999942,
+        "theta_limit_reached": false,
+        "max_abs_theta_deg": 102.9912750228417,
+        "cumulative_reward": 15979.43642676073
+      }
+    ]
+  },
+  "unweighted_upright": {
+    "condition": "unweighted_v20",
+    "initialization_mode": "upright",
+    "episodes": 5,
+    "swing_up_success_rate_pct": 100.0,
+    "swing_up_time_mean_s": 0.02200000000000001,
+    "stabilization_time_mean_s": 0.24000000000000019,
+    "balance_time_mean_s": 6.9399999999998965,
+    "theta_limit_rate_pct": 0.0,
+    "max_abs_theta_mean_deg": 72.6766067112786,
+    "cumulative_reward_mean": 22210.993080446984,
+    "episodes_detail": [
+      {
+        "episode": 1,
+        "steps": 1000,
+        "swing_up_success": true,
+        "swing_up_time_s": 0.01,
+        "stabilization_time_s": null,
+        "balance_time_s": 4.88999999999994,
+        "theta_limit_reached": false,
+        "max_abs_theta_deg": 103.64396106973896,
+        "cumulative_reward": 16889.646071704396
+      },
+      {
+        "episode": 2,
+        "steps": 1000,
+        "swing_up_success": true,
+        "swing_up_time_s": 0.01,
+        "stabilization_time_s": null,
+        "balance_time_s": 5.269999999999932,
+        "theta_limit_reached": false,
+        "max_abs_theta_deg": 103.62205665307073,
+        "cumulative_reward": 17813.839257605112
+      },
+      {
+        "episode": 3,
+        "steps": 1000,
+        "swing_up_success": true,
+        "swing_up_time_s": 0.01,
+        "stabilization_time_s": null,
+        "balance_time_s": 4.949999999999939,
+        "theta_limit_reached": false,
+        "max_abs_theta_deg": 104.12112491534522,
+        "cumulative_reward": 17019.4528842847
+      },
+      {
+        "episode": 4,
+        "steps": 1000,
+        "swing_up_success": true,
+        "swing_up_time_s": 0.01,
+        "stabilization_time_s": 0.01,
+        "balance_time_s": 9.999999999999831,
+        "theta_limit_reached": false,
+        "max_abs_theta_deg": 0.4722496312201424,
+        "cumulative_reward": 30347.55828379727
+      },
+      {
+        "episode": 5,
+        "steps": 1000,
+        "swing_up_success": true,
+        "swing_up_time_s": 0.07000000000000005,
+        "stabilization_time_s": 0.47000000000000036,
+        "balance_time_s": 9.58999999999984,
+        "theta_limit_reached": false,
+        "max_abs_theta_deg": 51.52364128701791,
+        "cumulative_reward": 28984.468904843437
+      }
+    ]
+  },
+  "weighted_downward": {
+    "condition": "weighted_v11",
+    "initialization_mode": "downward",
+    "episodes": 5,
+    "swing_up_success_rate_pct": 100.0,
+    "swing_up_time_mean_s": 0.8160000000000005,
+    "stabilization_time_mean_s": 0.9380000000000008,
+    "balance_time_mean_s": 9.079999999999853,
+    "theta_limit_rate_pct": 0.0,
+    "max_abs_theta_mean_deg": 77.20830674762456,
+    "cumulative_reward_mean": 26996.670264070337,
+    "episodes_detail": [
+      {
+        "episode": 1,
+        "steps": 1000,
+        "swing_up_success": true,
+        "swing_up_time_s": 0.8100000000000006,
+        "stabilization_time_s": 0.9300000000000007,
+        "balance_time_s": 9.07999999999985,
+        "theta_limit_reached": false,
+        "max_abs_theta_deg": 77.31074046064508,
+        "cumulative_reward": 26998.061165718136
+      },
+      {
+        "episode": 2,
+        "steps": 1000,
+        "swing_up_success": true,
+        "swing_up_time_s": 0.8100000000000006,
+        "stabilization_time_s": 0.9200000000000007,
+        "balance_time_s": 9.09999999999985,
+        "theta_limit_reached": false,
+        "max_abs_theta_deg": 77.20855400047252,
+        "cumulative_reward": 27051.346858296885
+      },
+      {
+        "episode": 3,
+        "steps": 1000,
+        "swing_up_success": true,
+        "swing_up_time_s": 0.8200000000000006,
+        "stabilization_time_s": 0.9600000000000007,
+        "balance_time_s": 9.069999999999851,
+        "theta_limit_reached": false,
+        "max_abs_theta_deg": 77.17686192272366,
+        "cumulative_reward": 26969.675725578145
+      },
+      {
+        "episode": 4,
+        "steps": 1000,
+        "swing_up_success": true,
+        "swing_up_time_s": 0.8100000000000006,
+        "stabilization_time_s": 0.9300000000000007,
+        "balance_time_s": 9.08999999999985,
+        "theta_limit_reached": false,
+        "max_abs_theta_deg": 77.16895256366479,
+        "cumulative_reward": 27017.507034063543
+      },
+      {
+        "episode": 5,
+        "steps": 1000,
+        "swing_up_success": true,
+        "swing_up_time_s": 0.8300000000000006,
+        "stabilization_time_s": 0.9500000000000007,
+        "balance_time_s": 9.059999999999851,
+        "theta_limit_reached": false,
+        "max_abs_theta_deg": 77.17642479061678,
+        "cumulative_reward": 26946.76053669498
+      }
+    ]
+  },
+  "weighted_upright": {
+    "condition": "weighted_v11",
+    "initialization_mode": "upright",
+    "episodes": 5,
+    "swing_up_success_rate_pct": 100.0,
+    "swing_up_time_mean_s": 0.01,
+    "stabilization_time_mean_s": 2.015999999999983,
+    "balance_time_mean_s": 9.52799999999984,
+    "theta_limit_rate_pct": 0.0,
+    "max_abs_theta_mean_deg": 78.81483007815193,
+    "cumulative_reward_mean": 28530.7625148921,
+    "episodes_detail": [
+      {
+        "episode": 1,
+        "steps": 1000,
+        "swing_up_success": true,
+        "swing_up_time_s": 0.01,
+        "stabilization_time_s": 2.5899999999999364,
+        "balance_time_s": 9.259999999999847,
+        "theta_limit_reached": false,
+        "max_abs_theta_deg": 78.22938724363345,
+        "cumulative_reward": 27864.11117142543
+      },
+      {
+        "episode": 2,
+        "steps": 1000,
+        "swing_up_success": true,
+        "swing_up_time_s": 0.01,
+        "stabilization_time_s": 1.5900000000000012,
+        "balance_time_s": 9.749999999999837,
+        "theta_limit_reached": false,
+        "max_abs_theta_deg": 78.94265706846872,
+        "cumulative_reward": 29067.984433691505
+      },
+      {
+        "episode": 3,
+        "steps": 1000,
+        "swing_up_success": true,
+        "swing_up_time_s": 0.01,
+        "stabilization_time_s": 2.229999999999976,
+        "balance_time_s": 9.349999999999845,
+        "theta_limit_reached": false,
+        "max_abs_theta_deg": 79.0158425454254,
+        "cumulative_reward": 28081.866694397537
+      },
+      {
+        "episode": 4,
+        "steps": 1000,
+        "swing_up_success": true,
+        "swing_up_time_s": 0.01,
+        "stabilization_time_s": 1.8600000000000014,
+        "balance_time_s": 9.669999999999838,
+        "theta_limit_reached": false,
+        "max_abs_theta_deg": 78.7708983014104,
+        "cumulative_reward": 28898.27883056479
+      },
+      {
+        "episode": 5,
+        "steps": 1000,
+        "swing_up_success": true,
+        "swing_up_time_s": 0.01,
+        "stabilization_time_s": 1.8100000000000014,
+        "balance_time_s": 9.60999999999984,
+        "theta_limit_reached": false,
+        "max_abs_theta_deg": 79.11536523182166,
+        "cumulative_reward": 28741.57144438122
+      }
+    ]
+  },
+  "gate_pass": false,
+  "losses": {
+    "total": 0.7379117608070374,
+    "unweighted_behavior_cloning": 0.7362949848175049,
+    "weighted_anchor": 1.9621516855750087e-08,
+    "simulation_anchor": 2.7193566509708944e-08,
+    "noise_consistency": 0.003232185496017337
+  },
+  "checkpoint": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\06_Online_Learning_Code_and_Replay\\Retention_V20_V11_20261123\\Targeted_Upright_Refinement_20261123\\targeted_s0005.pt"
+}

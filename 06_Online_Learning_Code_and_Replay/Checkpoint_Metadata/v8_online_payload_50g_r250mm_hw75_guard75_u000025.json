@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "source_checkpoint": "checkpoints\\v8_online_payload_50g_r250mm_hw75_guard75_u000005.pt",
+  "source_checkpoint_sha256": "CBF62F9F5124929DA242386F943D883740A0B552CC344DCA4F4D85DD0C47A1B2",
+  "updates_executed": 20,
+  "saved": true,
+  "batch_size": 256,
+  "learning_rate_scale": 0.1,
+  "source_simulation_batch_fraction": 0.25,
+  "simulation_batch_fraction": 0.25,
+  "effective_learning_rates": {
+    "actor": 2.9999999999999997e-05,
+    "critic_1": 2.9999999999999997e-05,
+    "critic_2": 2.9999999999999997e-05,
+    "alpha": 2.9999999999999997e-05
+  },
+  "simulation_replay_count": 90000,
+  "condition_counts": {
+    "nominal_no_payload": 7500,
+    "payload_50g_r250mm": 1941
+  },
+  "priority_sampling": {
+    "condition": "payload_50g_r250mm",
+    "fraction": 0.5,
+    "upright_deg": 20.0,
+    "priority_pool_count": 90,
+    "condition_transition_count": 1941
+  },
+  "newly_imported_hardware_datasets": [],
+  "hardware_transition_count": 14248,
+  "validation_state_count": 384,
+  "deterministic_action_change_mean": 0.021100932732224464,
+  "deterministic_action_change_max": 0.127513587474823,
+  "latest_losses": {
+    "critic_1_loss": 13116.994140625,
+    "critic_2_loss": 7509.90185546875,
+    "actor_loss": -1426.4266357421875,
+    "alpha_loss": 0.1843341737985611,
+    "alpha": 0.948279082775116
+  },
+  "output": "checkpoints\\v8_online_payload_50g_r250mm_hw75_guard75_u000025.pt",
+  "output_sha256": "E618EA8CEE0FD5DA6242D6289DB9C21B78439343E52CA7BC6DA09216098E2018"
+}

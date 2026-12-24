@@ -1,0 +1,130 @@
+{
+  "stage4_baseline": {
+    "label": "stage4_baseline",
+    "samples": 399,
+    "duration_s": 4.000089412999841,
+    "termination_reason": "duration_complete",
+    "first_upright_time_s": 0.8201011400001335,
+    "closest_upright_deg": 0.0,
+    "closest_upright_time_s": 1.3919528950000313,
+    "upright_samples": 318,
+    "max_abs_theta_deg": 76.81640625,
+    "max_abs_theta_time_s": 3.137272155000119,
+    "final_theta_deg": 71.279296875,
+    "final_alpha_deg": -1.4062499999999443,
+    "max_abs_alpha_dot_deg_s": 670.5104777493481,
+    "max_abs_alpha_dot_time_s": 0.5399087219998364,
+    "unwrapped_alpha_travel_deg": -181.23046874999991,
+    "unwrapped_alpha_range_deg": [
+      -8.437499999999972,
+      209.79492187500003
+    ],
+    "approx_net_revolutions": -0.5034179687499998,
+    "policy_sign_changes": 81,
+    "command_sign_changes": 81,
+    "requested_pwm_range": [
+      -255,
+      255
+    ],
+    "capture_active_samples": 0,
+    "capture_altered_samples": 0,
+    "capture_segments": [],
+    "fault_values": [
+      0
+    ]
+  },
+  "stage4b_slew25": {
+    "label": "stage4b_slew25",
+    "samples": 219,
+    "duration_s": 2.1920649590000494,
+    "termination_reason": "software_theta_limit",
+    "first_upright_time_s": 0.8079730619999737,
+    "closest_upright_deg": 1.054687500000009,
+    "closest_upright_time_s": 1.4900173859999768,
+    "upright_samples": 13,
+    "max_abs_theta_deg": 99.052734375,
+    "max_abs_theta_time_s": 2.1920649590000494,
+    "final_theta_deg": 99.052734375,
+    "final_alpha_deg": -55.10742187500004,
+    "max_abs_alpha_dot_deg_s": 1537.1687469407366,
+    "max_abs_alpha_dot_time_s": 2.0213891299999887,
+    "unwrapped_alpha_travel_deg": -1314.404296875,
+    "unwrapped_alpha_range_deg": [
+      -1135.107421875,
+      208.21289062499997
+    ],
+    "approx_net_revolutions": -3.651123046875,
+    "policy_sign_changes": 24,
+    "command_sign_changes": 20,
+    "requested_pwm_range": [
+      -255,
+      255
+    ],
+    "capture_active_samples": 43,
+    "capture_altered_samples": 24,
+    "capture_segments": [
+      {
+        "start_s": 0.8079730619999737,
+        "end_s": 1.1290086600000677,
+        "duration_s": 0.3310355980000941,
+        "start_alpha_deg": 8.261718750000004,
+        "end_alpha_deg": -28.125000000000007,
+        "peak_abs_alpha_dot_deg_s": 469.9524029948244
+      },
+      {
+        "start_s": 1.4900173859999768,
+        "end_s": 1.5100235900000598,
+        "duration_s": 0.03000620400008302,
+        "start_alpha_deg": -1.054687500000009,
+        "end_alpha_deg": -23.291015625000057,
+        "peak_abs_alpha_dot_deg_s": 1210.7756101849768
+      },
+      {
+        "start_s": 1.8210360890000175,
+        "end_s": 1.851048579999997,
+        "duration_s": 0.04001249099997949,
+        "start_alpha_deg": 9.316406249999988,
+        "end_alpha_deg": -28.388671874999982,
+        "peak_abs_alpha_dot_deg_s": 1271.2756403854937
+      },
+      {
+        "start_s": 2.142051596999977,
+        "end_s": 2.162057245000028,
+        "duration_s": 0.030005648000051226,
+        "start_alpha_deg": -1.1425781249999676,
+        "end_alpha_deg": -27.68554687500001,
+        "peak_abs_alpha_dot_deg_s": 1349.4696210048942
+      }
+    ],
+    "fault_values": [
+      0
+    ]
+  },
+  "baseline_capture_gate_windows": {
+    "alpha_dot_le_20_deg_s": {
+      "eligible_samples": 22,
+      "longest_continuous_s": 0.02,
+      "first_eligible_s": 0.8909268980000888
+    },
+    "alpha_dot_le_50_deg_s": {
+      "eligible_samples": 51,
+      "longest_continuous_s": 0.03,
+      "first_eligible_s": 0.8602656630000638
+    },
+    "alpha_dot_le_100_deg_s": {
+      "eligible_samples": 123,
+      "longest_continuous_s": 0.05,
+      "first_eligible_s": 0.8602656630000638
+    },
+    "alpha_dot_le_150_deg_s": {
+      "eligible_samples": 186,
+      "longest_continuous_s": 0.1,
+      "first_eligible_s": 0.8602656630000638
+    },
+    "alpha_dot_le_200_deg_s": {
+      "eligible_samples": 249,
+      "longest_continuous_s": 0.18,
+      "first_eligible_s": 0.8602656630000638
+    }
+  }
+}

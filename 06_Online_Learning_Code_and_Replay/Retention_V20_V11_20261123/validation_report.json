@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "generated_date": "2026-11-23",
+  "dataset_transition_count": 19940,
+  "dataset_episode_count": 20,
+  "condition_counts": {
+    "unweighted_v20": 9970,
+    "weighted_v11": 9970
+  },
+  "state_dimension": 7,
+  "simulation_retained": 90000,
+  "sampling_batches_checked": 100,
+  "retention_update_count": 0,
+  "actor_and_critic_update_executed": false,
+  "deployment_status": "not deployable; retention seed only"
+}

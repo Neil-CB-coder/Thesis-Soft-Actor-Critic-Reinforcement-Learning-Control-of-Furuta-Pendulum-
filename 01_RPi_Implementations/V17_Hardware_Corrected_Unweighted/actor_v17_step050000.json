@@ -1,0 +1,23 @@
+{
+  "format": "furuta_v17_hardware_corrected_deterministic_actor_numpy_v1",
+  "controller_version": "V17",
+  "checkpoint_step": 50000,
+  "source_run": "furuta_sac_v17_hardware_corrected",
+  "source_checkpoint": "step_000050000.pt",
+  "selection_status": "simulation-selected at 50k from 100 nominal and 50 randomized trials; staged hardware validation pending",
+  "state_order": [
+    "theta_over_limit",
+    "sin_alpha",
+    "cos_alpha",
+    "theta_dot_over_scale",
+    "alpha_dot_over_scale"
+  ],
+  "theta_limit_deg": 155.0,
+  "theta_velocity_scale_deg_s": 400.0,
+  "alpha_velocity_scale_deg_s": 800.0,
+  "theta_guard_deg": 130.0,
+  "downward_policy_action": -0.8656083345413208,
+  "export_validation_max_abs_action_error": 5.822628736495972e-06,
+  "source_checkpoint_sha256": "ce98a95775182119e61a678aca23d17e165d7dbb4003e57bd9d9f479ebda1fd5",
+  "exported_npz_sha256": "1db51e0c70667f43e598960fc11525bc7bda7263f923eaacc21257e8934e6ea9"
+}

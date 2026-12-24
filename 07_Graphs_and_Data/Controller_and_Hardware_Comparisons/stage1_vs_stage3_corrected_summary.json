@@ -1,0 +1,44 @@
+{
+  "Stage 1 (+/-100 PWM, +/-30 deg)": {
+    "samples": 40,
+    "recorded_duration_s": 0.39400352799975735,
+    "termination_reason": "software_theta_limit",
+    "theta_min_deg": -29.8828125,
+    "theta_max_deg": 1.58203125,
+    "theta_max_abs_deg": 29.8828125,
+    "closest_to_upright_deg": 165.76171875000003,
+    "maximum_departure_from_down_deg": 14.238281249999972,
+    "max_abs_theta_dot_deg_s": 126.73627988718773,
+    "max_abs_alpha_dot_deg_s": 70.1060158071041,
+    "requested_pwm_min": -100,
+    "requested_pwm_max": -100,
+    "applied_pwm_min": -100,
+    "applied_pwm_max": 0,
+    "applied_pwm_sign_changes": 0,
+    "requested_pwm_saturation_fraction": 1.0,
+    "fault_values": [
+      0
+    ]
+  },
+  "Stage 3 (+/-200 PWM, +/-75 deg)": {
+    "samples": 93,
+    "recorded_duration_s": 0.9280529569996361,
+    "termination_reason": "software_theta_limit",
+    "theta_min_deg": -62.84179687500001,
+    "theta_max_deg": 72.7734375,
+    "theta_max_abs_deg": 72.7734375,
+    "closest_to_upright_deg": 85.60546875,
+    "maximum_departure_from_down_deg": 94.39453125,
+    "max_abs_theta_dot_deg_s": 368.174870649701,
+    "max_abs_alpha_dot_deg_s": 545.084026121544,
+    "requested_pwm_min": -200,
+    "requested_pwm_max": 200,
+    "applied_pwm_min": -200,
+    "applied_pwm_max": 200,
+    "applied_pwm_sign_changes": 2,
+    "requested_pwm_saturation_fraction": 0.5268817204301075,
+    "fault_values": [
+      0
+    ]
+  }
+}

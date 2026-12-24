@@ -1,0 +1,123 @@
+{
+  "status": "STRICT_GATE_FAIL",
+  "strict_gate_failure": "unweighted_v20 upright mean balance below 8 seconds",
+  "safety_and_success_retained": true,
+  "total_candidate_episodes": 60,
+  "total_baseline_episodes": 60,
+  "comparison": {
+    "unweighted_v20": {
+      "downward": {
+        "baseline": {
+          "episodes": 20,
+          "success_rate_pct": 100.0,
+          "theta_limit_rate_pct": 0.0,
+          "balance_mean_s": 3.0964999999999585,
+          "balance_std_s": 3.076519583880415,
+          "balance_min_s": 0.0,
+          "balance_max_s": 7.579999999999883,
+          "swing_up_time_mean_s": 1.193500000000001,
+          "stabilization_time_mean_s": 7.7336363636362355
+        },
+        "candidate": {
+          "episodes": 20,
+          "success_rate_pct": 100.0,
+          "theta_limit_rate_pct": 0.0,
+          "balance_mean_s": 3.139499999999957,
+          "balance_std_s": 3.0498106088738903,
+          "balance_min_s": 0.0,
+          "balance_max_s": 7.579999999999883,
+          "swing_up_time_mean_s": 1.193500000000001,
+          "stabilization_time_mean_s": 7.363749999999914
+        },
+        "delta_balance_mean_s": 0.04299999999999837,
+        "delta_success_rate_points": 0.0,
+        "delta_theta_limit_rate_points": 0.0
+      },
+      "upright": {
+        "baseline": {
+          "episodes": 10,
+          "success_rate_pct": 100.0,
+          "theta_limit_rate_pct": 0.0,
+          "balance_mean_s": 7.156999999999893,
+          "balance_std_s": 2.072004102312497,
+          "balance_min_s": 4.759999999999943,
+          "balance_max_s": 9.999999999999831,
+          "swing_up_time_mean_s": 0.026000000000000013,
+          "stabilization_time_mean_s": 5.154999999999962
+        },
+        "candidate": {
+          "episodes": 10,
+          "success_rate_pct": 100.0,
+          "theta_limit_rate_pct": 0.0,
+          "balance_mean_s": 6.785999999999899,
+          "balance_std_s": 1.9771454170090357,
+          "balance_min_s": 4.809999999999942,
+          "balance_max_s": 9.999999999999831,
+          "swing_up_time_mean_s": 0.026000000000000013,
+          "stabilization_time_mean_s": 6.119999999999923
+        },
+        "delta_balance_mean_s": -0.37099999999999334,
+        "delta_success_rate_points": 0.0,
+        "delta_theta_limit_rate_points": 0.0
+      }
+    },
+    "weighted_v11": {
+      "downward": {
+        "baseline": {
+          "episodes": 20,
+          "success_rate_pct": 100.0,
+          "theta_limit_rate_pct": 0.0,
+          "balance_mean_s": 9.079999999999853,
+          "balance_std_s": 0.03193743884534194,
+          "balance_min_s": 9.009999999999852,
+          "balance_max_s": 9.12999999999985,
+          "swing_up_time_mean_s": 0.8115000000000008,
+          "stabilization_time_mean_s": 0.9445000000000008
+        },
+        "candidate": {
+          "episodes": 20,
+          "success_rate_pct": 100.0,
+          "theta_limit_rate_pct": 0.0,
+          "balance_mean_s": 9.07949999999985,
+          "balance_std_s": 0.03201171660501755,
+          "balance_min_s": 9.009999999999852,
+          "balance_max_s": 9.12999999999985,
+          "swing_up_time_mean_s": 0.8115000000000008,
+          "stabilization_time_mean_s": 0.9460000000000008
+        },
+        "delta_balance_mean_s": -0.0005000000000023874,
+        "delta_success_rate_points": 0.0,
+        "delta_theta_limit_rate_points": 0.0
+      },
+      "upright": {
+        "baseline": {
+          "episodes": 10,
+          "success_rate_pct": 100.0,
+          "theta_limit_rate_pct": 0.0,
+          "balance_mean_s": 9.54799999999984,
+          "balance_std_s": 0.16277591959500295,
+          "balance_min_s": 9.259999999999847,
+          "balance_max_s": 9.759999999999836,
+          "swing_up_time_mean_s": 0.02200000000000001,
+          "stabilization_time_mean_s": 1.9459999999999877
+        },
+        "candidate": {
+          "episodes": 10,
+          "success_rate_pct": 100.0,
+          "theta_limit_rate_pct": 0.0,
+          "balance_mean_s": 9.55699999999984,
+          "balance_std_s": 0.16923652088127664,
+          "balance_min_s": 9.269999999999847,
+          "balance_max_s": 9.789999999999836,
+          "swing_up_time_mean_s": 0.02200000000000001,
+          "stabilization_time_mean_s": 1.917999999999989
+        },
+        "delta_balance_mean_s": 0.009000000000000341,
+        "delta_success_rate_points": 0.0,
+        "delta_theta_limit_rate_points": 0.0
+      }
+    }
+  },
+  "interpretation": "The candidate retained perfect simulated capture and safety in both conditions. It slightly improved unweighted downward balance, preserved weighted performance, but reduced unweighted upright holding time and did not meet the 8-second strict gate.",
+  "hardware_status": "not approved for deployment from this validation"
+}

@@ -1,0 +1,152 @@
+{
+  "status": "development data manifest; held-out validation not collected or used",
+  "accepted": [
+    {
+      "role": "passive_damping",
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Passive_Damping\\Side_A\\passive_side_a_20261112_151022\\trial.csv",
+      "sha256": "13969590ae9c591c8663f6a0488fc813e8214a46e7d6b6af4f4c447d27d85d14"
+    },
+    {
+      "role": "passive_damping",
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Passive_Damping\\Side_A\\passive_side_a_20261112_151145\\trial.csv",
+      "sha256": "e81b5b1a771a3329adfd020bc5df971ff6a45ba6add03592cf0961bbeb39df3e"
+    },
+    {
+      "role": "passive_damping",
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Passive_Damping\\Side_A\\passive_side_a_20261113_114829\\trial.csv",
+      "sha256": "4cb6c122b9f62251f3765262848e42c0a514b8a0a9271cb7f2e17762b739c1da"
+    },
+    {
+      "role": "passive_damping",
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Passive_Damping\\Side_B\\passive_side_b_20261113_115300\\trial.csv",
+      "sha256": "9ac80245cdb588751164f796ac6f15e21d2b777d0f1cd2d12e673bd336897a4c"
+    },
+    {
+      "role": "passive_damping",
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Passive_Damping\\Side_B\\passive_side_b_20261113_115325\\trial.csv",
+      "sha256": "365844c202b4aa3548baf9c49b8e98402841422060d39e6b30bbc8c4b0f0645c"
+    },
+    {
+      "role": "passive_damping",
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Passive_Damping\\Side_B\\passive_side_b_20261113_115349\\trial.csv",
+      "sha256": "c43c752cf011e2120460b6d50bafe8cf62ad1a942ae12711252fe77fc1dc7a4a"
+    },
+    {
+      "role": "powered_dynamics",
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\p80\\p80_20261113_133306\\trial.csv",
+      "sha256": "638c8d36f71894643fe6c4677f0707210b3a00cff4e69b95756d9de1f1b0b5a3"
+    },
+    {
+      "role": "powered_dynamics",
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\p80\\p80_20261113_133450\\trial.csv",
+      "sha256": "30515e6eda868317caf0d25cb4f0d7c67d7d6e35e5436ebf2a7554b3821db34f"
+    },
+    {
+      "role": "powered_dynamics",
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\n80\\n80_20261113_133330\\trial.csv",
+      "sha256": "d5c4dc9243622ff778828c03346410e8fd2bdfa1735efcb91833030d46af1755"
+    },
+    {
+      "role": "powered_dynamics",
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\n80\\n80_20261113_133515\\trial.csv",
+      "sha256": "ac70e64421b1d45806d7995530ef582b762169fbb429efa984dc3eb411aefc55"
+    },
+    {
+      "role": "powered_dynamics",
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\p100\\p100_20261113_133354\\trial.csv",
+      "sha256": "5710e519924c279b1c9111b0d450cbf53e479c551f242cd5e07346827d393b24"
+    },
+    {
+      "role": "powered_dynamics",
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\p100\\p100_20261113_133540\\trial.csv",
+      "sha256": "2fe6b7cde4c2f177bbb7a5865698d55e87ee53c6d4080e2b0e69799881cd0df6"
+    },
+    {
+      "role": "powered_dynamics",
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\n100\\n100_20261113_133417\\trial.csv",
+      "sha256": "1de18e1c10e38f7bfcf67bd640cd3533d304db5ea6b79df7e566361e9765fce7"
+    },
+    {
+      "role": "powered_dynamics",
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\n100\\n100_20261113_133601\\trial.csv",
+      "sha256": "84c5735288a912b970fa7419216fd4e400d9c4180551160ba4480c584ead1c1c"
+    },
+    {
+      "role": "powered_dynamics",
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Delay_Calibration\\delay_short\\delay_short_20261113_135538\\trial.csv",
+      "sha256": "e1eebde8fd08d6ffc448c4a81f34a80162fbca8a9cb136fe17cde919a3bc4be6"
+    },
+    {
+      "role": "powered_dynamics",
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Delay_Calibration\\delay_reference\\delay_reference_20261113_135617\\trial.csv",
+      "sha256": "3c4167671246d92ad46c8aafdef36345ef5d11629a40aaa36a68be2cf5c0faca"
+    },
+    {
+      "role": "powered_dynamics",
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Delay_Calibration\\delay_long\\delay_long_20261113_135711\\trial.csv",
+      "sha256": "040d344879f7751ad89c712e415bc067751fa68273a593979cdeeb8663428f6f"
+    }
+  ],
+  "excluded": [
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Passive_Damping\\Side_A\\passive_side_a_20261112_150940\\trial.csv",
+      "exists": true,
+      "sha256": "78b9d5b7df5e461ecf0200f174d3453ed41a796549d6f72e4e3fd88c9242801f",
+      "reason": "invalid passive release: initial displacement below protocol minimum"
+    },
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\p60\\p60_20261113_115837\\trial.csv",
+      "exists": true,
+      "sha256": "715a611c35607d4bc0fd4fe208bd647c5446af603703ef1d06804e3f13bdf6e8",
+      "reason": "60 PWM low-response/dead-zone evidence; excluded from moving dynamics"
+    },
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\n60\\n60_20261113_131709\\trial.csv",
+      "exists": true,
+      "sha256": "dc32c408cbd1038d97f20108ea07865c48e01a073bd01e16db9206980ed7c861",
+      "reason": "no measurable movement"
+    },
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\n60\\n60_20261113_131839\\trial.csv",
+      "exists": true,
+      "sha256": "8f0a76cc0baeed721e4af65644390ef494d66992009ac5f9528cd9ea5681cf91",
+      "reason": "inconsistent low-amplitude breakaway response"
+    },
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\n80\\n80_20261113_131733\\trial.csv",
+      "exists": true,
+      "sha256": "ffca8f0c8ba62508735ca9983d8cd5c11798f1d9ca519181ec24c0d31284214c",
+      "reason": "no measurable movement"
+    },
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\n80\\n80_20261113_132149\\trial.csv",
+      "exists": true,
+      "sha256": "41c3de96f4a2bcc633ced932e1762f9740a47c8c513f132577a0d5d4d8fbfa4b",
+      "reason": "superseded by balanced repeat set"
+    },
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\p80\\p80_20261113_120258\\trial.csv",
+      "exists": true,
+      "sha256": "1fe92d70abb3ee036f51fd6fbde865ac0e8c411d9ef27ba88faffa6ba1723a7e",
+      "reason": "weak outlier relative to the repeatable p80 cluster"
+    },
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\p100\\p100_20261113_131754\\trial.csv",
+      "exists": true,
+      "sha256": "38b7e93836f2ac308647c1974336bb6b8a86c4a1073fd61bc75b891306f641e0",
+      "reason": "no measurable movement"
+    },
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\p100\\p100_20261113_132208\\trial.csv",
+      "exists": true,
+      "sha256": "00c542126782eaefa65f793835d1ed03bf6bf937ca6be42fa2a6cdd8f8bd9a78",
+      "reason": "superseded by balanced repeat set"
+    },
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\n100\\n100_20261113_132238\\trial.csv",
+      "exists": true,
+      "sha256": "7b438a744c8b1da919358fb3a66e3798d6cae4b9a4b83aa1beb225ced6608899",
+      "reason": "superseded by balanced repeat set"
+    }
+  ]
+}

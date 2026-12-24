@@ -1,0 +1,96 @@
+{
+  "run_name": "furuta_sac_v8_delay_aware_unweighted",
+  "seed": 202611031,
+  "model": "hardware_supported_v3",
+  "environment": {
+    "episode_time_s": 10.0,
+    "theta_limit_deg": 155.0,
+    "theta_limit_penalty": 750.0,
+    "theta_guard_deg": 130.0,
+    "theta_guard_penalty_weight": 3.0,
+    "theta_velocity_scale_deg_s": 400.0,
+    "alpha_velocity_scale_deg_s": 800.0,
+    "nominal_command_delay_steps": 2,
+    "command_queue_observation_steps": 2,
+    "reward_weights": {
+      "angle": 1.0,
+      "energy": 0.35,
+      "upright_bonus": 1.5,
+      "stable_bonus": 2.0,
+      "theta": 0.015,
+      "theta_dot": 0.0005,
+      "alpha_dot": 0.0001,
+      "action": 0.0005
+    },
+    "initialization": {
+      "theta_deg": [
+        -10.0,
+        10.0
+      ],
+      "theta_dot_deg_s": [
+        -5.0,
+        5.0
+      ],
+      "alpha_dot_deg_s": [
+        -5.0,
+        5.0
+      ],
+      "alpha_ranges_deg": {
+        "upright": [
+          -15.0,
+          15.0
+        ],
+        "near": [
+          -60.0,
+          60.0
+        ],
+        "middle": [
+          -120.0,
+          120.0
+        ],
+        "uniform": [
+          -180.0,
+          180.0
+        ],
+        "downward": [
+          170.0,
+          190.0
+        ]
+      },
+      "curriculum": [
+        {
+          "until_progress": 1.0,
+          "probabilities": {
+            "downward": 0.7,
+            "uniform": 0.15,
+            "middle": 0.1,
+            "upright": 0.05
+          }
+        }
+      ]
+    }
+  },
+  "agent": {
+    "hidden_dim": 256,
+    "learning_rate": 0.0003,
+    "alpha_learning_rate": 0.0003,
+    "gamma": 0.998,
+    "tau": 0.005
+  },
+  "training": {
+    "total_steps": 270000,
+    "replay_capacity": 120000,
+    "batch_size": 256,
+    "warmup_steps": 10000,
+    "update_after": 5000,
+    "updates_per_step": 1,
+    "eval_interval": 10000,
+    "eval_episodes": 10,
+    "diagnostic_eval_modes": [
+      "upright",
+      "middle"
+    ],
+    "checkpoint_interval": 10000,
+    "log_interval": 1000
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "model": "C:\\Users\\Neil Christian\\Desktop\\Furuta V8 Complete Package 2026-09-13\\models\\furuta_hardware_supported_v3.xml",
+  "fit_logs": [
+    "C:\\Users\\Neil Christian\\Desktop\\Furuta V8 Complete Package 2026-09-13\\HARDWARE_DEPLOYMENT\\hardware_logs\\commissioning_20260930_110534.csv",
+    "C:\\Users\\Neil Christian\\Desktop\\Furuta V8 Complete Package 2026-09-13\\HARDWARE_DEPLOYMENT\\hardware_logs\\commissioning_20260930_111747.csv",
+    "C:\\Users\\Neil Christian\\Desktop\\Furuta V8 Complete Package 2026-09-13\\HARDWARE_DEPLOYMENT\\hardware_logs\\commissioning_20261002_152615.csv"
+  ],
+  "parameter_meaning": "multipliers relative to furuta_hardware_supported_v3.xml",
+  "baseline_errors_by_delay": {
+    "0": {
+      "commissioning_20260930_110534": {
+        "theta_rmse_deg": 6.554894467056795,
+        "alpha_rmse_deg": 18.713450340742927,
+        "theta_final_error_deg": -6.427320296823607,
+        "alpha_final_error_deg": 20.54721036085579
+      },
+      "commissioning_20260930_111747": {
+        "theta_rmse_deg": 37.734535099269294,
+        "alpha_rmse_deg": 162.6756195792248,
+        "theta_final_error_deg": -74.0743599577102,
+        "alpha_final_error_deg": 178.44102067008455
+      },
+      "commissioning_20261002_152615": {
+        "theta_rmse_deg": 13.119533245784218,
+        "alpha_rmse_deg": 562.2634659600244,
+        "theta_final_error_deg": -26.13039611183033,
+        "alpha_final_error_deg": 1336.240285734593
+      }
+    },
+    "1": {
+      "commissioning_20260930_110534": {
+        "theta_rmse_deg": 6.374914553108742,
+        "alpha_rmse_deg": 18.426943451326867,
+        "theta_final_error_deg": -8.627016319235636,
+        "alpha_final_error_deg": 17.743458457601413
+      },
+      "commissioning_20260930_111747": {
+        "theta_rmse_deg": 35.568568508913714,
+        "alpha_rmse_deg": 162.58056841457818,
+        "theta_final_error_deg": -71.05723708883178,
+        "alpha_final_error_deg": 178.69786617937223
+      },
+      "commissioning_20261002_152615": {
+        "theta_rmse_deg": 13.471071183018923,
+        "alpha_rmse_deg": 561.9578659021018,
+        "theta_final_error_deg": -27.398297415521146,
+        "alpha_final_error_deg": 1337.8667135524945
+      }
+    },
+    "2": {
+      "commissioning_20260930_110534": {
+        "theta_rmse_deg": 6.900598892640521,
+        "alpha_rmse_deg": 18.378630536825046,
+        "theta_final_error_deg": -11.159172395309476,
+        "alpha_final_error_deg": 15.466954328093168
+      },
+      "commissioning_20260930_111747": {
+        "theta_rmse_deg": 35.85030397847192,
+        "alpha_rmse_deg": 162.47446072328466,
+        "theta_final_error_deg": -71.12574758976268,
+        "alpha_final_error_deg": 178.58301552599193
+      },
+      "commissioning_20261002_152615": {
+        "theta_rmse_deg": 14.130616229937488,
+        "alpha_rmse_deg": 561.6238795845815,
+        "theta_final_error_deg": -29.265225824006414,
+        "alpha_final_error_deg": 1339.9191845309135
+      }
+    },
+    "3": {
+      "commissioning_20260930_110534": {
+        "theta_rmse_deg": 7.875084713363574,
+        "alpha_rmse_deg": 18.529327660882956,
+        "theta_final_error_deg": -14.325029658399984,
+        "alpha_final_error_deg": 13.664705528196924
+      },
+      "commissioning_20260930_111747": {
+        "theta_rmse_deg": 35.82766149997148,
+        "alpha_rmse_deg": 162.38278249499916,
+        "theta_final_error_deg": -69.90480045909901,
+        "alpha_final_error_deg": 178.37679348189914
+      },
+      "commissioning_20261002_152615": {
+        "theta_rmse_deg": 15.120889130108946,
+        "alpha_rmse_deg": 561.2795308828391,
+        "theta_final_error_deg": -31.645068209098717,
+        "alpha_final_error_deg": 1342.1109797014324
+      }
+    }
+  },
+  "candidate_fits": [
+    {
+      "delay_samples": 0,
+      "delay_ms": 0,
+      "cost": 1557.730482764913,
+      "success": true,
+      "message": "`xtol` termination condition is satisfied.",
+      "scales": {
+        "positive_motor_gear": 3.999957176548623,
+        "negative_motor_gear": 3.822893171104416,
+        "theta_damping": 2.5823407458202263,
+        "alpha_damping": 3.8672459928498393
+      },
+      "trial_errors": {
+        "commissioning_20260930_110534": {
+          "theta_rmse_deg": 38.49999308939584,
+          "alpha_rmse_deg": 13.445045393414953,
+          "theta_final_error_deg": 82.33966440393712,
+          "alpha_final_error_deg": -5.048033838847048
+        },
+        "commissioning_20260930_111747": {
+          "theta_rmse_deg": 11.977308439140227,
+          "alpha_rmse_deg": 156.3217647477767,
+          "theta_final_error_deg": -28.072093550252955,
+          "alpha_final_error_deg": 185.04056909313812
+        },
+        "commissioning_20261002_152615": {
+          "theta_rmse_deg": 22.429899719041185,
+          "alpha_rmse_deg": 525.9422308985855,
+          "theta_final_error_deg": 58.52694433136488,
+          "alpha_final_error_deg": 1249.9410634039098
+        }
+      }
+    },
+    {
+      "delay_samples": 1,
+      "delay_ms": 10,
+      "cost": 911.9543029323758,
+      "success": true,
+      "message": "`xtol` termination condition is satisfied.",
+      "scales": {
+        "positive_motor_gear": 3.99643144464263,
+        "negative_motor_gear": 3.9004695328305967,
+        "theta_damping": 2.71422794383747,
+        "alpha_damping": 0.6048441277892702
+      },
+      "trial_errors": {
+        "commissioning_20260930_110534": {
+          "theta_rmse_deg": 32.560167718452334,
+          "alpha_rmse_deg": 23.140476247970497,
+          "theta_final_error_deg": 71.21350675879154,
+          "alpha_final_error_deg": 18.391156902526706
+        },
+        "commissioning_20260930_111747": {
+          "theta_rmse_deg": 16.491379689992623,
+          "alpha_rmse_deg": 201.70785501943192,
+          "theta_final_error_deg": -42.543805797957276,
+          "alpha_final_error_deg": -185.94343517223982
+        },
+        "commissioning_20261002_152615": {
+          "theta_rmse_deg": 16.48547661729016,
+          "alpha_rmse_deg": 335.0336364367503,
+          "theta_final_error_deg": 41.68995455804757,
+          "alpha_final_error_deg": 865.2661161173309
+        }
+      }
+    },
+    {
+      "delay_samples": 2,
+      "delay_ms": 20,
+      "cost": 1396.0110423218666,
+      "success": true,
+      "message": "`xtol` termination condition is satisfied.",
+      "scales": {
+        "positive_motor_gear": 3.9997907274382642,
+        "negative_motor_gear": 3.795997526208893,
+        "theta_damping": 2.4460716851716646,
+        "alpha_damping": 1.499329106582834
+      },
+      "trial_errors": {
+        "commissioning_20260930_110534": {
+          "theta_rmse_deg": 34.441566430362535,
+          "alpha_rmse_deg": 11.685051072253879,
+          "theta_final_error_deg": 83.2863921170282,
+          "alpha_final_error_deg": 5.015658578997105
+        },
+        "commissioning_20260930_111747": {
+          "theta_rmse_deg": 11.126157518844792,
+          "alpha_rmse_deg": 160.31509210793416,
+          "theta_final_error_deg": -13.565342847875014,
+          "alpha_final_error_deg": 191.2462178083275
+        },
+        "commissioning_20261002_152615": {
+          "theta_rmse_deg": 24.495573106191827,
+          "alpha_rmse_deg": 495.17412184233183,
+          "theta_final_error_deg": 67.88175053530144,
+          "alpha_final_error_deg": 927.1983051173356
+        }
+      }
+    },
+    {
+      "delay_samples": 3,
+      "delay_ms": 30,
+      "cost": 1542.1225115104496,
+      "success": true,
+      "message": "`ftol` termination condition is satisfied.",
+      "scales": {
+        "positive_motor_gear": 3.9997838592206705,
+        "negative_motor_gear": 3.8500228566290065,
+        "theta_damping": 2.4683392712124514,
+        "alpha_damping": 3.990833475694704
+      },
+      "trial_errors": {
+        "commissioning_20260930_110534": {
+          "theta_rmse_deg": 31.203292865512715,
+          "alpha_rmse_deg": 12.171345790669653,
+          "theta_final_error_deg": 76.16574574082799,
+          "alpha_final_error_deg": -11.745020337796722
+        },
+        "commissioning_20260930_111747": {
+          "theta_rmse_deg": 10.67207839061315,
+          "alpha_rmse_deg": 155.34430158856873,
+          "theta_final_error_deg": -25.656051652017624,
+          "alpha_final_error_deg": 186.098242504478
+        },
+        "commissioning_20261002_152615": {
+          "theta_rmse_deg": 20.62764118484177,
+          "alpha_rmse_deg": 525.5063181552086,
+          "theta_final_error_deg": 51.242228270490614,
+          "alpha_final_error_deg": 1249.0346361905367
+        }
+      }
+    }
+  ],
+  "best_candidate": {
+    "delay_samples": 1,
+    "delay_ms": 10,
+    "cost": 911.9543029323758,
+    "success": true,
+    "message": "`xtol` termination condition is satisfied.",
+    "scales": {
+      "positive_motor_gear": 3.99643144464263,
+      "negative_motor_gear": 3.9004695328305967,
+      "theta_damping": 2.71422794383747,
+      "alpha_damping": 0.6048441277892702
+    },
+    "trial_errors": {
+      "commissioning_20260930_110534": {
+        "theta_rmse_deg": 32.560167718452334,
+        "alpha_rmse_deg": 23.140476247970497,
+        "theta_final_error_deg": 71.21350675879154,
+        "alpha_final_error_deg": 18.391156902526706
+      },
+      "commissioning_20260930_111747": {
+        "theta_rmse_deg": 16.491379689992623,
+        "alpha_rmse_deg": 201.70785501943192,
+        "theta_final_error_deg": -42.543805797957276,
+        "alpha_final_error_deg": -185.94343517223982
+      },
+      "commissioning_20261002_152615": {
+        "theta_rmse_deg": 16.48547661729016,
+        "alpha_rmse_deg": 335.0336364367503,
+        "theta_final_error_deg": 41.68995455804757,
+        "alpha_final_error_deg": 865.2661161173309
+      }
+    }
+  },
+  "status": "IDENTIFICATION CANDIDATE ONLY; retraining validation required"
+}

@@ -1,0 +1,46 @@
+<mujoco model="furuta_coupled_hardware_supported_v3_payload_50g_r250mm_fitted">
+
+  <compiler meshdir="../meshes" angle="radian" autolimits="true" inertiafromgeom="auto" />
+
+  <option timestep="0.002" gravity="0 0 -9.81" />
+
+  <asset>
+    <mesh name="base" file="Furuta_Base.stl" scale="0.001 0.001 0.001" />
+    <mesh name="arm" file="Furuta_RotArm.stl" scale="0.001 0.001 0.001" />
+    <mesh name="pendulum" file="Furuta_Pendulum.stl" scale="0.001 0.001 0.001" refpos="0 0 280" />
+  </asset>
+
+  <worldbody>
+    <body name="base" pos="0 0 0">
+      <geom type="mesh" mesh="base" contype="0" conaffinity="0" />
+      <body name="arm" pos="0 0 0">
+        <joint name="theta" type="hinge" axis="0 0 1" damping="0.05739224299413036" stiffness="0.01310644200418058" frictionloss="0.001682380675175251" />
+        <inertial pos="0.090000 0 0" mass="0.280400" diaginertia="0.000001000 0.002245537 0.002245537" />
+        <geom type="mesh" mesh="arm" pos="0 0 0.379141" quat="0 0 0 1" contype="0" conaffinity="0" />
+        <body name="pendulum" pos="0.245000 0.0000969 0.4060917">
+          <joint name="alpha" type="hinge" axis="1 0 0" damping="0.0007505814670235667" />
+          <!--
+            Rigid-body point-mass approximation for the measured payload:
+              original pendulum: 0.020 kg, COM 0.147 m, I_com,x 0.000144060 kg m^2
+              payload:           0.050 kg at 0.250 m from the alpha hinge
+              combined mass:     0.070 kg
+              combined COM:      0.2205714286 m
+              combined I_com,x:  0.0002956171 kg m^2
+              combined I_hinge:  0.0037012400 kg m^2
+            Payload intrinsic inertia is unknown and is conservatively treated
+            as a point mass.  The alpha axis is body x.
+          -->
+          <inertial pos="0 0 -0.220571428571429" mass="0.070000" diaginertia="0.000295617142857 0.000295617142857 0.000000100" />
+          <geom type="mesh" mesh="pendulum" quat="0.707106781 0 0 -0.707106781" contype="0" conaffinity="0" />
+          <site name="payload_com" type="sphere" pos="0 0 -0.250000" size="0.012" rgba="0.85 0.15 0.15 1" />
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <motor name="arm_motor_positive" joint="theta" gear="0.7844480027204053" ctrllimited="true" ctrlrange="0 1" />
+    <motor name="arm_motor_negative" joint="theta" gear="0.8185347505305083" ctrllimited="true" ctrlrange="-1 0" />
+  </actuator>
+
+</mujoco>

@@ -1,0 +1,5 @@
+{
+  "positive_deadzone_pwm": 48.8,
+  "negative_deadzone_pwm": 58.66,
+  "mapping_implemented_by": "companion simulation/controller code before MuJoCo actuators"
+}

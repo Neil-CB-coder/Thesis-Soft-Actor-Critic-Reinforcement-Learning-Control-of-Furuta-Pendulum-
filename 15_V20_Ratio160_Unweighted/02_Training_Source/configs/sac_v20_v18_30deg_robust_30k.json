@@ -1,0 +1,192 @@
+{
+  "run_name": "furuta_sac_v20_v18_30deg_robust",
+  "seed": 202611215,
+  "model": "v18_observation_aware_unweighted",
+  "environment": {
+    "episode_time_s": 10.0,
+    "theta_limit_deg": 155.0,
+    "observation_theta_scale_deg": 155.0,
+    "theta_limit_penalty": 750.0,
+    "theta_guard_deg": 130.0,
+    "theta_guard_penalty_weight": 3.0,
+    "theta_velocity_scale_deg_s": 400.0,
+    "alpha_velocity_scale_deg_s": 800.0,
+    "nominal_command_delay_steps": 1,
+    "command_queue_observation_steps": 1,
+    "encoder_counts_per_revolution": 4096,
+    "velocity_filter_cutoff_hz": 15.0,
+    "capture_angle_deg": 30.0,
+    "capture_loss_angle_deg": 30.0,
+    "stable_theta_limit_deg": 30.0,
+    "stable_theta_dot_deg_s": 45.0,
+    "reward_weights": {
+      "angle": 1.0,
+      "energy": 1.0,
+      "energy_progress": 8.0,
+      "energy_gate_inner_deg": 15.0,
+      "energy_gate_outer_deg": 45.0,
+      "upright_bonus": 2.0,
+      "stable_bonus": 8.0,
+      "theta": 0.03,
+      "theta_dot": 0.0005,
+      "alpha_dot": 0.0001,
+      "action": 0.0005,
+      "capture_alpha_dot": 0.08,
+      "capture_theta": 0.20,
+      "capture_theta_dot": 0.03,
+      "capture_action": 0.15,
+      "action_delta": 0.0,
+      "capture_action_delta": 0.50,
+      "capture_center_progress": 2.0,
+      "capture_outward_motion": 2.0,
+      "capture_retention": 2.0,
+      "capture_event_bonus": 8.0,
+      "capture_loss": 100.0,
+      "incipient_fall": 3.0,
+      "incipient_recovery": 1.0,
+      "incipient_inner_deg": 5.0,
+      "incipient_outer_deg": 30.0
+    },
+    "initialization": {
+      "theta_deg": [-10.0, 10.0],
+      "theta_dot_deg_s": [-5.0, 5.0],
+      "alpha_dot_deg_s": [-5.0, 5.0],
+      "alpha_ranges_deg": {
+        "upright": [-15.0, 15.0],
+        "near": [-60.0, 60.0],
+        "capture_ccw": [-12.0, 12.0],
+        "capture_recovery": [25.0, 45.0],
+        "incipient_negative": [-25.0, -5.0],
+        "incipient_positive": [5.0, 25.0],
+        "middle": [-120.0, 120.0],
+        "uniform": [-180.0, 180.0],
+        "downward": [170.0, 190.0]
+      },
+      "theta_ranges_deg": {
+        "upright": [-75.0, 25.0],
+        "near": [-80.0, 30.0],
+        "capture_ccw": [-75.0, -15.0],
+        "capture_recovery": [-85.0, -25.0],
+        "incipient_negative": [-30.0, 30.0],
+        "incipient_positive": [-30.0, 30.0],
+        "middle": [-80.0, 40.0],
+        "uniform": [-90.0, 90.0],
+        "downward": [-10.0, 10.0]
+      },
+      "velocity_ranges_deg_s": {
+        "upright": {
+          "theta_dot_deg_s": [-240.0, 240.0],
+          "alpha_dot_deg_s": [-360.0, 360.0]
+        },
+        "near": {
+          "theta_dot_deg_s": [-260.0, 260.0],
+          "alpha_dot_deg_s": [-420.0, 420.0]
+        },
+        "capture_ccw": {
+          "theta_dot_deg_s": [-220.0, 80.0],
+          "alpha_dot_deg_s": [-340.0, -120.0]
+        },
+        "capture_recovery": {
+          "theta_dot_deg_s": [60.0, 240.0],
+          "alpha_dot_deg_s": [220.0, 480.0]
+        },
+        "incipient_negative": {
+          "theta_dot_deg_s": [-60.0, 60.0],
+          "alpha_dot_deg_s": [-180.0, -30.0]
+        },
+        "incipient_positive": {
+          "theta_dot_deg_s": [-60.0, 60.0],
+          "alpha_dot_deg_s": [30.0, 180.0]
+        },
+        "middle": {
+          "theta_dot_deg_s": [-220.0, 220.0],
+          "alpha_dot_deg_s": [-320.0, 320.0]
+        },
+        "uniform": {
+          "theta_dot_deg_s": [-160.0, 160.0],
+          "alpha_dot_deg_s": [-240.0, 240.0]
+        },
+        "downward": {
+          "theta_dot_deg_s": [-5.0, 5.0],
+          "alpha_dot_deg_s": [-5.0, 5.0]
+        }
+      },
+      "curriculum": [
+        {
+          "until_progress": 0.5,
+          "probabilities": {
+            "upright": 0.10,
+            "near": 0.10,
+            "capture_ccw": 0.05,
+            "capture_recovery": 0.05,
+            "incipient_negative": 0.10,
+            "incipient_positive": 0.10,
+            "downward": 0.50
+          }
+        },
+        {
+          "until_progress": 1.0,
+          "probabilities": {
+            "upright": 0.10,
+            "near": 0.10,
+            "capture_ccw": 0.05,
+            "capture_recovery": 0.05,
+            "incipient_negative": 0.075,
+            "incipient_positive": 0.075,
+            "middle": 0.0,
+            "downward": 0.55
+          }
+        }
+      ]
+    },
+    "domain_randomization": {
+      "positive_gear_multiplier": [0.75, 1.5],
+      "negative_gear_multiplier": [0.75, 1.5],
+      "theta_damping_multiplier": [0.4, 1.3],
+      "alpha_damping_multiplier": [0.15, 1.2],
+      "positive_deadzone_pwm": [38.0, 58.0],
+      "negative_deadzone_pwm": [36.0, 58.0],
+      "theta_frictionloss_dynamic": [0.0004, 0.0025],
+      "theta_frictionloss_static": [0.003, 0.012],
+      "theta_stribeck_velocity_rad_s": [0.04, 0.18],
+      "actuator_time_constant_s": [0.002, 0.035],
+      "command_delay_steps": [1, 1],
+      "curriculum": [
+        {"until_progress": 1.0, "strength": 0.5}
+      ]
+    }
+  },
+  "agent": {
+    "hidden_dim": 256,
+    "learning_rate": 0.0003,
+    "actor_learning_rate": 0.0000005,
+    "critic_learning_rate": 0.0003,
+    "alpha_learning_rate": 0.00005,
+    "actor_q_scale": 20.0,
+    "actor_sac_weight": 0.02,
+    "actor_anchor_weight": 0.0,
+    "actor_anchor_upright_weight": 5.0,
+    "actor_anchor_swing_weight": 100.0,
+    "actor_anchor_upright_angle_deg": 15.0,
+    "actor_anchor_max_mse": null,
+    "actor_symmetry_weight": 0.0,
+    "actor_centering_weight": 0.0,
+    "gamma": 0.998,
+    "tau": 0.005
+  },
+  "training": {
+    "total_steps": 30000,
+    "replay_capacity": 80000,
+    "batch_size": 256,
+    "warmup_steps": 1000,
+    "update_after": 1000,
+    "actor_update_after": 5001,
+    "actor_update_interval": 4,
+    "updates_per_step": 1,
+    "eval_interval": 5000,
+    "eval_episodes": 5,
+    "diagnostic_eval_modes": [],
+    "checkpoint_interval": 5000,
+    "log_interval": 1000
+  }
+}

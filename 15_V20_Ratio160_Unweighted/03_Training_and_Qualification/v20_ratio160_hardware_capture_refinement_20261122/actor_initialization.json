@@ -1,0 +1,8 @@
+{
+  "source_checkpoint": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v18_observation_aware\\training_runs\\v20_delay_centered_hard_extended_20261121\\best_observed_ratio_160.pt",
+  "source_global_step": 5000,
+  "scope": "actor_critics_targets_and_temperature",
+  "replay": "fresh",
+  "optimizers": "fresh",
+  "zero_initialized_observation_inputs": 0
+}

@@ -1,0 +1,349 @@
+{
+  "status": "PASS",
+  "method": "Offline policy screening only; no plant simulation and no claim of hardware success. Lower screen score is better.",
+  "reference": {
+    "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\checkpoints\\v8_online_payload_50g_r250mm_u000005.pt",
+    "sha256": "04D48A5BF15FE53D0171F246BB37F4E12EE1542F2229A8538EE2E68DAC742998",
+    "online_update_count": 5,
+    "simulation_batch_fraction": 0.5,
+    "hardware_transition_count": 13560,
+    "nominal_state_count": 7500,
+    "successful_trajectory_imitation": {
+      "count": 317,
+      "mae": 0.10574490778230436,
+      "rmse": 0.2317141907664702,
+      "max_abs": 1.9869389533996582,
+      "sign_agreement": 0.9614147909967846
+    },
+    "near_upright_imitation": {
+      "count": 42,
+      "mae": 0.053935074380465915,
+      "rmse": 0.2634468457103864,
+      "max_abs": 1.5505594611167908,
+      "sign_agreement": 0.9761904761904762
+    },
+    "guard_centering": {
+      "count": 446,
+      "mean_centering_command": 0.14227065570535546,
+      "center_directed_fraction": 0.5717488789237668
+    },
+    "guard_near_upright_centering": {
+      "count": 161,
+      "mean_centering_command": -0.3141914832851161,
+      "center_directed_fraction": 0.32919254658385094
+    },
+    "screen_score_lower_is_better": 0.15967998216277027
+  },
+  "successful_hardware_episodes": [
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\artifacts\\payload_50g_r250mm_batch03\\commissioning_20261023_222607.csv",
+      "sha256": "6DCDEA4136A61FF605349DB6819288EAFF0B9D99D58422BF06C481C309FAA6E9",
+      "state_start": 0,
+      "state_count": 159,
+      "near_upright_count": 20,
+      "recorded_action_reversals": 12
+    },
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\artifacts\\payload_50g_r250mm_batch03\\commissioning_20261023_222712.csv",
+      "sha256": "B05BADEC4B026CE625CEA61773474F0DE79ACCD78C106A368672F09D093B4155",
+      "state_start": 159,
+      "state_count": 158,
+      "near_upright_count": 22,
+      "recorded_action_reversals": 10
+    }
+  ],
+  "successful_state_count": 317,
+  "near_upright_state_count": 42,
+  "guard_evaluation": {
+    "state_source_checkpoint": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\checkpoints\\v8_online_payload_50g_r250mm_hw75_guard75_u000005.pt",
+    "theta_normalization_deg": 155.0,
+    "guard_eval_deg": 75.0,
+    "guard_state_count": 446,
+    "guard_near_upright_state_count": 161,
+    "positive_command_accelerates_positive_theta": true
+  },
+  "candidates": [
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\checkpoints\\v8_online_payload_50g_r250mm_hw75_guard75_u000025.pt",
+      "sha256": "E618EA8CEE0FD5DA6242D6289DB9C21B78439343E52CA7BC6DA09216098E2018",
+      "online_update_count": 25,
+      "simulation_batch_fraction": 0.25,
+      "hardware_transition_count": 14248,
+      "finite_latest_losses": true,
+      "latest_losses": {
+        "critic_1_loss": 13116.994140625,
+        "critic_2_loss": 7509.90185546875,
+        "actor_loss": -1426.4266357421875,
+        "alpha_loss": 0.1843341737985611,
+        "alpha": 0.948279082775116
+      },
+      "nominal_drift_from_reference": {
+        "count": 7500,
+        "mae": 0.011116502830331835,
+        "rmse": 0.02180357968758109,
+        "max_abs": 0.19430634379386902,
+        "sign_agreement": 0.9991878722252301
+      },
+      "successful_trajectory_imitation": {
+        "count": 317,
+        "mae": 0.10631961726263306,
+        "rmse": 0.23533181345180876,
+        "max_abs": 1.9869389533996582,
+        "sign_agreement": 0.9581993569131833
+      },
+      "near_upright_imitation": {
+        "count": 42,
+        "mae": 0.053935116955212185,
+        "rmse": 0.2634468457114225,
+        "max_abs": 1.5505594611167908,
+        "sign_agreement": 0.9761904761904762
+      },
+      "guard_centering": {
+        "count": 446,
+        "mean_centering_command": 0.13960205310863763,
+        "center_directed_fraction": 0.5695067264573991
+      },
+      "guard_near_upright_centering": {
+        "count": 161,
+        "mean_centering_command": -0.3140026834209143,
+        "center_directed_fraction": 0.32919254658385094
+      },
+      "guard_centering_change_from_reference": -0.002668602596717834,
+      "guard_near_upright_centering_change_from_reference": 0.00018879986420178296,
+      "deterministic_reversals_by_episode": [
+        2,
+        2
+      ],
+      "mean_abs_change_from_reference_on_success_states": 0.017336688935756683,
+      "successful_mae_improvement_from_reference": -0.0005747094803287001,
+      "near_upright_mae_improvement_from_reference": -4.25747462701187e-08,
+      "screen_score_lower_is_better": 0.16581298563301117
+    },
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\checkpoints\\v8_online_payload_50g_r250mm_hw75_guard75_u000045.pt",
+      "sha256": "279B20E5DE5386B55383FAA470F00AB378FE14BC39D5ABA11A0DE843A434E669",
+      "online_update_count": 45,
+      "simulation_batch_fraction": 0.25,
+      "hardware_transition_count": 14248,
+      "finite_latest_losses": true,
+      "latest_losses": {
+        "critic_1_loss": 8972.087890625,
+        "critic_2_loss": 5025.3359375,
+        "actor_loss": -1432.185302734375,
+        "alpha_loss": 0.16952991485595703,
+        "alpha": 0.951373279094696
+      },
+      "nominal_drift_from_reference": {
+        "count": 7500,
+        "mae": 0.053689754469591816,
+        "rmse": 0.10180905779053309,
+        "max_abs": 0.49095942080020905,
+        "sign_agreement": 0.9756361667569031
+      },
+      "successful_trajectory_imitation": {
+        "count": 317,
+        "mae": 0.11074239557920382,
+        "rmse": 0.24516704606974987,
+        "max_abs": 1.9869389533996582,
+        "sign_agreement": 0.9581993569131833
+      },
+      "near_upright_imitation": {
+        "count": 42,
+        "mae": 0.05393546322981516,
+        "rmse": 0.26344684573118166,
+        "max_abs": 1.5505594611167908,
+        "sign_agreement": 0.9761904761904762
+      },
+      "guard_centering": {
+        "count": 446,
+        "mean_centering_command": 0.11807731205530698,
+        "center_directed_fraction": 0.5582959641255605
+      },
+      "guard_near_upright_centering": {
+        "count": 161,
+        "mean_centering_command": -0.3549326235046668,
+        "center_directed_fraction": 0.30434782608695654
+      },
+      "guard_centering_change_from_reference": -0.02419334365004848,
+      "guard_near_upright_centering_change_from_reference": -0.04074114021955072,
+      "deterministic_reversals_by_episode": [
+        4,
+        4
+      ],
+      "mean_abs_change_from_reference_on_success_states": 0.04489952698349953,
+      "successful_mae_improvement_from_reference": -0.004997487796899458,
+      "near_upright_mae_improvement_from_reference": -3.8884934924765524e-07,
+      "screen_score_lower_is_better": 0.19152273604381487
+    },
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\checkpoints\\v8_online_payload_50g_r250mm_hw75_guard75_u000065.pt",
+      "sha256": "568BFFD048A566DCE541B1BF932F1C52F0C91CA01BA2D9551A115FECE8BF1FB2",
+      "online_update_count": 65,
+      "simulation_batch_fraction": 0.25,
+      "hardware_transition_count": 14248,
+      "finite_latest_losses": true,
+      "latest_losses": {
+        "critic_1_loss": 6329.16796875,
+        "critic_2_loss": 2918.37890625,
+        "actor_loss": -1443.851806640625,
+        "alpha_loss": 0.14653441309928894,
+        "alpha": 0.9539299607276917
+      },
+      "nominal_drift_from_reference": {
+        "count": 7500,
+        "mae": 0.08419350128258424,
+        "rmse": 0.1634003533434555,
+        "max_abs": 0.7737013101577759,
+        "sign_agreement": 0.9551976177585273
+      },
+      "successful_trajectory_imitation": {
+        "count": 317,
+        "mae": 0.1118742108494866,
+        "rmse": 0.2481046612016428,
+        "max_abs": 1.9869389533996582,
+        "sign_agreement": 0.9581993569131833
+      },
+      "near_upright_imitation": {
+        "count": 42,
+        "mae": 0.05393673621472858,
+        "rmse": 0.26344684598671386,
+        "max_abs": 1.5505594611167908,
+        "sign_agreement": 0.9761904761904762
+      },
+      "guard_centering": {
+        "count": 446,
+        "mean_centering_command": 0.10167817290738693,
+        "center_directed_fraction": 0.5538116591928252
+      },
+      "guard_near_upright_centering": {
+        "count": 161,
+        "mean_centering_command": -0.3857807723793739,
+        "center_directed_fraction": 0.2919254658385093
+      },
+      "guard_centering_change_from_reference": -0.04059248279796854,
+      "guard_near_upright_centering_change_from_reference": -0.07158928909425782,
+      "deterministic_reversals_by_episode": [
+        4,
+        4
+      ],
+      "mean_abs_change_from_reference_on_success_states": 0.0466945618391037,
+      "successful_mae_improvement_from_reference": -0.006129303067182235,
+      "near_upright_mae_improvement_from_reference": -1.6618342626659177e-06,
+      "screen_score_lower_is_better": 0.2079076977055073
+    },
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\checkpoints\\v8_online_payload_50g_r250mm_hw75_guard75_u000085.pt",
+      "sha256": "1CC28C677A37C66B020CD76D08BAA9BD3A51CE765096EFD0163379186E701E77",
+      "online_update_count": 85,
+      "simulation_batch_fraction": 0.25,
+      "hardware_transition_count": 14248,
+      "finite_latest_losses": true,
+      "latest_losses": {
+        "critic_1_loss": 28103.52734375,
+        "critic_2_loss": 24529.64453125,
+        "actor_loss": -1423.8636474609375,
+        "alpha_loss": 0.1497197300195694,
+        "alpha": 0.9560939073562622
+      },
+      "nominal_drift_from_reference": {
+        "count": 7500,
+        "mae": 0.09798622235090006,
+        "rmse": 0.19086049174579836,
+        "max_abs": 0.9084849059581757,
+        "sign_agreement": 0.9459935029778018
+      },
+      "successful_trajectory_imitation": {
+        "count": 317,
+        "mae": 0.11180801865018974,
+        "rmse": 0.24578103296671042,
+        "max_abs": 1.9869389533996582,
+        "sign_agreement": 0.954983922829582
+      },
+      "near_upright_imitation": {
+        "count": 42,
+        "mae": 0.05393842359383901,
+        "rmse": 0.2634468467655321,
+        "max_abs": 1.5505594611167908,
+        "sign_agreement": 0.9761904761904762
+      },
+      "guard_centering": {
+        "count": 446,
+        "mean_centering_command": 0.1019770709772682,
+        "center_directed_fraction": 0.5515695067264574
+      },
+      "guard_near_upright_centering": {
+        "count": 161,
+        "mean_centering_command": -0.393915675140871,
+        "center_directed_fraction": 0.2919254658385093
+      },
+      "guard_centering_change_from_reference": -0.040293584728087264,
+      "guard_near_upright_centering_change_from_reference": -0.07972419185575491,
+      "deterministic_reversals_by_episode": [
+        4,
+        4
+      ],
+      "mean_abs_change_from_reference_on_success_states": 0.04734722152352333,
+      "successful_mae_improvement_from_reference": -0.006063110867885385,
+      "near_upright_mae_improvement_from_reference": -3.349213373096682e-06,
+      "screen_score_lower_is_better": 0.21473955341947878
+    },
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\checkpoints\\v8_online_payload_50g_r250mm_hw75_guard75_u000105.pt",
+      "sha256": "CEF7CA6DB4A618B8AD501455FD151F71D7D25D465A43B0E4FFAFF99EA4D53C73",
+      "online_update_count": 105,
+      "simulation_batch_fraction": 0.25,
+      "hardware_transition_count": 14248,
+      "finite_latest_losses": true,
+      "latest_losses": {
+        "critic_1_loss": 8483.5048828125,
+        "critic_2_loss": 6746.529296875,
+        "actor_loss": -1418.891357421875,
+        "alpha_loss": 0.12375633418560028,
+        "alpha": 0.9579994082450867
+      },
+      "nominal_drift_from_reference": {
+        "count": 7500,
+        "mae": 0.09972951517589002,
+        "rmse": 0.19579280340297212,
+        "max_abs": 0.9553230106830597,
+        "sign_agreement": 0.9459935029778018
+      },
+      "successful_trajectory_imitation": {
+        "count": 317,
+        "mae": 0.1079466151432002,
+        "rmse": 0.23615548883673892,
+        "max_abs": 1.9869389533996582,
+        "sign_agreement": 0.954983922829582
+      },
+      "near_upright_imitation": {
+        "count": 42,
+        "mae": 0.053940411834489735,
+        "rmse": 0.26344684833679394,
+        "max_abs": 1.5505594611167908,
+        "sign_agreement": 0.9761904761904762
+      },
+      "guard_centering": {
+        "count": 446,
+        "mean_centering_command": 0.11928371119114828,
+        "center_directed_fraction": 0.5605381165919282
+      },
+      "guard_near_upright_centering": {
+        "count": 161,
+        "mean_centering_command": -0.37985022088385517,
+        "center_directed_fraction": 0.2981366459627329
+      },
+      "guard_centering_change_from_reference": -0.022986944514207186,
+      "guard_near_upright_centering_change_from_reference": -0.06565873759873908,
+      "deterministic_reversals_by_episode": [
+        4,
+        4
+      ],
+      "mean_abs_change_from_reference_on_success_states": 0.0380602702498436,
+      "successful_mae_improvement_from_reference": -0.002201707360895838,
+      "near_upright_mae_improvement_from_reference": -5.337454023819632e-06,
+      "screen_score_lower_is_better": 0.21175178456563493
+    }
+  ],
+  "selected_for_next_hardware_gate": null,
+  "selection_decision": "no candidate improved both successful-trajectory and near-upright imitation while beating the reference screen score"
+}

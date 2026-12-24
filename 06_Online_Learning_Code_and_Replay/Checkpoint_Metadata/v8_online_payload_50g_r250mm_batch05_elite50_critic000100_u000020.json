@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "source_checkpoint": "checkpoints\\v8_online_payload_50g_r250mm_batch05_elite50_critic000100_u000015.pt",
+  "source_checkpoint_sha256": "602B9AA26625C01C3A8FC2626D2010FB0002F0BBC3DB28965D9BAFA215BB04D2",
+  "updates_executed": 5,
+  "update_mode": "full",
+  "saved": true,
+  "batch_size": 256,
+  "learning_rate_scale": 0.1,
+  "source_simulation_batch_fraction": 0.25,
+  "simulation_batch_fraction": 0.25,
+  "condition_sampling_weights": {
+    "nominal_no_payload": 0.5,
+    "payload_50g_r250mm": 0.125,
+    "payload_50g_r250mm_elite": 0.25,
+    "payload_50g_r250mm_failure": 0.125
+  },
+  "effective_learning_rates": {
+    "actor": 2.9999999999999997e-05,
+    "critic_1": 2.9999999999999997e-05,
+    "critic_2": 2.9999999999999997e-05,
+    "alpha": 2.9999999999999997e-05
+  },
+  "simulation_replay_count": 90000,
+  "condition_counts": {
+    "nominal_no_payload": 7500,
+    "payload_50g_r250mm": 3211,
+    "payload_50g_r250mm_elite": 788,
+    "payload_50g_r250mm_failure": 1170
+  },
+  "priority_sampling": null,
+  "newly_imported_hardware_datasets": [],
+  "hardware_transition_count": 17476,
+  "source_online_update_count": 15,
+  "source_critic_recalibration_update_count": 100,
+  "validation_state_count": 640,
+  "deterministic_action_change_mean": 0.006787387188524008,
+  "deterministic_action_change_max": 0.03361460566520691,
+  "latest_losses": {
+    "critic_1_loss": 34133.43359375,
+    "critic_2_loss": 33071.4765625,
+    "actor_loss": -1512.2623291015625,
+    "alpha_loss": 0.09719669818878174,
+    "alpha": 0.9471097588539124
+  },
+  "output": "checkpoints\\v8_online_payload_50g_r250mm_batch05_elite50_critic000100_u000020.pt",
+  "output_sha256": "6AA7528E82152729983547D573BC53443FD395D4B246C8286B573AB1078111DB"
+}

@@ -1,0 +1,29 @@
+{
+  "format": "furuta_v18_observation_aware_deterministic_actor_numpy_v1",
+  "controller_version": "V20-RATIO160",
+  "checkpoint_step": 5000,
+  "source_run": "furuta_sac_v20_v18_delay_centered",
+  "source_checkpoint": "best_observed_ratio_160.pt",
+  "selection_status": "experimental single-SAC delay-aware candidate; hard-seed simulation 100% swing-up, 0 capture losses, 7.168 s balance within +/-30 deg theta, 9.836 PWM delta RMS; not fully qualified",
+  "state_order": [
+    "theta_over_limit",
+    "sin_alpha",
+    "cos_alpha",
+    "theta_dot_over_scale",
+    "alpha_dot_over_scale",
+    "pending_command_1"
+  ],
+  "observation_size": 6,
+  "command_queue_observation_steps": 1,
+  "theta_limit_deg": 155.0,
+  "theta_velocity_scale_deg_s": 400.0,
+  "alpha_velocity_scale_deg_s": 800.0,
+  "theta_guard_deg": 130.0,
+  "encoder_counts_per_revolution": 4096,
+  "velocity_filter_cutoff_hz": 15.0,
+  "nominal_command_delay_steps": 1,
+  "downward_policy_action": -0.829338014125824,
+  "export_validation_max_abs_action_error": 8.031725883483887e-06,
+  "source_checkpoint_sha256": "df629b5a36603fec1e45178b5bc1aa2cbf1cfb7731500c9f981299bf93b9183e",
+  "exported_npz_sha256": "b6627ea643c06e865aef3e4b95b921d709bda52504dd837a5c0bd6179d94804f"
+}

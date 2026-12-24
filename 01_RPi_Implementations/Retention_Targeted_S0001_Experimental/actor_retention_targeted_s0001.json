@@ -1,0 +1,30 @@
+{
+  "format": "furuta_v11_delay_aware_deterministic_actor_numpy_v1",
+  "policy_label": "RETENTION_TARGETED_S0001_EXPERIMENTAL",
+  "source_checkpoint": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\06_Online_Learning_Code_and_Replay\\Retention_V20_V11_20261123\\Targeted_Upright_Refinement_20261123\\targeted_s0001.pt",
+  "source_checkpoint_sha256": "8CF1FFB7258C3DAEF48CD01E341E2D9C44E941CCF2B3CB1CC217CF442ACD0583",
+  "checkpoint_step": 240000,
+  "retention_distillation_steps": 1,
+  "state_order": [
+    "theta_over_limit",
+    "sin_alpha",
+    "cos_alpha",
+    "theta_dot_over_scale",
+    "alpha_dot_over_scale",
+    "pending_command_1",
+    "pending_command_2"
+  ],
+  "theta_limit_deg": 155.0,
+  "observation_theta_scale_deg": 155.0,
+  "theta_velocity_scale_deg_s": 400.0,
+  "alpha_velocity_scale_deg_s": 800.0,
+  "nominal_command_delay_steps": 2,
+  "command_queue_observation_steps": 2,
+  "theta_guard_deg": 130.0,
+  "expanded_simulation_success_rate_pct": 100.0,
+  "expanded_simulation_theta_limit_rate_pct": 0.0,
+  "expanded_unweighted_upright_balance_mean_s": 7.648,
+  "strict_8s_holding_gate_pass": false,
+  "hardware_status": "experimental staged commissioning only",
+  "actor_sha256": "FDB44598C61F038F3EB4DE79454FA77DB5CC250F876D720C05765533283F0A1F"
+}

@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "source_checkpoint": "checkpoints\\v8_online_payload_50g_r250mm_u000005.pt",
+  "source_checkpoint_sha256": "04D48A5BF15FE53D0171F246BB37F4E12EE1542F2229A8538EE2E68DAC742998",
+  "updates_executed": 100,
+  "update_mode": "critic-only",
+  "saved": true,
+  "batch_size": 256,
+  "learning_rate_scale": 0.1,
+  "source_simulation_batch_fraction": 0.5,
+  "simulation_batch_fraction": 0.25,
+  "condition_sampling_weights": {
+    "nominal_no_payload": 0.5,
+    "payload_50g_r250mm": 0.5
+  },
+  "effective_learning_rates": {
+    "actor": 2.9999999999999997e-05,
+    "critic_1": 2.9999999999999997e-05,
+    "critic_2": 2.9999999999999997e-05,
+    "alpha": 2.9999999999999997e-05
+  },
+  "simulation_replay_count": 90000,
+  "condition_counts": {
+    "nominal_no_payload": 7500,
+    "payload_50g_r250mm": 7472
+  },
+  "priority_sampling": null,
+  "actor_regularization": null,
+  "newly_imported_hardware_datasets": [
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\datasets\\payload_50g_r250mm_u000005_batch03.npz",
+      "sha256": "B63C4889D61BA7DA475F31D8510ACD6D2145D78F381FBD3A40C07F42F03A8900",
+      "transition_count": 688,
+      "condition_counts": {
+        "payload_50g_r250mm": 688
+      }
+    },
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\datasets\\payload_50g_r250mm_u000005_batch04.npz",
+      "sha256": "CDBDBDEA48C7B4AE47E237FEE2C8366C20DCF5024E75F7524350CE193C6EC580",
+      "transition_count": 649,
+      "condition_counts": {
+        "payload_50g_r250mm": 649
+      }
+    },
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\datasets\\payload_50g_r250mm_u000005_batch05.npz",
+      "sha256": "CF4F4D92AF61C9C9AE39BBE19A04093BF96C7D5045715C5A17322D2A5923C8B9",
+      "transition_count": 621,
+      "condition_counts": {
+        "payload_50g_r250mm": 621
+      }
+    },
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\datasets\\payload_50g_r250mm_batch06_seeds26_45.npz",
+      "sha256": "3A2C3E01547182B7FC6D808DCF2D7326344BFB8334597FF3444591B4A8701DDB",
+      "transition_count": 2837,
+      "condition_counts": {
+        "payload_50g_r250mm": 2837
+      }
+    },
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\datasets\\payload_50g_r250mm_batch07_seeds46_55.npz",
+      "sha256": "F109164EBAA841D80B1DB9F82F3A4A060FE8201513A0F6B8E01572A9C1C1E06F",
+      "transition_count": 1424,
+      "condition_counts": {
+        "payload_50g_r250mm": 1424
+      }
+    }
+  ],
+  "hardware_transition_count": 19779,
+  "source_online_update_count": 5,
+  "source_critic_recalibration_update_count": 0,
+  "validation_state_count": 384,
+  "deterministic_action_change_mean": 0.0,
+  "deterministic_action_change_max": 0.0,
+  "latest_losses": {
+    "critic_1_loss": 5335.974609375,
+    "critic_2_loss": 3388.089111328125,
+    "alpha": 0.9448772072792053
+  },
+  "output": "checkpoints\\v8_online_payload_50g_r250mm_allhw_conservative_critic000100_u000005.pt",
+  "output_sha256": "A2F54D9B720805724EB2B4E2870C89742AA45E6A7AE5C9BD2EC30F41870E4668"
+}

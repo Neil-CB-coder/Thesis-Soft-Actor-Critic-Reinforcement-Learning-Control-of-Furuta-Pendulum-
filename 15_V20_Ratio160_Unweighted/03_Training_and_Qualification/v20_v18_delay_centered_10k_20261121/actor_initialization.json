@@ -1,0 +1,8 @@
+{
+  "source_checkpoint": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v18_observation_aware\\training_runs\\v18_hardware_capture_refinement_tight_80k_20261119\\checkpoints\\step_000045000.pt",
+  "source_global_step": 45000,
+  "scope": "actor_only",
+  "replay": "fresh",
+  "optimizers": "fresh",
+  "zero_initialized_observation_inputs": 1
+}

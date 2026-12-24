@@ -1,0 +1,18 @@
+{
+  "selected_checkpoint": "checkpoints/step_000260000.pt",
+  "selection_reason": "Best safety/performance tradeoff among 100-percent successful late checkpoints",
+  "downward_success_pct": 100.0,
+  "downward_swing_up_time_mean_s": 2.4169999999999554,
+  "downward_stabilization_time_mean_s": 2.5119999999999445,
+  "downward_balance_time_mean_s": 7.497999999999886,
+  "downward_max_abs_theta_mean_deg": 84.11651511946961,
+  "downward_max_abs_theta_max_deg": 87.66807346899826,
+  "downward_theta_guard_episode_pct": 0.0,
+  "downward_theta_limit_pct": 0.0,
+  "upright_success_pct": 100.0,
+  "upright_balance_time_mean_s": 9.888999999999834,
+  "middle_success_pct": 100.0,
+  "middle_balance_time_mean_s": 8.67399999999986,
+  "training_exploration_theta_limit_pct": 19.74,
+  "deployment_status": "simulation_candidate_pending expanded deterministic and parameter-robustness evaluation"
+}

@@ -1,0 +1,22 @@
+{
+  "config": {
+    "serial_port": "COM4",
+    "theta_zero_count": 2832,
+    "theta_direction": -1,
+    "alpha_down_count": 2924,
+    "alpha_raw_clockwise_sign": 1,
+    "legacy_raw_to_mujoco_sign": -1,
+    "b_alpha": 0.001543
+  },
+  "profile": "positive",
+  "command": "RUN_POSITIVE",
+  "status": "complete",
+  "stop_reason": "COMPLETE",
+  "firmware": "READY,COUPLED_V3,2832,-1",
+  "rest_check": {
+    "theta_mean_deg": 1.7578125,
+    "alpha_mean_deg": 179.82421875,
+    "theta_motion_deg": 0.0,
+    "alpha_motion_deg": 0.0
+  }
+}

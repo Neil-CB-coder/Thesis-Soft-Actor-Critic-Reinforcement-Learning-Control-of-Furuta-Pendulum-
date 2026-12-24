@@ -1,0 +1,13 @@
+{
+  "implementation_required": true,
+  "theta_stiffness": 0.0,
+  "theta_friction_formula": "dynamic + (static - dynamic) * exp(-(abs(theta_dot) / transition_velocity)^2)",
+  "actuator_state_formula": "u_state += (1 - exp(-dt / tau)) * (mapped_action - u_state)",
+  "warning": "candidate.xml stores static friction only; runtime must implement both formulas",
+  "parameters": {
+    "theta_frictionloss_dynamic": 0.001357255473850483,
+    "theta_frictionloss_static": 0.006348381306689352,
+    "theta_stribeck_velocity_rad_s": 0.1,
+    "actuator_time_constant_s": 0.07212272233554393
+  }
+}

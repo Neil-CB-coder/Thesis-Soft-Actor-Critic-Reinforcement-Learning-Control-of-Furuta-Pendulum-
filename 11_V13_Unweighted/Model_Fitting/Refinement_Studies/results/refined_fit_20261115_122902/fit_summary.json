@@ -1,0 +1,44 @@
+{
+  "status": "development comparison only; validation_v2 not collected",
+  "selected_delay_steps": 0,
+  "selected_cost": 0.6039813814523529,
+  "parameters": {
+    "K_tau_positive": 0.13407159210282737,
+    "K_tau_negative": 0.1686363179505186,
+    "b_theta": 0.019610392939825555,
+    "b_alpha": 0.0010648599158631885,
+    "positive_deadzone_pwm": 59.02695134756734,
+    "negative_deadzone_pwm": 65.36912751677846,
+    "theta_stiffness": 0.0013808966558656725,
+    "theta_frictionloss_powered": 2.1903739191472572e-05,
+    "theta_frictionloss_idle": 0.0001318951967532632,
+    "alpha_frictionloss": 0.0008706952233243643
+  },
+  "mean_powered_rmse": {
+    "theta_rmse_deg": 1.5957099939951016,
+    "alpha_rmse_deg": 3.214544799910406,
+    "theta_dot_rmse_deg_s": 7.896624451806917,
+    "alpha_dot_rmse_deg_s": 19.73353365195913
+  },
+  "mean_passive_rmse": {
+    "theta_rmse_deg": 0.6606756422123724,
+    "alpha_rmse_deg": 2.888751443227596,
+    "theta_dot_rmse_deg_s": 3.938445303777955,
+    "alpha_dot_rmse_deg_s": 10.153945178164639
+  },
+  "previous_development_candidate": {
+    "name": "fit_20261114_130825",
+    "mean_powered_rmse": {
+      "theta_rmse_deg": 1.543274752761105,
+      "alpha_rmse_deg": 3.601798139433562,
+      "theta_dot_rmse_deg_s": 7.547678687228171,
+      "alpha_dot_rmse_deg_s": 23.01472673843267
+    },
+    "mean_passive_rmse": {
+      "theta_rmse_deg": 0.59335208518403,
+      "alpha_rmse_deg": 2.7827627178887444,
+      "theta_dot_rmse_deg_s": 3.6373295861292774,
+      "alpha_dot_rmse_deg_s": 10.922409894255674
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "method": "Identical evenly spaced replay batch and identical target-action RNG seed for every checkpoint.",
+  "evaluation_replay_checkpoint": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\checkpoints\\v8_online_payload_50g_r250mm_hw75_batch05_uprightcenter_w2_u000005.pt",
+  "batch_composition": {
+    "simulation": 64,
+    "nominal_no_payload": 96,
+    "payload_50g_r250mm": 96,
+    "total": 256
+  },
+  "torch_seed": 20261025,
+  "results": [
+    {
+      "checkpoint": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\checkpoints\\v8_online_payload_50g_r250mm_hw75_batch05_uprightcenter_w2_u000005.pt",
+      "critic_recalibration_update_count": 0,
+      "critic_1_td_mse": 25312.123046875,
+      "critic_2_td_mse": 24135.998046875,
+      "mean_twin_td_mse": 24724.060546875
+    },
+    {
+      "checkpoint": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\checkpoints\\v8_online_payload_50g_r250mm_hw75_batch05_uprightcenter_w2_critic000025_u000005.pt",
+      "critic_recalibration_update_count": 25,
+      "critic_1_td_mse": 24484.998046875,
+      "critic_2_td_mse": 23491.013671875,
+      "mean_twin_td_mse": 23988.005859375
+    },
+    {
+      "checkpoint": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\checkpoints\\v8_online_payload_50g_r250mm_hw75_batch05_uprightcenter_w2_critic000050_u000005.pt",
+      "critic_recalibration_update_count": 50,
+      "critic_1_td_mse": 23497.666015625,
+      "critic_2_td_mse": 23207.20703125,
+      "mean_twin_td_mse": 23352.4365234375
+    },
+    {
+      "checkpoint": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\checkpoints\\v8_online_payload_50g_r250mm_hw75_batch05_uprightcenter_w2_critic000075_u000005.pt",
+      "critic_recalibration_update_count": 75,
+      "critic_1_td_mse": 23028.357421875,
+      "critic_2_td_mse": 22919.626953125,
+      "mean_twin_td_mse": 22973.9921875
+    },
+    {
+      "checkpoint": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\checkpoints\\v8_online_payload_50g_r250mm_hw75_batch05_uprightcenter_w2_critic000100_u000005.pt",
+      "critic_recalibration_update_count": 100,
+      "critic_1_td_mse": 22725.64453125,
+      "critic_2_td_mse": 22704.732421875,
+      "mean_twin_td_mse": 22715.1884765625
+    }
+  ],
+  "selected_lowest_mean_twin_td_mse": {
+    "checkpoint": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\checkpoints\\v8_online_payload_50g_r250mm_hw75_batch05_uprightcenter_w2_critic000100_u000005.pt",
+    "critic_recalibration_update_count": 100,
+    "critic_1_td_mse": 22725.64453125,
+    "critic_2_td_mse": 22704.732421875,
+    "mean_twin_td_mse": 22715.1884765625
+  }
+}

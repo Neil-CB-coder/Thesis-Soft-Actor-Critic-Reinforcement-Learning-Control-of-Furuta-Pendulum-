@@ -1,0 +1,155 @@
+[
+  {
+    "role": "passive_damping",
+    "trial": "passive_side_a_20261112_151022",
+    "file": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Passive_Damping\\Side_A\\passive_side_a_20261112_151022\\trial.csv",
+    "theta_rmse_deg": 0.44442452720465025,
+    "alpha_rmse_deg": 2.096996219796765,
+    "theta_dot_rmse_deg_s": 2.2940717109117266,
+    "alpha_dot_rmse_deg_s": 5.0372215424791404
+  },
+  {
+    "role": "passive_damping",
+    "trial": "passive_side_a_20261112_151145",
+    "file": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Passive_Damping\\Side_A\\passive_side_a_20261112_151145\\trial.csv",
+    "theta_rmse_deg": 0.5865641662639739,
+    "alpha_rmse_deg": 3.0940351332359244,
+    "theta_dot_rmse_deg_s": 3.1341919954143793,
+    "alpha_dot_rmse_deg_s": 9.555031971110527
+  },
+  {
+    "role": "passive_damping",
+    "trial": "passive_side_a_20261113_114829",
+    "file": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Passive_Damping\\Side_A\\passive_side_a_20261113_114829\\trial.csv",
+    "theta_rmse_deg": 0.5932836069585065,
+    "alpha_rmse_deg": 2.856070466007745,
+    "theta_dot_rmse_deg_s": 3.7649998963208766,
+    "alpha_dot_rmse_deg_s": 17.128586616207798
+  },
+  {
+    "role": "passive_damping",
+    "trial": "passive_side_b_20261113_115300",
+    "file": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Passive_Damping\\Side_B\\passive_side_b_20261113_115300\\trial.csv",
+    "theta_rmse_deg": 0.6335256500292645,
+    "alpha_rmse_deg": 3.0763730842744157,
+    "theta_dot_rmse_deg_s": 3.841431660837336,
+    "alpha_dot_rmse_deg_s": 4.789305320851176
+  },
+  {
+    "role": "passive_damping",
+    "trial": "passive_side_b_20261113_115325",
+    "file": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Passive_Damping\\Side_B\\passive_side_b_20261113_115325\\trial.csv",
+    "theta_rmse_deg": 0.8501901138034509,
+    "alpha_rmse_deg": 2.981170265450866,
+    "theta_dot_rmse_deg_s": 5.35440186080269,
+    "alpha_dot_rmse_deg_s": 9.39162230232641
+  },
+  {
+    "role": "passive_damping",
+    "trial": "passive_side_b_20261113_115349",
+    "file": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Passive_Damping\\Side_B\\passive_side_b_20261113_115349\\trial.csv",
+    "theta_rmse_deg": 0.856065789014388,
+    "alpha_rmse_deg": 3.2278634905998618,
+    "theta_dot_rmse_deg_s": 5.241574698380719,
+    "alpha_dot_rmse_deg_s": 15.021903316012777
+  },
+  {
+    "role": "powered_dynamics",
+    "trial": "p80_20261113_133306",
+    "file": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\p80\\p80_20261113_133306\\trial.csv",
+    "theta_rmse_deg": 0.664413331771138,
+    "alpha_rmse_deg": 0.6719772446103495,
+    "theta_dot_rmse_deg_s": 4.637843587952858,
+    "alpha_dot_rmse_deg_s": 8.085883620366982
+  },
+  {
+    "role": "powered_dynamics",
+    "trial": "p80_20261113_133450",
+    "file": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\p80\\p80_20261113_133450\\trial.csv",
+    "theta_rmse_deg": 0.5730064748476836,
+    "alpha_rmse_deg": 0.7129620579521733,
+    "theta_dot_rmse_deg_s": 4.399463063902923,
+    "alpha_dot_rmse_deg_s": 8.704183217903827
+  },
+  {
+    "role": "powered_dynamics",
+    "trial": "n80_20261113_133330",
+    "file": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\n80\\n80_20261113_133330\\trial.csv",
+    "theta_rmse_deg": 0.5274234047598964,
+    "alpha_rmse_deg": 1.795168755772196,
+    "theta_dot_rmse_deg_s": 4.104984850430718,
+    "alpha_dot_rmse_deg_s": 7.549098358246985
+  },
+  {
+    "role": "powered_dynamics",
+    "trial": "n80_20261113_133515",
+    "file": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\n80\\n80_20261113_133515\\trial.csv",
+    "theta_rmse_deg": 0.673321504975135,
+    "alpha_rmse_deg": 1.5629713817947288,
+    "theta_dot_rmse_deg_s": 4.458165222744503,
+    "alpha_dot_rmse_deg_s": 6.946121220860327
+  },
+  {
+    "role": "powered_dynamics",
+    "trial": "p100_20261113_133354",
+    "file": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\p100\\p100_20261113_133354\\trial.csv",
+    "theta_rmse_deg": 1.2945472871770083,
+    "alpha_rmse_deg": 1.6254523857119278,
+    "theta_dot_rmse_deg_s": 6.760858358839925,
+    "alpha_dot_rmse_deg_s": 16.60701543368795
+  },
+  {
+    "role": "powered_dynamics",
+    "trial": "p100_20261113_133540",
+    "file": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\p100\\p100_20261113_133540\\trial.csv",
+    "theta_rmse_deg": 1.0520220310284414,
+    "alpha_rmse_deg": 1.6705023186484675,
+    "theta_dot_rmse_deg_s": 6.166124621494277,
+    "alpha_dot_rmse_deg_s": 16.059758125657385
+  },
+  {
+    "role": "powered_dynamics",
+    "trial": "n100_20261113_133417",
+    "file": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\n100\\n100_20261113_133417\\trial.csv",
+    "theta_rmse_deg": 1.2375427935863936,
+    "alpha_rmse_deg": 3.049948777227815,
+    "theta_dot_rmse_deg_s": 7.4257758190730065,
+    "alpha_dot_rmse_deg_s": 18.4221052749285
+  },
+  {
+    "role": "powered_dynamics",
+    "trial": "n100_20261113_133601",
+    "file": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Calibration_Trials\\n100\\n100_20261113_133601\\trial.csv",
+    "theta_rmse_deg": 1.2157948013649569,
+    "alpha_rmse_deg": 2.792226139935626,
+    "theta_dot_rmse_deg_s": 7.4122388523773965,
+    "alpha_dot_rmse_deg_s": 18.950098094904074
+  },
+  {
+    "role": "powered_dynamics",
+    "trial": "delay_short_20261113_135538",
+    "file": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Delay_Calibration\\delay_short\\delay_short_20261113_135538\\trial.csv",
+    "theta_rmse_deg": 3.437558346791898,
+    "alpha_rmse_deg": 7.456878776597378,
+    "theta_dot_rmse_deg_s": 14.321015980376371,
+    "alpha_dot_rmse_deg_s": 37.975733335226884
+  },
+  {
+    "role": "powered_dynamics",
+    "trial": "delay_reference_20261113_135617",
+    "file": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Delay_Calibration\\delay_reference\\delay_reference_20261113_135617\\trial.csv",
+    "theta_rmse_deg": 3.391562106615601,
+    "alpha_rmse_deg": 7.104455227119377,
+    "theta_dot_rmse_deg_s": 13.639900406767454,
+    "alpha_dot_rmse_deg_s": 40.06128763986596
+  },
+  {
+    "role": "powered_dynamics",
+    "trial": "delay_long_20261113_135711",
+    "file": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\11_V13_Unweighted\\Hardware_Logs\\Delay_Calibration\\delay_long\\delay_long_20261113_135711\\trial.csv",
+    "theta_rmse_deg": 3.4856178510279667,
+    "alpha_rmse_deg": 6.917449733644424,
+    "theta_dot_rmse_deg_s": 13.536498205916661,
+    "alpha_dot_rmse_deg_s": 37.7075858499016
+  }
+]

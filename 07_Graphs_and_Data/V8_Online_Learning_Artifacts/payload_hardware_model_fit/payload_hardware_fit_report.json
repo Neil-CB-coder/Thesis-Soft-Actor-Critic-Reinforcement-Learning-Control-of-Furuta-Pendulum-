@@ -1,0 +1,643 @@
+{
+  "status": "FIT PASSED HELD-OUT IDENTIFICATION GATE; requires closed-loop policy validation",
+  "source_model": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\single_sac_recalibration\\models\\furuta_hardware_supported_v3_payload_50g_r250mm.xml",
+  "log_directory": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\artifacts\\payload_50g_r250mm_batch07_seeds46_55",
+  "train_seeds": [
+    46,
+    47,
+    49,
+    50,
+    51,
+    53,
+    54
+  ],
+  "holdout_seeds": [
+    48,
+    52,
+    55
+  ],
+  "window_duration_s": 0.2,
+  "window_stride_s": 0.1,
+  "baseline_best": {
+    "delay_samples": 0,
+    "delay_ms": 0,
+    "train": {
+      "aggregate": {
+        "windows": 102,
+        "theta_endpoint_rmse_deg": 12.763588090945941,
+        "alpha_endpoint_rmse_deg": 11.326498109322085,
+        "normalized_score": 2.7927160314679775
+      },
+      "by_log": {
+        "commissioning_20261031_224240": {
+          "seed": 46,
+          "windows": 48,
+          "theta_endpoint_rmse_deg": 15.22597816330734,
+          "alpha_endpoint_rmse_deg": 12.822359294670385
+        },
+        "commissioning_20261031_224342": {
+          "seed": 47,
+          "windows": 9,
+          "theta_endpoint_rmse_deg": 10.517733564511209,
+          "alpha_endpoint_rmse_deg": 10.481484149641037
+        },
+        "commissioning_20261031_224529": {
+          "seed": 49,
+          "windows": 9,
+          "theta_endpoint_rmse_deg": 9.749653876983583,
+          "alpha_endpoint_rmse_deg": 9.671944222210296
+        },
+        "commissioning_20261031_224547": {
+          "seed": 50,
+          "windows": 9,
+          "theta_endpoint_rmse_deg": 9.901535823448873,
+          "alpha_endpoint_rmse_deg": 9.686865665483152
+        },
+        "commissioning_20261031_224612": {
+          "seed": 51,
+          "windows": 9,
+          "theta_endpoint_rmse_deg": 9.965282777731955,
+          "alpha_endpoint_rmse_deg": 9.342085415310418
+        },
+        "commissioning_20261031_224812": {
+          "seed": 53,
+          "windows": 9,
+          "theta_endpoint_rmse_deg": 10.235846426810207,
+          "alpha_endpoint_rmse_deg": 9.749319088280387
+        },
+        "commissioning_20261031_224833": {
+          "seed": 54,
+          "windows": 9,
+          "theta_endpoint_rmse_deg": 10.103311208292903,
+          "alpha_endpoint_rmse_deg": 9.874836067847383
+        }
+      }
+    },
+    "holdout": {
+      "aggregate": {
+        "windows": 27,
+        "theta_endpoint_rmse_deg": 9.661583388679803,
+        "alpha_endpoint_rmse_deg": 9.534932163235151,
+        "normalized_score": 2.1547614848589394
+      },
+      "by_log": {
+        "commissioning_20261031_224446": {
+          "seed": 48,
+          "windows": 9,
+          "theta_endpoint_rmse_deg": 9.320865321453914,
+          "alpha_endpoint_rmse_deg": 9.04541508456
+        },
+        "commissioning_20261031_224742": {
+          "seed": 52,
+          "windows": 9,
+          "theta_endpoint_rmse_deg": 9.882064515414127,
+          "alpha_endpoint_rmse_deg": 10.14158662132174
+        },
+        "commissioning_20261031_224855": {
+          "seed": 55,
+          "windows": 9,
+          "theta_endpoint_rmse_deg": 9.772658353884651,
+          "alpha_endpoint_rmse_deg": 9.384747243412095
+        }
+      }
+    }
+  },
+  "candidate_fits": [
+    {
+      "delay_samples": 0,
+      "delay_ms": 0,
+      "cost": 2.9668681768141245,
+      "success": true,
+      "at_bound": false,
+      "fitted_parameters": [
+        "positive_motor_gear",
+        "negative_motor_gear",
+        "theta_damping",
+        "alpha_damping"
+      ],
+      "fixed_parameters": [
+        "theta_stiffness",
+        "theta_frictionloss"
+      ],
+      "scales": {
+        "positive_motor_gear": 1.8976784112750795,
+        "negative_motor_gear": 1.8875829637446648,
+        "theta_damping": 1.4567832253289772,
+        "theta_stiffness": 1.0,
+        "theta_frictionloss": 1.0,
+        "alpha_damping": 1.1846862546920558
+      },
+      "train": {
+        "aggregate": {
+          "windows": 102,
+          "theta_endpoint_rmse_deg": 4.548861264025831,
+          "alpha_endpoint_rmse_deg": 7.040002600518858,
+          "normalized_score": 1.1503486072175295
+        },
+        "by_log": {
+          "commissioning_20261031_224240": {
+            "seed": 46,
+            "windows": 48,
+            "theta_endpoint_rmse_deg": 5.613620283034186,
+            "alpha_endpoint_rmse_deg": 9.118518655095764
+          },
+          "commissioning_20261031_224342": {
+            "seed": 47,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 3.1131813446704735,
+            "alpha_endpoint_rmse_deg": 4.784960150270218
+          },
+          "commissioning_20261031_224529": {
+            "seed": 49,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 2.7584789933044647,
+            "alpha_endpoint_rmse_deg": 4.26134780081989
+          },
+          "commissioning_20261031_224547": {
+            "seed": 50,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 3.373886542682552,
+            "alpha_endpoint_rmse_deg": 4.624189022125582
+          },
+          "commissioning_20261031_224612": {
+            "seed": 51,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 3.238663271060856,
+            "alpha_endpoint_rmse_deg": 3.732741983389481
+          },
+          "commissioning_20261031_224812": {
+            "seed": 53,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 3.902097569592612,
+            "alpha_endpoint_rmse_deg": 4.6104760920956815
+          },
+          "commissioning_20261031_224833": {
+            "seed": 54,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 3.4703715485115048,
+            "alpha_endpoint_rmse_deg": 4.540697798121412
+          }
+        }
+      },
+      "holdout": {
+        "aggregate": {
+          "windows": 27,
+          "theta_endpoint_rmse_deg": 3.0405697729983396,
+          "alpha_endpoint_rmse_deg": 4.0409990394077315,
+          "normalized_score": 0.730136503774321
+        },
+        "by_log": {
+          "commissioning_20261031_224446": {
+            "seed": 48,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 3.0060028060917734,
+            "alpha_endpoint_rmse_deg": 3.763260579393251
+          },
+          "commissioning_20261031_224742": {
+            "seed": 52,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 2.71155263545347,
+            "alpha_endpoint_rmse_deg": 4.084435187368059
+          },
+          "commissioning_20261031_224855": {
+            "seed": 55,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 3.368474887593383,
+            "alpha_endpoint_rmse_deg": 4.259610160713894
+          }
+        }
+      }
+    },
+    {
+      "delay_samples": 1,
+      "delay_ms": 10,
+      "cost": 2.8675221654057035,
+      "success": true,
+      "at_bound": false,
+      "fitted_parameters": [
+        "positive_motor_gear",
+        "negative_motor_gear",
+        "theta_damping",
+        "alpha_damping"
+      ],
+      "fixed_parameters": [
+        "theta_stiffness",
+        "theta_frictionloss"
+      ],
+      "scales": {
+        "positive_motor_gear": 2.0989072290103916,
+        "negative_motor_gear": 2.0265896330186015,
+        "theta_damping": 1.5016791154348057,
+        "theta_stiffness": 1.0,
+        "theta_frictionloss": 1.0,
+        "alpha_damping": 0.8246660870974812
+      },
+      "train": {
+        "aggregate": {
+          "windows": 102,
+          "theta_endpoint_rmse_deg": 4.767680767554925,
+          "alpha_endpoint_rmse_deg": 6.4208513479047635,
+          "normalized_score": 1.1495670995515785
+        },
+        "by_log": {
+          "commissioning_20261031_224240": {
+            "seed": 46,
+            "windows": 48,
+            "theta_endpoint_rmse_deg": 6.101081307761437,
+            "alpha_endpoint_rmse_deg": 8.026861376249371
+          },
+          "commissioning_20261031_224342": {
+            "seed": 47,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 3.075930630656218,
+            "alpha_endpoint_rmse_deg": 4.816442985237446
+          },
+          "commissioning_20261031_224529": {
+            "seed": 49,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 2.5423885802529034,
+            "alpha_endpoint_rmse_deg": 4.295572995702025
+          },
+          "commissioning_20261031_224547": {
+            "seed": 50,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 3.1668221449236644,
+            "alpha_endpoint_rmse_deg": 4.735723299190963
+          },
+          "commissioning_20261031_224612": {
+            "seed": 51,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 2.8578062088566716,
+            "alpha_endpoint_rmse_deg": 3.8445559700423932
+          },
+          "commissioning_20261031_224812": {
+            "seed": 53,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 3.6538744274744515,
+            "alpha_endpoint_rmse_deg": 4.757697845198548
+          },
+          "commissioning_20261031_224833": {
+            "seed": 54,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 3.408827187319727,
+            "alpha_endpoint_rmse_deg": 4.70322220663883
+          }
+        }
+      },
+      "holdout": {
+        "aggregate": {
+          "windows": 27,
+          "theta_endpoint_rmse_deg": 2.8817074027664766,
+          "alpha_endpoint_rmse_deg": 4.152962818133887,
+          "normalized_score": 0.7103805345688958
+        },
+        "by_log": {
+          "commissioning_20261031_224446": {
+            "seed": 48,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 2.8420133934792196,
+            "alpha_endpoint_rmse_deg": 3.966201635127695
+          },
+          "commissioning_20261031_224742": {
+            "seed": 52,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 2.564552386108285,
+            "alpha_endpoint_rmse_deg": 4.015510629661219
+          },
+          "commissioning_20261031_224855": {
+            "seed": 55,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 3.2029273478598244,
+            "alpha_endpoint_rmse_deg": 4.459396761782455
+          }
+        }
+      }
+    },
+    {
+      "delay_samples": 2,
+      "delay_ms": 20,
+      "cost": 3.1230799133403195,
+      "success": true,
+      "at_bound": false,
+      "fitted_parameters": [
+        "positive_motor_gear",
+        "negative_motor_gear",
+        "theta_damping",
+        "alpha_damping"
+      ],
+      "fixed_parameters": [
+        "theta_stiffness",
+        "theta_frictionloss"
+      ],
+      "scales": {
+        "positive_motor_gear": 2.328161025999699,
+        "negative_motor_gear": 2.156719634385459,
+        "theta_damping": 1.5228969259436853,
+        "theta_stiffness": 1.0,
+        "theta_frictionloss": 1.0,
+        "alpha_damping": 0.48644294687204576
+      },
+      "train": {
+        "aggregate": {
+          "windows": 102,
+          "theta_endpoint_rmse_deg": 5.4902280610582475,
+          "alpha_endpoint_rmse_deg": 6.373443905193239,
+          "normalized_score": 1.2696109792466765
+        },
+        "by_log": {
+          "commissioning_20261031_224240": {
+            "seed": 46,
+            "windows": 48,
+            "theta_endpoint_rmse_deg": 7.350812216300826,
+            "alpha_endpoint_rmse_deg": 7.833962685565496
+          },
+          "commissioning_20261031_224342": {
+            "seed": 47,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 3.1361728017639434,
+            "alpha_endpoint_rmse_deg": 4.943274105465479
+          },
+          "commissioning_20261031_224529": {
+            "seed": 49,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 2.4371971534536256,
+            "alpha_endpoint_rmse_deg": 4.429369034865095
+          },
+          "commissioning_20261031_224547": {
+            "seed": 50,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 2.7018663546483075,
+            "alpha_endpoint_rmse_deg": 4.813512576164192
+          },
+          "commissioning_20261031_224612": {
+            "seed": 51,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 2.5586424457273265,
+            "alpha_endpoint_rmse_deg": 4.103605326224457
+          },
+          "commissioning_20261031_224812": {
+            "seed": 53,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 3.630787646297864,
+            "alpha_endpoint_rmse_deg": 5.006864099394273
+          },
+          "commissioning_20261031_224833": {
+            "seed": 54,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 3.2600057558081836,
+            "alpha_endpoint_rmse_deg": 4.891179557458726
+          }
+        }
+      },
+      "holdout": {
+        "aggregate": {
+          "windows": 27,
+          "theta_endpoint_rmse_deg": 2.699066158373354,
+          "alpha_endpoint_rmse_deg": 4.348495242082019,
+          "normalized_score": 0.6931756154072007
+        },
+        "by_log": {
+          "commissioning_20261031_224446": {
+            "seed": 48,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 2.632024725241539,
+            "alpha_endpoint_rmse_deg": 4.176974171789488
+          },
+          "commissioning_20261031_224742": {
+            "seed": 52,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 2.2975342052665364,
+            "alpha_endpoint_rmse_deg": 4.091144045568359
+          },
+          "commissioning_20261031_224855": {
+            "seed": 55,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 3.1062287106998983,
+            "alpha_endpoint_rmse_deg": 4.748016404546635
+          }
+        }
+      }
+    },
+    {
+      "delay_samples": 3,
+      "delay_ms": 30,
+      "cost": 3.914941507798064,
+      "success": true,
+      "at_bound": false,
+      "fitted_parameters": [
+        "positive_motor_gear",
+        "negative_motor_gear",
+        "theta_damping",
+        "alpha_damping"
+      ],
+      "fixed_parameters": [
+        "theta_stiffness",
+        "theta_frictionloss"
+      ],
+      "scales": {
+        "positive_motor_gear": 2.591808394237699,
+        "negative_motor_gear": 2.298016593745126,
+        "theta_damping": 1.5461979371084476,
+        "theta_stiffness": 1.0,
+        "theta_frictionloss": 1.0,
+        "alpha_damping": 0.2004823766916559
+      },
+      "train": {
+        "aggregate": {
+          "windows": 102,
+          "theta_endpoint_rmse_deg": 6.59906345891024,
+          "alpha_endpoint_rmse_deg": 7.237985927944228,
+          "normalized_score": 1.5052541128726942
+        },
+        "by_log": {
+          "commissioning_20261031_224240": {
+            "seed": 46,
+            "windows": 48,
+            "theta_endpoint_rmse_deg": 9.065982254952708,
+            "alpha_endpoint_rmse_deg": 9.126603391513482
+          },
+          "commissioning_20261031_224342": {
+            "seed": 47,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 3.2881336639074035,
+            "alpha_endpoint_rmse_deg": 5.2125976380634285
+          },
+          "commissioning_20261031_224529": {
+            "seed": 49,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 2.5689090385952267,
+            "alpha_endpoint_rmse_deg": 4.724138319273745
+          },
+          "commissioning_20261031_224547": {
+            "seed": 50,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 2.5997743480429496,
+            "alpha_endpoint_rmse_deg": 5.028601014405912
+          },
+          "commissioning_20261031_224612": {
+            "seed": 51,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 2.3125079743479287,
+            "alpha_endpoint_rmse_deg": 4.376245427799867
+          },
+          "commissioning_20261031_224812": {
+            "seed": 53,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 3.773684534761562,
+            "alpha_endpoint_rmse_deg": 5.368434319625464
+          },
+          "commissioning_20261031_224833": {
+            "seed": 54,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 3.379949113308686,
+            "alpha_endpoint_rmse_deg": 5.171958035749969
+          }
+        }
+      },
+      "holdout": {
+        "aggregate": {
+          "windows": 27,
+          "theta_endpoint_rmse_deg": 2.736908061150049,
+          "alpha_endpoint_rmse_deg": 4.5728566223649105,
+          "normalized_score": 0.7132578820416855
+        },
+        "by_log": {
+          "commissioning_20261031_224446": {
+            "seed": 48,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 2.558643892541706,
+            "alpha_endpoint_rmse_deg": 4.409059273487156
+          },
+          "commissioning_20261031_224742": {
+            "seed": 52,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 2.574317151785599,
+            "alpha_endpoint_rmse_deg": 4.289541841250217
+          },
+          "commissioning_20261031_224855": {
+            "seed": 55,
+            "windows": 9,
+            "theta_endpoint_rmse_deg": 3.049299893212518,
+            "alpha_endpoint_rmse_deg": 4.989296561757026
+          }
+        }
+      }
+    }
+  ],
+  "best_candidate": {
+    "delay_samples": 2,
+    "delay_ms": 20,
+    "cost": 3.1230799133403195,
+    "success": true,
+    "at_bound": false,
+    "fitted_parameters": [
+      "positive_motor_gear",
+      "negative_motor_gear",
+      "theta_damping",
+      "alpha_damping"
+    ],
+    "fixed_parameters": [
+      "theta_stiffness",
+      "theta_frictionloss"
+    ],
+    "scales": {
+      "positive_motor_gear": 2.328161025999699,
+      "negative_motor_gear": 2.156719634385459,
+      "theta_damping": 1.5228969259436853,
+      "theta_stiffness": 1.0,
+      "theta_frictionloss": 1.0,
+      "alpha_damping": 0.48644294687204576
+    },
+    "train": {
+      "aggregate": {
+        "windows": 102,
+        "theta_endpoint_rmse_deg": 5.4902280610582475,
+        "alpha_endpoint_rmse_deg": 6.373443905193239,
+        "normalized_score": 1.2696109792466765
+      },
+      "by_log": {
+        "commissioning_20261031_224240": {
+          "seed": 46,
+          "windows": 48,
+          "theta_endpoint_rmse_deg": 7.350812216300826,
+          "alpha_endpoint_rmse_deg": 7.833962685565496
+        },
+        "commissioning_20261031_224342": {
+          "seed": 47,
+          "windows": 9,
+          "theta_endpoint_rmse_deg": 3.1361728017639434,
+          "alpha_endpoint_rmse_deg": 4.943274105465479
+        },
+        "commissioning_20261031_224529": {
+          "seed": 49,
+          "windows": 9,
+          "theta_endpoint_rmse_deg": 2.4371971534536256,
+          "alpha_endpoint_rmse_deg": 4.429369034865095
+        },
+        "commissioning_20261031_224547": {
+          "seed": 50,
+          "windows": 9,
+          "theta_endpoint_rmse_deg": 2.7018663546483075,
+          "alpha_endpoint_rmse_deg": 4.813512576164192
+        },
+        "commissioning_20261031_224612": {
+          "seed": 51,
+          "windows": 9,
+          "theta_endpoint_rmse_deg": 2.5586424457273265,
+          "alpha_endpoint_rmse_deg": 4.103605326224457
+        },
+        "commissioning_20261031_224812": {
+          "seed": 53,
+          "windows": 9,
+          "theta_endpoint_rmse_deg": 3.630787646297864,
+          "alpha_endpoint_rmse_deg": 5.006864099394273
+        },
+        "commissioning_20261031_224833": {
+          "seed": 54,
+          "windows": 9,
+          "theta_endpoint_rmse_deg": 3.2600057558081836,
+          "alpha_endpoint_rmse_deg": 4.891179557458726
+        }
+      }
+    },
+    "holdout": {
+      "aggregate": {
+        "windows": 27,
+        "theta_endpoint_rmse_deg": 2.699066158373354,
+        "alpha_endpoint_rmse_deg": 4.348495242082019,
+        "normalized_score": 0.6931756154072007
+      },
+      "by_log": {
+        "commissioning_20261031_224446": {
+          "seed": 48,
+          "windows": 9,
+          "theta_endpoint_rmse_deg": 2.632024725241539,
+          "alpha_endpoint_rmse_deg": 4.176974171789488
+        },
+        "commissioning_20261031_224742": {
+          "seed": 52,
+          "windows": 9,
+          "theta_endpoint_rmse_deg": 2.2975342052665364,
+          "alpha_endpoint_rmse_deg": 4.091144045568359
+        },
+        "commissioning_20261031_224855": {
+          "seed": 55,
+          "windows": 9,
+          "theta_endpoint_rmse_deg": 3.1062287106998983,
+          "alpha_endpoint_rmse_deg": 4.748016404546635
+        }
+      }
+    }
+  },
+  "heldout_normalized_score_improvement_fraction": 0.6783051765691926,
+  "accepted_for_policy_validation": true,
+  "absolute_parameters": {
+    "positive_motor_gear": 0.7844480027204053,
+    "negative_motor_gear": 0.8185347505305083,
+    "theta_damping": 0.057392242994130364,
+    "theta_stiffness": 0.013106442004180584,
+    "theta_frictionloss": 0.0016823806751752512,
+    "alpha_damping": 0.0007505814670235667
+  },
+  "candidate_xml": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\artifacts\\payload_hardware_model_fit\\furuta_payload_50g_r250mm_hardware_fitted_candidate.xml"
+}

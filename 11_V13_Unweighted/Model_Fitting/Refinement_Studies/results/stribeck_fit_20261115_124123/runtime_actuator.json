@@ -1,0 +1,8 @@
+{
+  "implementation_required": true,
+  "theta_friction_formula": "dynamic + (static - dynamic) * exp(-(abs(theta_dot) / transition_velocity)^2)",
+  "theta_frictionloss_dynamic": 1.8586882176251745e-05,
+  "theta_frictionloss_static": 0.00031231687916825245,
+  "theta_stribeck_velocity_rad_s": 0.03,
+  "warning": "candidate.xml stores static friction. The environment must update theta frictionloss at each MuJoCo substep using this formula."
+}

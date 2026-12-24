@@ -1,0 +1,9 @@
+{
+  "serial_port": "COM4",
+  "theta_zero_count": 2832,
+  "theta_direction": -1,
+  "alpha_down_count": null,
+  "alpha_raw_clockwise_sign": null,
+  "legacy_raw_to_mujoco_sign": null,
+  "b_alpha": 0.001543
+}

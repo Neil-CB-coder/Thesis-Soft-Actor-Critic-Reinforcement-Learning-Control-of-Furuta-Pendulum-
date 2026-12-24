@@ -1,0 +1,14 @@
+{
+  "format": "furuta_v8_deterministic_actor_numpy_v1",
+  "checkpoint_step": 260000,
+  "state_order": [
+    "theta_over_limit",
+    "sin_alpha",
+    "cos_alpha",
+    "theta_dot_over_scale",
+    "alpha_dot_over_scale"
+  ],
+  "theta_limit_deg": 155.0,
+  "theta_velocity_scale_deg_s": 400.0,
+  "alpha_velocity_scale_deg_s": 800.0
+}

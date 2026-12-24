@@ -1,0 +1,29 @@
+{
+  "format": "furuta_v8_stochastic_actor_numpy_v2",
+  "source_label": "V8 online payload 50g r250mm u000020",
+  "source_checkpoint": "checkpoints\\v8_online_payload_50g_r250mm_u000020.pt",
+  "source_checkpoint_sha256": "DDC874F0D9416681D203B84A49309BD02254B3D002282C18524AAB37AFA45C1A",
+  "checkpoint_step": 260020,
+  "checkpoint_episode": 285,
+  "online_update_count": 20,
+  "state_order": [
+    "theta_over_limit",
+    "sin_alpha",
+    "cos_alpha",
+    "theta_dot_over_scale",
+    "alpha_dot_over_scale"
+  ],
+  "theta_limit_deg": 155.0,
+  "theta_velocity_scale_deg_s": 400.0,
+  "alpha_velocity_scale_deg_s": 800.0,
+  "supports_deterministic_mean": true,
+  "supports_stochastic_sample": true,
+  "log_std_clip": [
+    -20.0,
+    2.0
+  ],
+  "downward_mean_pre_tanh": -1.3463517427444458,
+  "downward_log_std": -0.9374178647994995,
+  "downward_deterministic_action": -0.8731894493103027,
+  "actor_sha256": "B7C187FBC4115E17A628580FA068D2FA3F146D3523BBBDE08D787D45B75A493C"
+}

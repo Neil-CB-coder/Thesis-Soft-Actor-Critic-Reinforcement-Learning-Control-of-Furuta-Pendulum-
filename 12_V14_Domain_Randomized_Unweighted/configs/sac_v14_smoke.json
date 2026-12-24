@@ -1,0 +1,88 @@
+{
+  "run_name": "furuta_sac_v14_smoke",
+  "seed": 202611159,
+  "model": "v14_domain_randomized_unweighted",
+  "environment": {
+    "episode_time_s": 1.0,
+    "theta_limit_deg": 170.0,
+    "observation_theta_scale_deg": 170.0,
+    "theta_limit_penalty": 750.0,
+    "theta_guard_deg": 145.0,
+    "theta_guard_penalty_weight": 3.0,
+    "theta_velocity_scale_deg_s": 400.0,
+    "alpha_velocity_scale_deg_s": 800.0,
+    "nominal_command_delay_steps": 1,
+    "command_queue_observation_steps": 0,
+    "capture_angle_deg": 90.0,
+    "stable_theta_limit_deg": 100.0,
+    "stable_theta_dot_deg_s": 50.0,
+    "reward_weights": {
+      "angle": 1.0,
+      "energy": 0.35,
+      "upright_bonus": 4.0,
+      "stable_bonus": 25.0,
+      "theta": 0.03,
+      "theta_dot": 0.002,
+      "alpha_dot": 0.005,
+      "action": 0.002,
+      "capture_alpha_dot": 0.25,
+      "capture_theta": 0.3,
+      "capture_theta_dot": 0.02,
+      "capture_action": 2.0,
+      "action_delta": 0.02
+    },
+    "initialization": {
+      "theta_deg": [-10.0, 10.0],
+      "theta_dot_deg_s": [-5.0, 5.0],
+      "alpha_dot_deg_s": [-5.0, 5.0],
+      "alpha_ranges_deg": {
+        "upright": [-15.0, 15.0],
+        "near": [-60.0, 60.0],
+        "middle": [-120.0, 120.0],
+        "uniform": [-180.0, 180.0],
+        "downward": [170.0, 190.0]
+      },
+      "curriculum": [
+        {"until_progress": 1.0, "probabilities": {"downward": 1.0}}
+      ]
+    },
+    "domain_randomization": {
+      "positive_gear_multiplier": [0.75, 1.25],
+      "negative_gear_multiplier": [0.75, 1.25],
+      "theta_damping_multiplier": [0.6, 1.4],
+      "alpha_damping_multiplier": [0.6, 1.6],
+      "positive_deadzone_pwm": [38.0, 54.0],
+      "negative_deadzone_pwm": [36.0, 53.0],
+      "theta_frictionloss_dynamic": [0.0005, 0.003],
+      "theta_frictionloss_static": [0.004, 0.012],
+      "theta_stribeck_velocity_rad_s": [0.03, 0.15],
+      "actuator_time_constant_s": [0.02, 0.12],
+      "command_delay_steps": [0, 2],
+      "curriculum": [
+        {"until_progress": 0.2, "strength": 0.25},
+        {"until_progress": 0.5, "strength": 0.6},
+        {"until_progress": 1.0, "strength": 1.0}
+      ]
+    }
+  },
+  "agent": {
+    "hidden_dim": 64,
+    "learning_rate": 0.0003,
+    "alpha_learning_rate": 0.0003,
+    "gamma": 0.998,
+    "tau": 0.005
+  },
+  "training": {
+    "total_steps": 600,
+    "replay_capacity": 2000,
+    "batch_size": 64,
+    "warmup_steps": 100,
+    "update_after": 100,
+    "updates_per_step": 1,
+    "eval_interval": 300,
+    "eval_episodes": 2,
+    "diagnostic_eval_modes": ["upright"],
+    "checkpoint_interval": 300,
+    "log_interval": 100
+  }
+}

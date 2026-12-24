@@ -1,0 +1,166 @@
+{
+  "simulation": {
+    "baseline": {
+      "episodes": 10,
+      "swing_up_success_rate_pct": 100.0,
+      "stable_at_end_rate_pct": 100.0,
+      "theta_limit_failures": 0,
+      "swing_up_time_mean_s": 2.4169999999999554,
+      "stabilization_time_mean_s": 2.5119999999999445,
+      "balance_time_mean_s": 7.497999999999886,
+      "max_abs_theta_mean_deg": 84.11651307041286,
+      "max_abs_theta_max_deg": 87.6680666388091,
+      "pwm_sign_changes_mean": 10.4,
+      "mean_abs_command": 0.3600629014177946
+    },
+    "capture_slew_0.40": {
+      "episodes": 10,
+      "swing_up_success_rate_pct": 100.0,
+      "stable_at_end_rate_pct": 100.0,
+      "theta_limit_failures": 0,
+      "swing_up_time_mean_s": 2.4169999999999554,
+      "stabilization_time_mean_s": 2.5159999999999445,
+      "balance_time_mean_s": 7.496999999999884,
+      "max_abs_theta_mean_deg": 84.11651307041286,
+      "max_abs_theta_max_deg": 87.6680666388091,
+      "pwm_sign_changes_mean": 10.0,
+      "mean_abs_command": 0.3599510967810731
+    },
+    "capture_slew_0.25": {
+      "episodes": 10,
+      "swing_up_success_rate_pct": 100.0,
+      "stable_at_end_rate_pct": 100.0,
+      "theta_limit_failures": 0,
+      "swing_up_time_mean_s": 2.4169999999999554,
+      "stabilization_time_mean_s": 2.5529999999999404,
+      "balance_time_mean_s": 7.466999999999885,
+      "max_abs_theta_mean_deg": 84.11651307041286,
+      "max_abs_theta_max_deg": 87.6680666388091,
+      "pwm_sign_changes_mean": 10.0,
+      "mean_abs_command": 0.3590835152946529
+    },
+    "capture_slew_0.15": {
+      "episodes": 10,
+      "swing_up_success_rate_pct": 100.0,
+      "stable_at_end_rate_pct": 100.0,
+      "theta_limit_failures": 0,
+      "swing_up_time_mean_s": 2.4169999999999554,
+      "stabilization_time_mean_s": 2.610999999999934,
+      "balance_time_mean_s": 7.409999999999886,
+      "max_abs_theta_mean_deg": 84.11651307041286,
+      "max_abs_theta_max_deg": 87.6680666388091,
+      "pwm_sign_changes_mean": 10.2,
+      "mean_abs_command": 0.3597967066494934
+    },
+    "capture_slew_0.10": {
+      "episodes": 10,
+      "swing_up_success_rate_pct": 100.0,
+      "stable_at_end_rate_pct": 90.0,
+      "theta_limit_failures": 0,
+      "swing_up_time_mean_s": 2.4169999999999554,
+      "stabilization_time_mean_s": 5.536666666666353,
+      "balance_time_mean_s": 4.08899999999995,
+      "max_abs_theta_mean_deg": 84.67589258607748,
+      "max_abs_theta_max_deg": 91.1730328529145,
+      "pwm_sign_changes_mean": 28.6,
+      "mean_abs_command": 0.4961649297487317
+    },
+    "capture_ema_20ms": {
+      "episodes": 10,
+      "swing_up_success_rate_pct": 100.0,
+      "stable_at_end_rate_pct": 100.0,
+      "theta_limit_failures": 0,
+      "swing_up_time_mean_s": 2.4169999999999554,
+      "stabilization_time_mean_s": 2.5629999999999393,
+      "balance_time_mean_s": 7.453999999999885,
+      "max_abs_theta_mean_deg": 84.11651307041286,
+      "max_abs_theta_max_deg": 87.6680666388091,
+      "pwm_sign_changes_mean": 10.0,
+      "mean_abs_command": 0.358882953769489
+    },
+    "capture_ema_40ms": {
+      "episodes": 10,
+      "swing_up_success_rate_pct": 100.0,
+      "stable_at_end_rate_pct": 100.0,
+      "theta_limit_failures": 0,
+      "swing_up_time_mean_s": 2.4169999999999554,
+      "stabilization_time_mean_s": 2.7019999999999245,
+      "balance_time_mean_s": 7.340999999999887,
+      "max_abs_theta_mean_deg": 84.11651307041286,
+      "max_abs_theta_max_deg": 87.6680666388091,
+      "pwm_sign_changes_mean": 11.4,
+      "mean_abs_command": 0.3562511978826396
+    },
+    "capture_ema_60ms": {
+      "episodes": 10,
+      "swing_up_success_rate_pct": 100.0,
+      "stable_at_end_rate_pct": 100.0,
+      "theta_limit_failures": 0,
+      "swing_up_time_mean_s": 2.4169999999999554,
+      "stabilization_time_mean_s": 2.9289999999998986,
+      "balance_time_mean_s": 7.185999999999892,
+      "max_abs_theta_mean_deg": 84.11651307041286,
+      "max_abs_theta_max_deg": 87.6680666388091,
+      "pwm_sign_changes_mean": 12.0,
+      "mean_abs_command": 0.35960276580248346
+    }
+  },
+  "stage4_trace_replay": {
+    "baseline": {
+      "sign_changes": 81,
+      "mean_abs_command": 0.7911165367081332,
+      "mean_abs_step_change": 0.4051361808824779,
+      "p95_abs_step_change": 1.7334402829408633,
+      "max_abs_step_change": 1.9979535341262817
+    },
+    "capture_slew_0.40": {
+      "sign_changes": 73,
+      "mean_abs_command": 0.5488132275090107,
+      "mean_abs_step_change": 0.30541554346455996,
+      "p95_abs_step_change": 0.4,
+      "max_abs_step_change": 1.9979535341262817
+    },
+    "capture_slew_0.25": {
+      "sign_changes": 63,
+      "mean_abs_command": 0.42119039956919085,
+      "mean_abs_step_change": 0.22239688750187955,
+      "p95_abs_step_change": 0.25,
+      "max_abs_step_change": 1.9979535341262817
+    },
+    "capture_slew_0.15": {
+      "sign_changes": 59,
+      "mean_abs_command": 0.3337517660615364,
+      "mean_abs_step_change": 0.148085007423432,
+      "p95_abs_step_change": 0.15000000000000002,
+      "max_abs_step_change": 1.9979535341262817
+    },
+    "capture_slew_0.10": {
+      "sign_changes": 56,
+      "mean_abs_command": 0.30775287962777725,
+      "mean_abs_step_change": 0.10966403091223394,
+      "p95_abs_step_change": 0.1394427344202994,
+      "max_abs_step_change": 1.9979535341262817
+    },
+    "capture_ema_20ms": {
+      "sign_changes": 73,
+      "mean_abs_command": 0.4704958647384027,
+      "mean_abs_step_change": 0.23858637889260728,
+      "p95_abs_step_change": 0.5296849473142843,
+      "max_abs_step_change": 1.9979535341262817
+    },
+    "capture_ema_40ms": {
+      "sign_changes": 65,
+      "mean_abs_command": 0.3489998292217591,
+      "mean_abs_step_change": 0.16560791803929834,
+      "p95_abs_step_change": 0.2829452346952796,
+      "max_abs_step_change": 1.9979535341262817
+    },
+    "capture_ema_60ms": {
+      "sign_changes": 67,
+      "mean_abs_command": 0.29361615257243817,
+      "mean_abs_step_change": 0.12847028295799828,
+      "p95_abs_step_change": 0.19067503018847815,
+      "max_abs_step_change": 1.9979535341262817
+    }
+  }
+}

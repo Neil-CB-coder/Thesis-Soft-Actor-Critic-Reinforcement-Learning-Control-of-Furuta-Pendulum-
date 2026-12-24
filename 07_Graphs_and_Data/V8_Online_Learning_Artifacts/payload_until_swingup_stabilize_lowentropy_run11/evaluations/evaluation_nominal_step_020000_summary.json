@@ -1,0 +1,23 @@
+{
+  "label": "nominal_step_020000",
+  "initialization_mode": "downward",
+  "episodes": 5,
+  "swing_up_success_rate_pct": 100.0,
+  "swing_up_success_std_pct": 0.0,
+  "swing_up_time_mean_s": 2.3899999999999584,
+  "swing_up_time_std_s": 0.030331501776202863,
+  "stabilization_time_mean_s": 2.511999999999945,
+  "stabilization_time_std_s": 0.034292856398960715,
+  "balance_time_mean_s": 0.19000000000000003,
+  "balance_time_std_s": 0.03405877273185283,
+  "cumulative_reward_mean": -544.1458507587482,
+  "cumulative_reward_std": 12.487609549099833,
+  "theta_limit_activation_rate_pct": 100.0,
+  "theta_guard_activation_rate_pct": 15.527488855869242,
+  "theta_guard_episode_rate_pct": 100.0,
+  "max_abs_theta_mean_deg": 100.38888552264547,
+  "max_abs_theta_max_deg": 100.5401318655884,
+  "closest_approach_mean_deg": 0.43585461071001513,
+  "closest_approach_min_deg": 0.1300431198981933,
+  "mean_abs_requested_action": 0.7566079079824226
+}

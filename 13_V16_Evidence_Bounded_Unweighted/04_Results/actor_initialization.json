@@ -1,0 +1,7 @@
+{
+  "source_checkpoint": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\seed_v8_step260000\\step_000260000.pt",
+  "source_global_step": 260000,
+  "scope": "actor_only",
+  "replay": "fresh",
+  "optimizers": "fresh"
+}

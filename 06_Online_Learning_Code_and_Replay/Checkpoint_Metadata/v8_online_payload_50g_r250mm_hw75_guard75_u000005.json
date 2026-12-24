@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "source_checkpoint": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\checkpoints\\v8_online_payload_50g_r250mm_hw75_u000005.pt",
+  "source_checkpoint_sha256": "828EDC3E4CB0FB57FC141F12E09BC591725B8AF04FBF65428C7E2676EB7F2FD7",
+  "hardware_reward_override": {
+    "format": "furuta_v8_hardware_reward_override_v1",
+    "theta_observation_normalization_deg": 155.0,
+    "theta_guard_deg": 75.0,
+    "software_theta_limit_deg": 100.0,
+    "theta_guard_penalty_weight": 3.0,
+    "terminal_penalty": 750.0,
+    "scope": "hardware replay conditions only; simulation replay unchanged"
+  },
+  "conditions": {
+    "nominal_no_payload": {
+      "transition_count": 7500,
+      "terminal_count": 8,
+      "guard_affected_count": 226,
+      "old_reward_mean": 1.6687385056919728,
+      "new_reward_mean": 1.6189682785860344,
+      "reward_change_mean": -0.049770227105938425,
+      "reward_change_min": -5.804777741340558,
+      "reward_change_max": 2.385857982289963e-07
+    },
+    "payload_50g_r250mm": {
+      "transition_count": 1941,
+      "terminal_count": 14,
+      "guard_affected_count": 237,
+      "old_reward_mean": -4.9508021749701925,
+      "new_reward_mean": -5.102775704676845,
+      "reward_change_mean": -0.15197352970665273,
+      "reward_change_min": -3.7653262086358836,
+      "reward_change_max": 2.1426155694115323e-07
+    }
+  },
+  "output": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\checkpoints\\v8_online_payload_50g_r250mm_hw75_guard75_u000005.pt",
+  "output_sha256": "CBF62F9F5124929DA242386F943D883740A0B552CC344DCA4F4D85DD0C47A1B2"
+}

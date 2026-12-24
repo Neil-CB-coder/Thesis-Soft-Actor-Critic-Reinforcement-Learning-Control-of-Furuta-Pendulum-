@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "source_checkpoint": "checkpoints\\v8_online_payload_50g_r250mm_allhw_conservative_critic000100_u000005.pt",
+  "source_checkpoint_sha256": "A2F54D9B720805724EB2B4E2870C89742AA45E6A7AE5C9BD2EC30F41870E4668",
+  "updates_executed": 1,
+  "update_mode": "conservative-bc",
+  "saved": true,
+  "batch_size": 256,
+  "learning_rate_scale": 0.1,
+  "source_simulation_batch_fraction": 0.25,
+  "simulation_batch_fraction": 0.25,
+  "condition_sampling_weights": {
+    "nominal_no_payload": 0.5,
+    "payload_50g_r250mm": 0.5
+  },
+  "effective_learning_rates": {
+    "actor": 2.9999999999999997e-05,
+    "critic_1": 2.9999999999999997e-05,
+    "critic_2": 2.9999999999999997e-05,
+    "alpha": 2.9999999999999997e-05
+  },
+  "simulation_replay_count": 90000,
+  "condition_counts": {
+    "nominal_no_payload": 7500,
+    "payload_50g_r250mm": 7472
+  },
+  "priority_sampling": null,
+  "actor_regularization": {
+    "method": "normalized_sac_plus_advantage_weighted_behavior_and_source_anchor",
+    "behavior_weight": 0.25,
+    "actor_anchor_weight": 2.0,
+    "actor_anchor_checkpoint": {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\checkpoints\\v8_online_payload_50g_r250mm_u000005.pt",
+      "sha256": "04D48A5BF15FE53D0171F246BB37F4E12EE1542F2229A8538EE2E68DAC742998",
+      "online_update_count": 5
+    },
+    "behavior_batch_size": 128,
+    "advantage_temperature": 10.0,
+    "min_advantage_weight": 0.2,
+    "max_advantage_weight": 5.0,
+    "behavior_pool": {
+      "selection": {
+        "requires_current_and_next_upright": true,
+        "upright_deg": 20.0,
+        "max_theta_deg": 80.0,
+        "max_theta_speed_deg_s": 200.0,
+        "max_alpha_speed_deg_s": 200.0,
+        "terminal_transitions_excluded": true
+      },
+      "sources": [
+        {
+          "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\datasets\\v8_nominal_baseline_20261007.npz",
+          "sha256": "3B6B50BEAEC4A487EEAD30B50004CF21B15A77A258F3A442968CD25CC59875DD",
+          "transition_count": 2166,
+          "selected_transition_count": 307
+        },
+        {
+          "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\datasets\\v8_nominal_online_ep_20261012_214508.npz",
+          "sha256": "3B1AA2F963CB7A6C8EF9CB8995FB6BBA6481FB9F1FA2A02F5AEA0E091406427C",
+          "transition_count": 997,
+          "selected_transition_count": 357
+        }
+      ],
+      "selected_transition_count": 664
+    }
+  },
+  "newly_imported_hardware_datasets": [],
+  "hardware_transition_count": 19779,
+  "source_online_update_count": 5,
+  "source_critic_recalibration_update_count": 100,
+  "validation_state_count": 384,
+  "deterministic_action_change_mean": 0.0007380886818282306,
+  "deterministic_action_change_max": 0.0040062665939331055,
+  "latest_losses": {
+    "critic_1_loss": 13382.140625,
+    "critic_2_loss": 10502.6923828125,
+    "raw_sac_actor_loss": -1495.674560546875,
+    "normalized_sac_actor_loss": -0.9986026287078857,
+    "behavior_loss": 0.015442142263054848,
+    "actor_anchor_loss": 0.0,
+    "total_actor_loss": -0.9947420954704285,
+    "behavior_advantage_mean": 0.009054183959960938,
+    "behavior_positive_advantage_fraction": 0.53125,
+    "behavior_advantage_weight_max": 2.0017099380493164,
+    "alpha_loss": 0.06888991594314575,
+    "alpha": 0.9449799656867981
+  },
+  "output": "checkpoints\\v8_online_payload_50g_r250mm_allhw_conservative_critic000100_u000006.pt",
+  "output_sha256": "8887A41E1D1B8737A92F99323E9A99582B015DE00D5CEA5D8D7100B69C18C0B1"
+}

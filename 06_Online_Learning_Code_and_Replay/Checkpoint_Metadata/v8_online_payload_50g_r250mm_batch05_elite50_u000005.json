@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "source_checkpoint": "checkpoints\\v8_online_payload_50g_r250mm_hw75_batch05_u000005.pt",
+  "source_checkpoint_sha256": "D468705DC84EE75F3E2525371D32F05BFECB261D08F8D427F53A2D76A32886B2",
+  "updates_executed": 0,
+  "update_mode": "full",
+  "saved": true,
+  "batch_size": 256,
+  "learning_rate_scale": 0.1,
+  "source_simulation_batch_fraction": 0.25,
+  "simulation_batch_fraction": 0.25,
+  "condition_sampling_weights": {
+    "nominal_no_payload": 0.5,
+    "payload_50g_r250mm": 0.125,
+    "payload_50g_r250mm_elite": 0.25,
+    "payload_50g_r250mm_failure": 0.125
+  },
+  "effective_learning_rates": {
+    "actor": 2.9999999999999997e-05,
+    "critic_1": 2.9999999999999997e-05,
+    "critic_2": 2.9999999999999997e-05,
+    "alpha": 2.9999999999999997e-05
+  },
+  "simulation_replay_count": 90000,
+  "condition_counts": {
+    "nominal_no_payload": 7500,
+    "payload_50g_r250mm": 3211,
+    "payload_50g_r250mm_elite": 788,
+    "payload_50g_r250mm_failure": 1170
+  },
+  "priority_sampling": null,
+  "newly_imported_hardware_datasets": [
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\datasets\\payload_50g_r250mm_elite_13_15_20_23_24.npz",
+      "sha256": "33847C7628BA34B6793A0F15EF02A0CA43975A030A794064A1A8D227C9F2775D",
+      "transition_count": 788,
+      "condition_counts": {
+        "payload_50g_r250mm_elite": 788
+      }
+    },
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\datasets\\payload_50g_r250mm_failure_nonelite.npz",
+      "sha256": "6C8D4DA733B416F65BDEE3A9B95366AF3533136FE0D7B8D6490C5C2276FA158F",
+      "transition_count": 1170,
+      "condition_counts": {
+        "payload_50g_r250mm_failure": 1170
+      }
+    }
+  ],
+  "hardware_transition_count": 17476,
+  "source_online_update_count": 5,
+  "source_critic_recalibration_update_count": 0,
+  "validation_state_count": 640,
+  "deterministic_action_change_mean": 0.0,
+  "deterministic_action_change_max": 0.0,
+  "latest_losses": null,
+  "output": "checkpoints\\v8_online_payload_50g_r250mm_batch05_elite50_u000005.pt",
+  "output_sha256": "A3C8B9C12E7AA41E6D5042E770DDE24D3B6BF7AA8314BFACD0274F33D8B86C29"
+}

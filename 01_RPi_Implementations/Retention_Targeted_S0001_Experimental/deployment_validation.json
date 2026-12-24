@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "package_integrity": "PASS",
+  "numpy_torch_max_abs_action_error": 4.7674402594566345e-06,
+  "actor_input_shape": [
+    256,
+    7
+  ],
+  "staged_config_count": 4,
+  "firmware_change_required": false,
+  "strict_simulation_holding_gate_pass": false,
+  "deployment_class": "experimental staged commissioning"
+}

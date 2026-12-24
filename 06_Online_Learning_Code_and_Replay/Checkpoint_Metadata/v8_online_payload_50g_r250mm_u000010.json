@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "source_checkpoint": "checkpoints\\v8_online_payload_50g_r250mm_u000005.pt",
+  "source_checkpoint_sha256": "04D48A5BF15FE53D0171F246BB37F4E12EE1542F2229A8538EE2E68DAC742998",
+  "updates_executed": 5,
+  "saved": true,
+  "batch_size": 256,
+  "learning_rate_scale": 0.1,
+  "effective_learning_rates": {
+    "actor": 2.9999999999999997e-05,
+    "critic_1": 2.9999999999999997e-05,
+    "critic_2": 2.9999999999999997e-05,
+    "alpha": 2.9999999999999997e-05
+  },
+  "simulation_replay_count": 90000,
+  "condition_counts": {
+    "nominal_no_payload": 7500,
+    "payload_50g_r250mm": 1941
+  },
+  "newly_imported_hardware_datasets": [
+    {
+      "path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v8_online_learning\\datasets\\payload_50g_r250mm_u000005_batch03.npz",
+      "sha256": "B63C4889D61BA7DA475F31D8510ACD6D2145D78F381FBD3A40C07F42F03A8900",
+      "transition_count": 688,
+      "condition_counts": {
+        "payload_50g_r250mm": 688
+      }
+    }
+  ],
+  "hardware_transition_count": 14248,
+  "validation_state_count": 384,
+  "deterministic_action_change_mean": 0.005261062178760767,
+  "deterministic_action_change_max": 0.025134708732366562,
+  "latest_losses": {
+    "critic_1_loss": 12025.8046875,
+    "critic_2_loss": 11510.4296875,
+    "actor_loss": -1516.09912109375,
+    "alpha_loss": 0.04507772624492645,
+    "alpha": 0.9454328417778015
+  },
+  "output": "checkpoints\\v8_online_payload_50g_r250mm_u000010.pt",
+  "output_sha256": "904C0BBD334E1A0EB7DE5886BB0B334CFD5516B88841B193C25E16050F617EE9"
+}

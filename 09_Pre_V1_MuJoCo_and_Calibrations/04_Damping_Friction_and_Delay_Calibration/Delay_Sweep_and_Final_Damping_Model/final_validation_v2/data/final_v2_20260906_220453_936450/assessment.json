@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "frozen_before_collection": true,
+  "refitting_permitted": false,
+  "model_sha256": "d7a6699190d95622931ad5909d21fc16ab184cc1fed7a5aee2999a55eba8493d",
+  "parameters_sha256": "956364a0a19dee5b3bdba77bc1cd6b0950815d966d844d73250bc2e19ae50a5d",
+  "actuator_map_sha256": "b5fb81c6be06ec7be2e55c52973b05aa212f068acdfc868c1a5607c82d98601d",
+  "simulator_code_sha256": "8f42daeb4ca884b86f093b6d02c762da465ae27bc01c016a1cbc63d47281ad3c",
+  "trial_sha256": "c031c5a0d1e3c90fecf9ffa65d0d35bae113fc74f17f2797ddd9d21276e03b21",
+  "thresholds": {
+    "theta_rmse_deg": 2.0,
+    "alpha_rmse_deg": 3.0,
+    "theta_dot_rmse_deg_s": 12.0,
+    "alpha_dot_rmse_deg_s": 25.0,
+    "final_theta_shift_error_deg": 2.0
+  },
+  "values": {
+    "theta_rmse_deg": 0.8398109991827549,
+    "alpha_rmse_deg": 0.9022284355649511,
+    "theta_dot_rmse_deg_s": 4.396901131612571,
+    "alpha_dot_rmse_deg_s": 7.898270502066817,
+    "measured_final_theta_shift_deg": 6.064453125,
+    "predicted_final_theta_shift_deg": 6.365232569272293,
+    "final_theta_shift_error_deg": 0.3007794442722931
+  },
+  "checks": {
+    "theta_rmse_deg": true,
+    "alpha_rmse_deg": true,
+    "theta_dot_rmse_deg_s": true,
+    "alpha_dot_rmse_deg_s": true,
+    "final_theta_shift_error_deg": true
+  }
+}

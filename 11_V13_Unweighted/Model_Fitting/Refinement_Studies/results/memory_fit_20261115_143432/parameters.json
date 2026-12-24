@@ -1,0 +1,220 @@
+{
+  "K_tau_positive": 0.43750567904000964,
+  "K_tau_negative": 0.4161685293912005,
+  "b_theta": 0.05695774838549004,
+  "b_alpha": 0.0010648599158631885,
+  "positive_deadzone_pwm": 46.37681159420291,
+  "negative_deadzone_pwm": 44.7530864197531,
+  "theta_stiffness": 0.0,
+  "theta_frictionloss_dynamic": 0.001357255473850483,
+  "theta_frictionloss_static": 0.006348381306689352,
+  "theta_stribeck_velocity_rad_s": 0.1,
+  "actuator_time_constant_s": 0.07212272233554393,
+  "alpha_frictionloss": 0.0008706952233243643,
+  "post_telemetry_delay_steps": 0,
+  "control_hz": 100,
+  "optimization_integration_dt_s": 0.004,
+  "runtime_integration_dt_s": 0.002,
+  "model_status": "DEVELOPMENT CANDIDATE; reserved validation_v2 remains unrun",
+  "breakaway_fit": {
+    "positive_deadzone_pwm": 46.37681159420291,
+    "positive_slope_deg_per_pwm": 0.20214843750000006,
+    "positive_r_squared": 0.9902503704859216,
+    "positive_points": [
+      [
+        55.0,
+        1.7578125
+      ],
+      [
+        65.0,
+        3.515625
+      ],
+      [
+        75.0,
+        5.800781249999999
+      ],
+      [
+        55.0,
+        1.9335937499999998
+      ],
+      [
+        65.0,
+        3.6035156249999996
+      ],
+      [
+        75.0,
+        5.976562499999999
+      ]
+    ],
+    "negative_deadzone_pwm": 44.7530864197531,
+    "negative_slope_deg_per_pwm": 0.177978515625,
+    "negative_r_squared": 0.9928874092009685,
+    "negative_points": [
+      [
+        55.0,
+        1.7578125
+      ],
+      [
+        65.0,
+        3.69140625
+      ],
+      [
+        75.0,
+        5.273437499999998
+      ],
+      [
+        55.0,
+        1.9335937499999998
+      ],
+      [
+        65.0,
+        3.4277343749999996
+      ],
+      [
+        75.0,
+        5.537109374999999
+      ]
+    ]
+  },
+  "coarse_transition_search": [
+    {
+      "transition_speed_rad_s": 0.03,
+      "cost": 2.7238218215164833,
+      "converged": true,
+      "at_search_boundary": false,
+      "jacobian_condition": 1328.8826051282904,
+      "searches": [
+        {
+          "initial": [
+            0.28,
+            0.32,
+            0.035,
+            0.0005,
+            0.012,
+            0.04
+          ],
+          "parameters": [
+            0.49111485621218787,
+            0.4690219991977674,
+            0.060513605488959656,
+            0.003900581570566545,
+            0.0012630265518230985,
+            0.08074081085792796
+          ],
+          "cost": 2.7238218215164833,
+          "success": true,
+          "active_mask": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "transition_speed_rad_s": 0.1,
+      "cost": 2.718320258313725,
+      "converged": true,
+      "at_search_boundary": false,
+      "jacobian_condition": 255.43762326351538,
+      "searches": [
+        {
+          "initial": [
+            0.28,
+            0.32,
+            0.035,
+            0.0005,
+            0.012,
+            0.04
+          ],
+          "parameters": [
+            0.43750567904000964,
+            0.4161685293912005,
+            0.05695774838549004,
+            0.001357255473850483,
+            0.004991125832838869,
+            0.07212272233554393
+          ],
+          "cost": 2.718320258313725,
+          "success": true,
+          "active_mask": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "final_fit": {
+    "transition_speed_rad_s": 0.1,
+    "cost": 2.718320258313725,
+    "converged": true,
+    "at_search_boundary": false,
+    "jacobian_condition": 255.43762326351538,
+    "searches": [
+      {
+        "initial": [
+          0.43750567904000964,
+          0.4161685293912005,
+          0.05695774838549004,
+          0.001357255473850483,
+          0.004991125832838869,
+          0.07212272233554393
+        ],
+        "parameters": [
+          0.43750567904000964,
+          0.4161685293912005,
+          0.05695774838549004,
+          0.001357255473850483,
+          0.004991125832838869,
+          0.07212272233554393
+        ],
+        "cost": 2.718320258313725,
+        "success": true,
+        "active_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "initial": [
+          0.18,
+          0.22,
+          0.018,
+          0.0015,
+          0.025,
+          0.09
+        ],
+        "parameters": [
+          0.23929655348434103,
+          0.2285315932571418,
+          0.02459984761615147,
+          0.00014368751909610685,
+          0.037524687334416856,
+          0.002738325084687645
+        ],
+        "cost": 5.457565744328922,
+        "success": false,
+        "active_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  }
+}

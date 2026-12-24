@@ -1,0 +1,9 @@
+{
+  "input": "applied PWM telemetry divided by 255",
+  "positive_deadzone_pwm": 59.02695134756734,
+  "negative_deadzone_pwm": 65.36912751677846,
+  "K_tau_positive": 0.15364659124476546,
+  "K_tau_negative": 0.19722917600395481,
+  "post_telemetry_delay_steps": 2,
+  "mapping": "direction-specific dead-zone removal followed by one-sided MuJoCo motors"
+}

@@ -1,0 +1,13 @@
+{
+  "checkpoint": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v17_hardware_corrected\\training_runs\\v17_hardware_corrected_120k_20261116\\checkpoints\\step_000050000.pt",
+  "episodes": 50,
+  "swing_up_success_rate_pct": 100.0,
+  "theta_limit_activation_rate_pct": 20.0,
+  "swing_up_time_mean_s": 1.7266000000000006,
+  "stabilization_time_mean_s": 6.314999999999749,
+  "balance_time_mean_s": 0.8525999999999884,
+  "max_abs_theta_mean_deg": 127.43432492706515,
+  "max_abs_theta_max_deg": 159.16198577583953,
+  "closest_approach_mean_deg": 0.41345260593119515,
+  "mean_abs_requested_action": 0.7411417107594196
+}

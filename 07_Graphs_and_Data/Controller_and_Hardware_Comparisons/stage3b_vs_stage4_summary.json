@@ -1,0 +1,89 @@
+{
+  "Stage 3B (PWM 200)": {
+    "samples": 227,
+    "duration_s": 2.2752853459996913,
+    "termination_reason": "software_theta_limit",
+    "pwm_limit": 200,
+    "theta_limit_deg": 100,
+    "first_above_horizontal_s": 0.7209143959998983,
+    "first_within_30deg_s": 1.2329501539998091,
+    "first_within_10deg_s": 1.6939612779997333,
+    "closest_upright_deg": 0.0,
+    "closest_upright_time_s": 1.9443462659992292,
+    "upright_time_s": 0.53,
+    "strict_stable_time_s": 0.03,
+    "max_abs_theta_deg": 97.55859375,
+    "max_abs_theta_time_s": 2.2752853459996913,
+    "final_theta_deg": 97.55859375,
+    "final_alpha_deg": -7.031250000000027,
+    "max_abs_theta_dot_deg_s": 426.5695997469886,
+    "max_abs_alpha_dot_deg_s": 906.8283012076931,
+    "mean_abs_action": 0.8404959707073704,
+    "requested_pwm_range": [
+      -200,
+      200
+    ],
+    "applied_pwm_range": [
+      -200,
+      200
+    ],
+    "pwm_saturation_pct": 75.77092511013215,
+    "pwm_reversal_count": 7,
+    "first_pwm_reversal_times_s": [
+      0.4198951620001026,
+      0.9112536619995808,
+      1.432948634999775,
+      1.8239635089994408,
+      1.8841189529994153,
+      2.0749861989997953,
+      2.1249827269994057
+    ],
+    "fault_values": [
+      0
+    ]
+  },
+  "Stage 4 (PWM 255)": {
+    "samples": 399,
+    "duration_s": 4.000089412999841,
+    "termination_reason": "duration_complete",
+    "pwm_limit": 255,
+    "theta_limit_deg": 100,
+    "first_above_horizontal_s": 0.6199176569998599,
+    "first_within_30deg_s": 0.7299118619998808,
+    "first_within_10deg_s": 0.8201011400001335,
+    "closest_upright_deg": 0.0,
+    "closest_upright_time_s": 1.3919528950000313,
+    "upright_time_s": 3.18,
+    "strict_stable_time_s": 0.22,
+    "max_abs_theta_deg": 76.81640625,
+    "max_abs_theta_time_s": 3.137272155000119,
+    "final_theta_deg": 71.279296875,
+    "final_alpha_deg": -1.4062499999999443,
+    "max_abs_theta_dot_deg_s": 434.38837096041965,
+    "max_abs_alpha_dot_deg_s": 670.5104777493481,
+    "mean_abs_action": 0.7911165367081332,
+    "requested_pwm_range": [
+      -255,
+      255
+    ],
+    "applied_pwm_range": [
+      -255,
+      255
+    ],
+    "pwm_saturation_pct": 25.31328320802005,
+    "pwm_reversal_count": 81,
+    "first_pwm_reversal_times_s": [
+      0.40891040199994677,
+      0.6199176569998599,
+      0.7299118619998808,
+      0.770058292000158,
+      0.8201011400001335,
+      0.8703135440000551,
+      0.9209219479998865,
+      0.9909317789997658
+    ],
+    "fault_values": [
+      0
+    ]
+  }
+}

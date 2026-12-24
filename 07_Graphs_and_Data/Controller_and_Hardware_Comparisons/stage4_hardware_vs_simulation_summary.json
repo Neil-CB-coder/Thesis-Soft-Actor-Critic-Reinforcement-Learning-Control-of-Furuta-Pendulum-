@@ -1,0 +1,42 @@
+{
+  "hardware_stage4": {
+    "samples": 399,
+    "recorded_duration_s": 4.000089412999841,
+    "termination_reason": "duration_complete",
+    "swing_up_success_10deg": true,
+    "swing_up_time_s": 0.8201011400001335,
+    "stable_at_end": false,
+    "stabilization_time_s": null,
+    "cumulative_balance_time_s": 0.22,
+    "cumulative_upright_time_s": 3.18,
+    "longest_continuous_stable_time_s": 0.02,
+    "closest_approach_deg": 0.0,
+    "closest_approach_time_s": 1.3919528950000313,
+    "max_abs_theta_deg": 76.81640625,
+    "max_abs_theta_time_s": 3.137272155000119,
+    "max_abs_theta_dot_deg_s": 434.38837096041965,
+    "max_abs_alpha_dot_deg_s": 670.5104777493481,
+    "mean_abs_requested_action": 0.7911165367081332,
+    "requested_pwm_range": [
+      -255,
+      255
+    ],
+    "applied_pwm_range": [
+      -255,
+      255
+    ],
+    "applied_pwm_sign_changes": 81,
+    "fault_values": [
+      0
+    ]
+  },
+  "simulation_step260000_mean": {
+    "swing_up_success_rate_pct": 100.0,
+    "swing_up_time_mean_s": 2.4169999999999554,
+    "stabilization_time_mean_s": 2.5119999999999445,
+    "max_abs_theta_mean_deg": 84.11651511946961,
+    "max_abs_theta_max_deg": 87.66807346899826,
+    "closest_approach_mean_deg": 0.0004370114509054419,
+    "mean_abs_requested_action": 0.3600629010772566
+  }
+}

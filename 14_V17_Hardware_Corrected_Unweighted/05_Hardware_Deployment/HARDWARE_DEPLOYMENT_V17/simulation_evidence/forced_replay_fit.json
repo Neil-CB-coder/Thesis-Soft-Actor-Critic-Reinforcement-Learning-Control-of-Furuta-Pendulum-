@@ -1,0 +1,130 @@
+{
+  "source_hardware_csv": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\04_Hardware_Logs\\V16\\commissioning_20261116_125022.csv",
+  "method": "15-step multiple shooting; every third window held out",
+  "samples": 156,
+  "window_steps": 15,
+  "train_window_count": 7,
+  "validation_window_count": 3,
+  "nominal": {
+    "actuator_time_constant_s": 0.018,
+    "positive_gear_multiplier": 1.0,
+    "negative_gear_multiplier": 1.0,
+    "theta_damping_multiplier": 1.0,
+    "alpha_damping_multiplier": 1.0,
+    "full_trace_rmse": {
+      "theta_deg": 32.57175466187346,
+      "alpha_deg": 61.67897259011766,
+      "theta_dot_deg_s": 117.21799652661896,
+      "alpha_dot_deg_s": 586.8635230770493
+    }
+  },
+  "selected_fit": {
+    "tau_s": 0.006,
+    "positive_gear_multiplier": 1.2885158465335282,
+    "negative_gear_multiplier": 1.4267557678743101,
+    "theta_damping_multiplier": 0.8765055124564894,
+    "alpha_damping_multiplier": 0.5815443949230324,
+    "train_normalized_rmse": 0.1741839362426349,
+    "validation_normalized_rmse": 0.12978884325447707,
+    "nominal_validation_normalized_rmse": 0.23427897182333565,
+    "optimizer_evaluations": 39,
+    "optimizer_success": true,
+    "full_trace_rmse": {
+      "theta_deg": 16.551109576737474,
+      "alpha_deg": 35.428587845045215,
+      "theta_dot_deg_s": 65.17471648847406,
+      "alpha_dot_deg_s": 159.95631314442068
+    }
+  },
+  "profile": [
+    {
+      "tau_s": 0.002,
+      "positive_gear_multiplier": 1.4052268466118079,
+      "negative_gear_multiplier": 1.4217789201090374,
+      "theta_damping_multiplier": 0.8855603791609229,
+      "alpha_damping_multiplier": 0.5901278363835941,
+      "train_normalized_rmse": 0.15830597721994574,
+      "validation_normalized_rmse": 0.15096265019501834,
+      "nominal_validation_normalized_rmse": 0.2416389246128412,
+      "optimizer_evaluations": 35,
+      "optimizer_success": true
+    },
+    {
+      "tau_s": 0.006,
+      "positive_gear_multiplier": 1.2885158465335282,
+      "negative_gear_multiplier": 1.4267557678743101,
+      "theta_damping_multiplier": 0.8765055124564894,
+      "alpha_damping_multiplier": 0.5815443949230324,
+      "train_normalized_rmse": 0.1741839362426349,
+      "validation_normalized_rmse": 0.12978884325447707,
+      "nominal_validation_normalized_rmse": 0.23427897182333565,
+      "optimizer_evaluations": 39,
+      "optimizer_success": true
+    },
+    {
+      "tau_s": 0.012,
+      "positive_gear_multiplier": 1.4456152105061995,
+      "negative_gear_multiplier": 1.5426874828046253,
+      "theta_damping_multiplier": 1.0168110697895736,
+      "alpha_damping_multiplier": 0.35010009023762023,
+      "train_normalized_rmse": 0.161964613611219,
+      "validation_normalized_rmse": 0.15109631092362466,
+      "nominal_validation_normalized_rmse": 0.23029400071028844,
+      "optimizer_evaluations": 43,
+      "optimizer_success": true
+    },
+    {
+      "tau_s": 0.018,
+      "positive_gear_multiplier": 1.397023301679618,
+      "negative_gear_multiplier": 1.5499999713204469,
+      "theta_damping_multiplier": 1.0280280307880296,
+      "alpha_damping_multiplier": 0.5175443071436943,
+      "train_normalized_rmse": 0.1970107998817162,
+      "validation_normalized_rmse": 0.14036858285135492,
+      "nominal_validation_normalized_rmse": 0.23180480126403885,
+      "optimizer_evaluations": 42,
+      "optimizer_success": true
+    },
+    {
+      "tau_s": 0.03,
+      "positive_gear_multiplier": 1.3620064120313917,
+      "negative_gear_multiplier": 1.5499982889400639,
+      "theta_damping_multiplier": 1.0272443122889379,
+      "alpha_damping_multiplier": 0.5197263191727118,
+      "train_normalized_rmse": 0.2649607873266492,
+      "validation_normalized_rmse": 0.1617846308121754,
+      "nominal_validation_normalized_rmse": 0.2413688737361946,
+      "optimizer_evaluations": 27,
+      "optimizer_success": true
+    },
+    {
+      "tau_s": 0.045,
+      "positive_gear_multiplier": 1.116956834034906,
+      "negative_gear_multiplier": 1.5499999691265876,
+      "theta_damping_multiplier": 1.0310902280641172,
+      "alpha_damping_multiplier": 0.5479155647539967,
+      "train_normalized_rmse": 0.34351285672697673,
+      "validation_normalized_rmse": 0.20759296135134842,
+      "nominal_validation_normalized_rmse": 0.25583535999184176,
+      "optimizer_evaluations": 31,
+      "optimizer_success": true
+    },
+    {
+      "tau_s": 0.06,
+      "positive_gear_multiplier": 1.4642161560278557,
+      "negative_gear_multiplier": 1.5497864217909378,
+      "theta_damping_multiplier": 1.1269730055045404,
+      "alpha_damping_multiplier": 0.45503957938182044,
+      "train_normalized_rmse": 0.38006900412769357,
+      "validation_normalized_rmse": 0.21517265967511917,
+      "nominal_validation_normalized_rmse": 0.26941213649874035,
+      "optimizer_evaluations": 24,
+      "optimizer_success": true
+    }
+  ],
+  "limitations": [
+    "One failed closed-loop episode cannot uniquely identify every plant parameter.",
+    "The selected fit is suitable for model correction and simulation validation, not as standalone proof of physical parameter values.",
+    "The actuator time constant is selected by held-out window error, not by the unstable full-trajectory error."
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "condition": "unweighted_v20",
+  "initialization_mode": "upright",
+  "episodes": 10,
+  "swing_up_success_rate_pct": 100.0,
+  "swing_up_time_mean_s": 0.026000000000000013,
+  "stabilization_time_mean_s": 4.544285714285698,
+  "balance_time_mean_s": 7.408999999999887,
+  "theta_limit_rate_pct": 0.0,
+  "max_abs_theta_mean_deg": 76.60025326554985,
+  "cumulative_reward_mean": 23386.27532000107,
+  "episodes_detail": [
+    {
+      "episode": 1,
+      "steps": 1000,
+      "swing_up_success": true,
+      "swing_up_time_s": 0.01,
+      "stabilization_time_s": 1.320000000000001,
+      "balance_time_s": 9.339999999999845,
+      "theta_limit_reached": false,
+      "max_abs_theta_deg": 48.719373934580354,
+      "cumulative_reward": 28446.302691577654
+    },
+    {
+      "episode": 2,
+      "steps": 1000,
+      "swing_up_success": true,
+      "swing_up_time_s": 0.01,
+      "stabilization_time_s": 9.879999999999969,
+      "balance_time_s": 6.0499999999999154,
+      "theta_limit_reached": false,
+      "max_abs_theta_deg": 103.52864698598164,
+      "cumulative_reward": 19768.704959518567
+    },
+    {
+      "episode": 3,
+      "steps": 1000,
+      "swing_up_success": true,
+      "swing_up_time_s": 0.01,
+      "stabilization_time_s": 9.739999999999922,
+      "balance_time_s": 6.089999999999915,
+      "theta_limit_reached": false,
+      "max_abs_theta_deg": 103.46632833999443,
+      "cumulative_reward": 19916.9892729639
+    },
+    {
+      "episode": 4,
+      "steps": 1000,
+      "swing_up_success": true,
+      "swing_up_time_s": 0.01,
+      "stabilization_time_s": 0.01,
+      "balance_time_s": 9.999999999999831,
+      "theta_limit_reached": false,
+      "max_abs_theta_deg": 0.4722496312201424,
+      "cumulative_reward": 30347.558421446247
+    },
+    {
+      "episode": 5,
+      "steps": 1000,
+      "swing_up_success": true,
+      "swing_up_time_s": 0.07000000000000005,
+      "stabilization_time_s": 0.47000000000000036,
+      "balance_time_s": 9.58999999999984,
+      "theta_limit_reached": false,
+      "max_abs_theta_deg": 51.52761645711485,
+      "cumulative_reward": 28984.4391163742
+    },
+    {
+      "episode": 6,
+      "steps": 1000,
+      "swing_up_success": true,
+      "swing_up_time_s": 0.07000000000000005,
+      "stabilization_time_s": 0.45000000000000034,
+      "balance_time_s": 9.58999999999984,
+      "theta_limit_reached": false,
+      "max_abs_theta_deg": 44.478396780798136,
+      "cumulative_reward": 29033.018885048947
+    },
+    {
+      "episode": 7,
+      "steps": 1000,
+      "swing_up_success": true,
+      "swing_up_time_s": 0.01,
+      "stabilization_time_s": null,
+      "balance_time_s": 5.5799999999999255,
+      "theta_limit_reached": false,
+      "max_abs_theta_deg": 103.79345342010302,
+      "cumulative_reward": 18707.555926468798
+    },
+    {
+      "episode": 8,
+      "steps": 1000,
+      "swing_up_success": true,
+      "swing_up_time_s": 0.05000000000000003,
+      "stabilization_time_s": 9.939999999999989,
+      "balance_time_s": 5.639999999999924,
+      "theta_limit_reached": false,
+      "max_abs_theta_deg": 103.64607159819249,
+      "cumulative_reward": 18718.919077344213
+    },
+    {
+      "episode": 9,
+      "steps": 1000,
+      "swing_up_success": true,
+      "swing_up_time_s": 0.01,
+      "stabilization_time_s": null,
+      "balance_time_s": 5.949999999999918,
+      "theta_limit_reached": false,
+      "max_abs_theta_deg": 103.5330934391313,
+      "cumulative_reward": 19633.78066539627
+    },
+    {
+      "episode": 10,
+      "steps": 1000,
+      "swing_up_success": true,
+      "swing_up_time_s": 0.01,
+      "stabilization_time_s": null,
+      "balance_time_s": 6.259999999999911,
+      "theta_limit_reached": false,
+      "max_abs_theta_deg": 102.83730206838212,
+      "cumulative_reward": 20305.48418387187
+    }
+  ],
+  "scale": 2.0,
+  "actor_hash": "8C002CAF1B1C2C324BD488F7E40B9DBDFCB3DD7E8AA41B34307FB40CAFBABD04",
+  "screen_pass": false,
+  "checkpoint": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\06_Online_Learning_Code_and_Replay\\Retention_V20_V11_20261123\\Targeted_Line_Search_20261123\\targeted_line_scale_2p0.pt"
+}

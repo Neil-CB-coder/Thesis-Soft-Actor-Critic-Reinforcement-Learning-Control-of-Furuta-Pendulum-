@@ -1,0 +1,29 @@
+{
+  "format": "furuta_v8_stochastic_actor_numpy_v2",
+  "source_label": "v8_online_nominal_u000001",
+  "source_checkpoint": "checkpoints\\v8_online_nominal_u000001.pt",
+  "source_checkpoint_sha256": "833788DDB592F92E6492B07298A7C55C936FB6E849E1FE2A6D716063A2151030",
+  "checkpoint_step": 260001,
+  "checkpoint_episode": 285,
+  "online_update_count": 1,
+  "state_order": [
+    "theta_over_limit",
+    "sin_alpha",
+    "cos_alpha",
+    "theta_dot_over_scale",
+    "alpha_dot_over_scale"
+  ],
+  "theta_limit_deg": 155.0,
+  "theta_velocity_scale_deg_s": 400.0,
+  "alpha_velocity_scale_deg_s": 800.0,
+  "supports_deterministic_mean": true,
+  "supports_stochastic_sample": true,
+  "log_std_clip": [
+    -20.0,
+    2.0
+  ],
+  "downward_mean_pre_tanh": -1.331913948059082,
+  "downward_log_std": -0.9425742030143738,
+  "downward_deterministic_action": -0.8697163462638855,
+  "actor_sha256": "B1ECDDC25FDBBCBD78146A7C9AB784F1D4955CA2DA5C887BAB755A3F54D7D67E"
+}

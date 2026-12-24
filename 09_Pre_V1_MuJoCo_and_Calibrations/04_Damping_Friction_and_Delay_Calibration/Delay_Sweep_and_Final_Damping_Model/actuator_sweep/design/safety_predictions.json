@@ -1,0 +1,50 @@
+[
+  {
+    "profile": "p60",
+    "pwm": 60,
+    "theta_min_deg": 0.0,
+    "theta_max_deg": 8.43230051372253,
+    "peak_theta_speed_deg_s": 42.68558768475005,
+    "peak_alpha_speed_deg_s": 40.18125557639079
+  },
+  {
+    "profile": "p80",
+    "pwm": 80,
+    "theta_min_deg": 0.0,
+    "theta_max_deg": 11.242317381410412,
+    "peak_theta_speed_deg_s": 56.900331920479516,
+    "peak_alpha_speed_deg_s": 53.487423937817795
+  },
+  {
+    "profile": "p100",
+    "pwm": 100,
+    "theta_min_deg": 0.0,
+    "theta_max_deg": 14.0516756933095,
+    "peak_theta_speed_deg_s": 71.10315759059029,
+    "peak_alpha_speed_deg_s": 66.71648396434956
+  },
+  {
+    "profile": "n60",
+    "pwm": -60,
+    "theta_min_deg": -10.682691231017719,
+    "theta_max_deg": 5.833714336365805e-14,
+    "peak_theta_speed_deg_s": 54.06971584501418,
+    "peak_alpha_speed_deg_s": 50.84232450185321
+  },
+  {
+    "profile": "n80",
+    "pwm": -80,
+    "theta_min_deg": -14.242041804562568,
+    "theta_max_deg": 5.833714336365805e-14,
+    "peak_theta_speed_deg_s": 72.06464439143299,
+    "peak_alpha_speed_deg_s": 67.60899402076817
+  },
+  {
+    "profile": "n100",
+    "pwm": -100,
+    "theta_min_deg": -17.80010314271405,
+    "theta_max_deg": 5.833714336365805e-14,
+    "peak_theta_speed_deg_s": 90.03505407555558,
+    "peak_alpha_speed_deg_s": 84.21404446769535
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "source_checkpoint": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\v18_observation_aware\\training_runs\\v18_hardware_capture_refinement_tight_80k_20261119\\checkpoints\\step_000045000.pt",
+  "separate_from_initialized_actor": true,
+  "upright_weight": 5.0,
+  "swing_weight": 100.0,
+  "upright_angle_deg": 15.0
+}

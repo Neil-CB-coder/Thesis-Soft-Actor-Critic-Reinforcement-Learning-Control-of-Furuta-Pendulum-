@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "output": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\06_Online_Learning_Code_and_Replay\\Retention_V20_V11_20261123\\retention_seed_v11_v20_u000000.pt",
+  "output_sha256": "7A7D03A0D28E9496B3BBB522C4A89BD26E84D03BDC070E7E8C20745AFF3A3D6D",
+  "format": "furuta_v11_retention_checkpoint_v1",
+  "source_checkpoint": "C:\\Users\\Neil Christian\\Documents\\Thesis 2026\\Furuta Technical Archive\\03_Simulation_Training\\V11\\Selected_Checkpoint\\step_000240000.pt",
+  "source_checkpoint_sha256": "664AF665EC61BD97180C82777154F51B1DAC926EB8C8DC63846B46D44BEC7667",
+  "source_global_step": 240000,
+  "retention_update_count": 0,
+  "agent_unchanged": true,
+  "agent_state_sha256": "06A1886F4E22DE2F785E8F3DD1F625FB939A23A97DF539B162174AB16760C51E",
+  "simulation_retained": 90000,
+  "hardware_conditions": {
+    "unweighted_v20": 9970,
+    "weighted_v11": 9970
+  },
+  "hardware_transition_count": 19940,
+  "simulation_batch_fraction": 0.5,
+  "condition_sampling_weights": {
+    "unweighted_v20": 0.5,
+    "weighted_v11": 0.5
+  },
+  "expected_batch_composition_256": {
+    "v11_simulation": 128,
+    "unweighted_v20": 64,
+    "weighted_v11": 64
+  },
+  "sampling_audit_batches": 100,
+  "sampling_shape_and_finite_check": "PASS",
+  "promotion_status": "retention seed only; no actor or critic update; not deployable"
+}

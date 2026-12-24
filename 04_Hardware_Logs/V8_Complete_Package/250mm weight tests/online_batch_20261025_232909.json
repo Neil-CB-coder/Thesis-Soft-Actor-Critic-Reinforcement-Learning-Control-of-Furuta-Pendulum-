@@ -1,0 +1,306 @@
+{
+  "created_local_time": "2026-10-25 23:29:09 +0800",
+  "mode": "batch-training",
+  "checkpoint": "/home/neil/raspberry_pi_5/actor_v8_online_payload_50g_r250mm_u000005.npz",
+  "configuration": {
+    "firmware_id": "V8_SAC_HW_ENVELOPE_V2",
+    "serial_port": "auto",
+    "baud_rate": 115200,
+    "serial_open_delay_s": 2.0,
+    "control_hz": 100,
+    "encoder_counts_per_revolution": 4096,
+    "theta_zero_count": 2832,
+    "theta_direction": -1.0,
+    "alpha_upright_zero_count": 876,
+    "alpha_down_count": 2924,
+    "alpha_clockwise_sign": -1.0,
+    "motor_direction_firmware": -1,
+    "velocity_filter_cutoff_hz": 15.0,
+    "software_theta_limit_deg": 100.0,
+    "firmware_theta_limit_deg": 110.0,
+    "commissioning_pwm_limit": 255,
+    "commissioning_duration_s": 10.0,
+    "preflight_duration_s": 1.5,
+    "preflight_theta_deg": 3.0,
+    "preflight_alpha_down_error_deg": 10.0,
+    "preflight_theta_motion_deg": 1.0,
+    "preflight_alpha_motion_deg": 2.0,
+    "serial_stale_timeout_s": 0.08,
+    "actor_file": "actor_v8_online_payload_50g_r250mm_u000005.npz",
+    "envelope_stage": "payload_50g_r250mm_update_u000005",
+    "online_condition": "payload_50g_r250mm",
+    "payload_mass_g": 50.0,
+    "payload_radius_mm": 250.0,
+    "payload_reference": "pendulum_hinge_to_payload_center_of_mass",
+    "policy_alpha_sign": 1.0
+  },
+  "condition": "payload_50g_r250mm",
+  "duration_s": 2.0,
+  "start_seed": 26,
+  "requested_episode_count": 20,
+  "episodes": [
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_232915.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_232915.json",
+      "samples": 106,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 26,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_232933.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_232933.json",
+      "samples": 158,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 27,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_232946.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_232946.json",
+      "samples": 106,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 28,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233001.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233001.json",
+      "samples": 105,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 29,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233015.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233015.json",
+      "samples": 105,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 30,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233030.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233030.json",
+      "samples": 105,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 31,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233047.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233047.json",
+      "samples": 158,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 32,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233101.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233101.json",
+      "samples": 107,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 33,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233116.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233116.json",
+      "samples": 200,
+      "termination_reason": "duration_complete",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 34,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233132.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233132.json",
+      "samples": 200,
+      "termination_reason": "duration_complete",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 35,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233146.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233146.json",
+      "samples": 105,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 36,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233202.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233202.json",
+      "samples": 107,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 37,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233215.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233215.json",
+      "samples": 158,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 38,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233228.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233228.json",
+      "samples": 107,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 39,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233241.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233241.json",
+      "samples": 155,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 40,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233256.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233256.json",
+      "samples": 200,
+      "termination_reason": "duration_complete",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 41,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233314.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233314.json",
+      "samples": 158,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 42,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233333.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233333.json",
+      "samples": 157,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 43,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233421.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233421.json",
+      "samples": 160,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 44,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233437.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261025_233437.json",
+      "samples": 200,
+      "termination_reason": "duration_complete",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 45,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    }
+  ],
+  "preflight_rejections": [],
+  "status": "complete",
+  "completed_episode_count": 20
+}

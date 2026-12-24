@@ -1,0 +1,15 @@
+{
+  "model_version": "V16 evidence-bounded V8 warm-start unweighted nominal",
+  "positive_deadzone_pwm": 46.37681159420291,
+  "negative_deadzone_pwm": 44.7530864197531,
+  "theta_frictionloss_dynamic": 0.001357255473850483,
+  "theta_frictionloss_static": 0.006348381306689352,
+  "theta_stribeck_velocity_rad_s": 0.1,
+  "actuator_time_constant_s": 0.018,
+  "provenance": {
+    "nominal_source": "V13 memory_fit_20261115_143432 except actuator lag bounded by V8 actor ablation and fit profile",
+    "training_basis": "V8 step-260000 actor warm start with V11-style capture and smoothing reward",
+    "validation_status": "development candidate; 72 ms lag rejected for training because it is weakly identified and crosses a sharp policy failure boundary",
+    "validation_data_used_for_training_or_tuning": false
+  }
+}

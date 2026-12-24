@@ -1,0 +1,44 @@
+{
+  "K_tau": 0.28064051941740126,
+  "b_theta": 0.07031567384155517,
+  "b_alpha": 0.001543,
+  "converged": true,
+  "cost": 0.023927901230408426,
+  "jacobian_condition": 9.07250365541336,
+  "at_search_boundary": false,
+  "fit_files": [
+    "C:\\Users\\Neil Christian\\Desktop\\Furuta_Coupled_Validation\\data\\legacy_converted\\trial1.csv",
+    "C:\\Users\\Neil Christian\\Desktop\\Furuta_Coupled_Validation\\data\\legacy_converted\\trial2.csv"
+  ],
+  "fit_sha256": [
+    "1acc9dd249ee9e386ed3b7d6eab4f5647eb1969604d8524e6d09cff5af033304",
+    "727af4edfc4ff0110e145a37fce4f3dadb1c8046ef88e6b9b321d0f5457f8812"
+  ],
+  "model_status": "CANDIDATE, not validated",
+  "searches": [
+    {
+      "parameters": [
+        0.28064051941740126,
+        0.07031567384155517
+      ],
+      "cost": 0.023927901230408426,
+      "success": true
+    },
+    {
+      "parameters": [
+        0.2806348447639986,
+        0.07031444665101527
+      ],
+      "cost": 0.023927901252144678,
+      "success": true
+    },
+    {
+      "parameters": [
+        0.2806934159690689,
+        0.07033000703635804
+      ],
+      "cost": 0.023927901643819097,
+      "success": true
+    }
+  ]
+}

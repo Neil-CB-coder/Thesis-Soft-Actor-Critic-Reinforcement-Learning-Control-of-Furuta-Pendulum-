@@ -1,0 +1,23 @@
+{
+  "format": "furuta_v16_smooth_unweighted_deterministic_actor_numpy_v1",
+  "controller_version": "V16",
+  "checkpoint_step": 30000,
+  "source_run": "furuta_sac_v16_supported_finetune_pilot",
+  "source_checkpoint": "step_000030000.pt",
+  "selection_status": "simulation-selected at 30k; hardware validation pending",
+  "state_order": [
+    "theta_over_limit",
+    "sin_alpha",
+    "cos_alpha",
+    "theta_dot_over_scale",
+    "alpha_dot_over_scale"
+  ],
+  "theta_limit_deg": 155.0,
+  "theta_velocity_scale_deg_s": 400.0,
+  "alpha_velocity_scale_deg_s": 800.0,
+  "theta_guard_deg": 130.0,
+  "downward_policy_action": -0.8619072437286377,
+  "export_validation_max_abs_action_error": 2.5331974029541016e-06,
+  "source_checkpoint_sha256": "4356ff8f3341dcf27b7de77271ade8b7c606e4a59dcde1900214ab0a8011ccc1",
+  "exported_npz_sha256": "b16d865e0f5e1e046bcd6f7d0c8b8632aa7540073ca3aa18e5f54e80082aaf0b"
+}

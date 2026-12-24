@@ -1,0 +1,24 @@
+[
+  {
+    "case": "nominal",
+    "episodes": 30,
+    "swing_up_success_rate_pct": 100.0,
+    "mean_swing_up_time_s_successes": 1.8346666666666678,
+    "mean_balance_time_s": 5.325333333333259,
+    "mean_closest_approach_deg": 0.017391802724126677,
+    "theta_limit_termination_rate_pct": 6.666666666666667,
+    "mean_abs_action": 0.3749447478101536,
+    "mean_abs_action_delta": 0.029531029416361695
+  },
+  {
+    "case": "full_narrow_randomization",
+    "episodes": 100,
+    "swing_up_success_rate_pct": 98.0,
+    "mean_swing_up_time_s_successes": 1.7912244897959133,
+    "mean_balance_time_s": 5.439199999999922,
+    "mean_closest_approach_deg": 1.0411651936582906,
+    "theta_limit_termination_rate_pct": 4.0,
+    "mean_abs_action": 0.4156401591085025,
+    "mean_abs_action_delta": 0.04627853810990766
+  }
+]

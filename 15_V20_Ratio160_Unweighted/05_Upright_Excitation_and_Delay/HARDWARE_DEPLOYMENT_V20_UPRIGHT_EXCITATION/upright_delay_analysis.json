@@ -1,0 +1,160 @@
+{
+  "run_count": 1,
+  "total_pulse_events": 3,
+  "recommended_command_delay_steps": 1,
+  "recommended_command_queue_observation_steps": 1,
+  "median_effective_theta_response_lag_steps": 4.0,
+  "interpretation": "Command delay is inferred from requested PWM versus later applied PWM. Effective theta-response lag also includes motor, plant, encoder, and velocity-filter dynamics and must not be used as pure transport delay.",
+  "runs": [
+    {
+      "csv": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\HARDWARE_DEPLOYMENT_V20_UPRIGHT_EXCITATION\\hardware_logs\\commissioning_20261122_172645.csv",
+      "samples": 998,
+      "median_control_dt_s": 0.010002955000004476,
+      "excited_samples": 12,
+      "pulse_event_count": 3,
+      "command_transport_lag_candidates": [
+        {
+          "lag_steps": 0,
+          "rmse_pwm": 56.57074773235719,
+          "exact_match_pct": 5.210420841683367,
+          "correlation": 0.8855775972662656
+        },
+        {
+          "lag_steps": 1,
+          "rmse_pwm": 0.0,
+          "exact_match_pct": 100.0,
+          "correlation": 1.0
+        },
+        {
+          "lag_steps": 2,
+          "rmse_pwm": 56.244589208750064,
+          "exact_match_pct": 5.220883534136546,
+          "correlation": 0.8865114337784759
+        },
+        {
+          "lag_steps": 3,
+          "rmse_pwm": 96.76236238264002,
+          "exact_match_pct": 3.819095477386935,
+          "correlation": 0.6633733919846033
+        },
+        {
+          "lag_steps": 4,
+          "rmse_pwm": 130.90303905487764,
+          "exact_match_pct": 3.118712273641851,
+          "correlation": 0.38226929244759134
+        },
+        {
+          "lag_steps": 5,
+          "rmse_pwm": 157.93863774596562,
+          "exact_match_pct": 2.416918429003021,
+          "correlation": 0.09822042281733391
+        }
+      ],
+      "best_command_transport_lag_steps": 1,
+      "best_command_transport_lag_s": 0.010002955000004476,
+      "effective_theta_response_lag_candidates": [
+        {
+          "lag_steps": 0,
+          "correlation": 0.39399713580878165
+        },
+        {
+          "lag_steps": 1,
+          "correlation": 0.4867688280644782
+        },
+        {
+          "lag_steps": 2,
+          "correlation": 0.4644198998381045
+        },
+        {
+          "lag_steps": 3,
+          "correlation": 0.4680198033822665
+        },
+        {
+          "lag_steps": 4,
+          "correlation": 0.4941748075503767
+        },
+        {
+          "lag_steps": 5,
+          "correlation": 0.4931533977270718
+        },
+        {
+          "lag_steps": 6,
+          "correlation": 0.49334606771569334
+        },
+        {
+          "lag_steps": 7,
+          "correlation": 0.4598915585611355
+        },
+        {
+          "lag_steps": 8,
+          "correlation": 0.36580780572937016
+        },
+        {
+          "lag_steps": 9,
+          "correlation": 0.23323775740517422
+        },
+        {
+          "lag_steps": 10,
+          "correlation": -0.18482886391260842
+        },
+        {
+          "lag_steps": 11,
+          "correlation": -0.29132314594266207
+        },
+        {
+          "lag_steps": 12,
+          "correlation": -0.3507228186435975
+        }
+      ],
+      "best_effective_theta_response_lag_steps": 4,
+      "best_effective_theta_response_lag_s": 0.040011820000017906,
+      "pulse_responses": [
+        {
+          "start_index": 675,
+          "sign": 1,
+          "signed_peak_response": 3.01173008458585e-11,
+          "signed_response_by_step": [
+            -2.667182445251114e-11,
+            -2.877622176531448e-11,
+            -2.959798463814505e-11,
+            -2.991755238976155e-11,
+            -3.004245740587587e-11,
+            -3.009108080356843e-11,
+            -3.011053139859679e-11,
+            -3.01173008458585e-11
+          ]
+        },
+        {
+          "start_index": 695,
+          "sign": -1,
+          "signed_peak_response": 1.9564326686635392e-19,
+          "signed_response_by_step": [
+            1.7312202596538844e-19,
+            1.8689269518076053e-19,
+            1.9225072921167961e-19,
+            1.943424039778258e-19,
+            1.9515459611795513e-19,
+            1.954719714614523e-19,
+            1.9559533037308305e-19,
+            1.9564326686635392e-19
+          ]
+        },
+        {
+          "start_index": 715,
+          "sign": -1,
+          "signed_peak_response": 989.2207878835502,
+          "signed_response_by_step": [
+            -524.303030595277,
+            302.42358897927903,
+            356.399346886522,
+            109.41103296608759,
+            549.1495112602188,
+            989.2207878835502,
+            892.1306820332024,
+            854.5723091929958
+          ]
+        }
+      ]
+    }
+  ]
+}

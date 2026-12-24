@@ -1,0 +1,76 @@
+{
+  "status": "held-out evaluation complete; frozen parameters were not changed",
+  "candidate": "fit_20261114_130825",
+  "validation_trial": "validation_20261115_121917",
+  "data_integrity": {
+    "complete": true,
+    "termination_reason": "duration_complete",
+    "sample_count": 599,
+    "fault_samples": 0,
+    "applied_segments": [
+      {
+        "pwm": 90.0,
+        "start_s": 0.770216,
+        "end_s": 0.9102399999999999,
+        "duration_s": 0.14002399999999993
+      },
+      {
+        "pwm": -75.0,
+        "start_s": 1.760484,
+        "end_s": 1.960532,
+        "duration_s": 0.200048
+      },
+      {
+        "pwm": 70.0,
+        "start_s": 2.760688,
+        "end_s": 2.900732,
+        "duration_s": 0.14004400000000006
+      }
+    ]
+  },
+  "source_sha256": {
+    "trial_csv": "b2c7ac4a2f72515694d3e95371471e531bd4f40475ba3f00c90d5acaf4861acc",
+    "metadata_json": "6a1f0f657ef6c92cb2479b44dfb3dce564b3e04618d1fe1e4268aff117d6ad6d",
+    "candidate_xml": "3ff5b622f852e981db30b687fc38994c65ad834d2e13a575fe4cc2362591da4d",
+    "parameters_json": "af0c534072f62acb215971e364dca0065428f5acae0a7a31e5ab71d1eb8315af"
+  },
+  "rmse": {
+    "theta_rmse_deg": 3.643381754406967,
+    "alpha_rmse_deg": 5.605396461692039,
+    "theta_dot_rmse_deg_s": 10.692209847168646,
+    "alpha_dot_rmse_deg_s": 23.34118377774169
+  },
+  "development_comparison": {
+    "theta_rmse_deg": {
+      "mean": 1.543274752761105,
+      "maximum": 3.3639384430409875,
+      "validation_to_mean_ratio": 2.360812128811488,
+      "validation_within_observed_maximum": false
+    },
+    "alpha_rmse_deg": {
+      "mean": 3.601798139433562,
+      "maximum": 7.357647559723535,
+      "validation_to_mean_ratio": 1.5562772383944796,
+      "validation_within_observed_maximum": true
+    },
+    "theta_dot_rmse_deg_s": {
+      "mean": 7.547678687228171,
+      "maximum": 13.787446130499195,
+      "validation_to_mean_ratio": 1.4166222874937038,
+      "validation_within_observed_maximum": true
+    },
+    "alpha_dot_rmse_deg_s": {
+      "mean": 23.01472673843267,
+      "maximum": 47.63779932325074,
+      "validation_to_mean_ratio": 1.0141847019527659,
+      "validation_within_observed_maximum": true
+    }
+  },
+  "hardware_extrema": {
+    "maximum_absolute_theta_deg": 10.72265625,
+    "maximum_alpha_deviation_from_down_deg": 12.12890625,
+    "final_theta_deg": 2.021484375,
+    "final_alpha_deg": 174.37500000000003
+  },
+  "formal_acceptance": "No numerical acceptance threshold was preregistered before viewing this trial. Report the evidence and do not invent a post-hoc pass threshold."
+}

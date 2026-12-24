@@ -1,0 +1,90 @@
+[
+  {
+    "name": "development1",
+    "file": "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\data\\20260906_161110_448602_short\\trial.csv",
+    "theta_rmse_deg": 2.3093943022237355,
+    "alpha_rmse_deg": 1.6860699587761325,
+    "theta_dot_rmse_deg_s": 6.985239322943859,
+    "alpha_dot_rmse_deg_s": 13.225725404588268
+  },
+  {
+    "name": "development2",
+    "file": "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\data\\20260906_161249_173934_reference\\trial.csv",
+    "theta_rmse_deg": 1.2725975681870785,
+    "alpha_rmse_deg": 2.734219411686338,
+    "theta_dot_rmse_deg_s": 6.798817327956891,
+    "alpha_dot_rmse_deg_s": 20.590987561521466
+  },
+  {
+    "name": "development3",
+    "file": "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\data\\20260906_161418_834337_long\\trial.csv",
+    "theta_rmse_deg": 1.5590044022731822,
+    "alpha_rmse_deg": 1.9744144774098031,
+    "theta_dot_rmse_deg_s": 7.097667902126743,
+    "alpha_dot_rmse_deg_s": 16.01786612882823
+  },
+  {
+    "name": "development4",
+    "file": "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\final_validation\\data\\final_20260906_202842_707635\\trial.csv",
+    "theta_rmse_deg": 1.5116775896303427,
+    "alpha_rmse_deg": 0.6867795349234618,
+    "theta_dot_rmse_deg_s": 4.434128787610597,
+    "alpha_dot_rmse_deg_s": 6.634241407965067
+  },
+  {
+    "name": "development5",
+    "file": "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\actuator_sweep\\data\\20260906_204044_001148_p60\\trial.csv",
+    "theta_rmse_deg": 0.456476249793597,
+    "alpha_rmse_deg": 0.7198021323413596,
+    "theta_dot_rmse_deg_s": 1.663133481152337,
+    "alpha_dot_rmse_deg_s": 2.9856789900295793
+  },
+  {
+    "name": "development6",
+    "file": "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\actuator_sweep\\data\\20260906_204504_031655_n60\\trial.csv",
+    "theta_rmse_deg": 0.40727472931126607,
+    "alpha_rmse_deg": 0.20509788451958713,
+    "theta_dot_rmse_deg_s": 0.8332193500578225,
+    "alpha_dot_rmse_deg_s": 1.1192681164018812
+  },
+  {
+    "name": "development7",
+    "file": "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\actuator_sweep\\data\\20260906_205025_774478_n60\\trial.csv",
+    "theta_rmse_deg": 0.07369903718404225,
+    "alpha_rmse_deg": 0.18007968690685763,
+    "theta_dot_rmse_deg_s": 0.10114096290581184,
+    "alpha_dot_rmse_deg_s": 0.38511374931834713
+  },
+  {
+    "name": "development8",
+    "file": "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\actuator_sweep\\data\\20260906_205229_140153_p80\\trial.csv",
+    "theta_rmse_deg": 0.30875054881308756,
+    "alpha_rmse_deg": 0.6460438081255158,
+    "theta_dot_rmse_deg_s": 2.0449686567487064,
+    "alpha_dot_rmse_deg_s": 4.994977187259645
+  },
+  {
+    "name": "development9",
+    "file": "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\actuator_sweep\\data\\20260906_205354_310413_n80\\trial.csv",
+    "theta_rmse_deg": 0.40658637898704575,
+    "alpha_rmse_deg": 0.7682947027445297,
+    "theta_dot_rmse_deg_s": 2.3016044845026933,
+    "alpha_dot_rmse_deg_s": 5.151351008101653
+  },
+  {
+    "name": "development10",
+    "file": "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\actuator_sweep\\data\\20260906_205553_095285_p100\\trial.csv",
+    "theta_rmse_deg": 0.9160529591512876,
+    "alpha_rmse_deg": 0.5671875945886603,
+    "theta_dot_rmse_deg_s": 3.0007395575212064,
+    "alpha_dot_rmse_deg_s": 5.170867711666238
+  },
+  {
+    "name": "development11",
+    "file": "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\actuator_sweep\\data\\20260906_205709_412897_n100\\trial.csv",
+    "theta_rmse_deg": 0.9307422815767615,
+    "alpha_rmse_deg": 0.5197776522504752,
+    "theta_dot_rmse_deg_s": 3.704801492650083,
+    "alpha_dot_rmse_deg_s": 5.6509256540800665
+  }
+]

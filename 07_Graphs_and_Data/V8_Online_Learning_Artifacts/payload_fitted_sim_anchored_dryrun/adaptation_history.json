@@ -1,0 +1,77 @@
+[
+  {
+    "adaptation_step": 200,
+    "episode": 3,
+    "payload": {
+      "label": "payload_step_000200",
+      "initialization_mode": "downward",
+      "episodes": 2,
+      "swing_up_success_rate_pct": 0.0,
+      "swing_up_success_std_pct": 0.0,
+      "swing_up_time_mean_s": null,
+      "swing_up_time_std_s": null,
+      "stabilization_time_mean_s": null,
+      "stabilization_time_std_s": null,
+      "balance_time_mean_s": 0.0,
+      "balance_time_std_s": 0.0,
+      "cumulative_reward_mean": -724.0587988006683,
+      "cumulative_reward_std": 0.8452347401258749,
+      "theta_limit_activation_rate_pct": 100.0,
+      "theta_guard_activation_rate_pct": 5.851063829787234,
+      "theta_guard_episode_rate_pct": 100.0,
+      "max_abs_theta_mean_deg": 101.2206406880697,
+      "max_abs_theta_max_deg": 101.23094402843266,
+      "closest_approach_mean_deg": 74.26146397739541,
+      "closest_approach_min_deg": 74.24376012706674,
+      "mean_abs_requested_action": 0.6517469242829432
+    },
+    "nominal": {
+      "label": "nominal_step_000200",
+      "initialization_mode": "downward",
+      "episodes": 2,
+      "swing_up_success_rate_pct": 100.0,
+      "swing_up_success_std_pct": 0.0,
+      "swing_up_time_mean_s": 2.394999999999958,
+      "swing_up_time_std_s": 0.004999999999999449,
+      "stabilization_time_mean_s": 2.4699999999999496,
+      "stabilization_time_std_s": 0.009999999999998899,
+      "balance_time_mean_s": 7.539999999999884,
+      "balance_time_std_s": 0.009999999999999787,
+      "cumulative_reward_mean": 3795.786000042316,
+      "cumulative_reward_std": 2.123014835683307,
+      "theta_limit_activation_rate_pct": 0.0,
+      "theta_guard_activation_rate_pct": 1.3,
+      "theta_guard_episode_rate_pct": 100.0,
+      "max_abs_theta_mean_deg": 84.3424680224974,
+      "max_abs_theta_max_deg": 84.56961279353534,
+      "closest_approach_mean_deg": 0.0006924129023449179,
+      "closest_approach_min_deg": 0.000686818897581839,
+      "mean_abs_requested_action": 0.35940062140690865
+    },
+    "condition_counts": {
+      "nominal_no_payload": 7500,
+      "payload_50g_r250mm": 1253,
+      "payload_50g_r250mm_fitted_sim": 200
+    },
+    "simulation_batch_fraction": 0.5,
+    "condition_sampling_weights": {
+      "nominal_no_payload": 0.2,
+      "payload_50g_r250mm": 0.3,
+      "payload_50g_r250mm_fitted_sim": 0.5
+    },
+    "learning_rate_scale": 0.1,
+    "actor_learning_rate_scale": 0.02,
+    "critic_warmup_steps": 100,
+    "actor_anchor_weight": 10.0,
+    "update_phase": "anchored_sac",
+    "latest_losses": {
+      "critic_1_loss": 17409.466796875,
+      "critic_2_loss": 16539.400390625,
+      "raw_actor_loss": -1387.434326171875,
+      "normalized_actor_loss": -0.9989709854125977,
+      "actor_anchor_loss": 1.7447283653382328e-06,
+      "total_actor_loss": -0.9989535212516785,
+      "alpha": 0.9448772072792053
+    }
+  }
+]

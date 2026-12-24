@@ -1,0 +1,59 @@
+<mujoco model="furuta_v8_policy_viewer">
+  <compiler meshdir="../meshes" angle="radian" autolimits="true" />
+  <option timestep="0.002" gravity="0 0 -9.81" />
+
+  <visual>
+    <global offwidth="960" offheight="720" />
+    <headlight ambient="0.65 0.65 0.65" diffuse="0.9 0.9 0.9" specular="0.25 0.25 0.25" />
+    <rgba haze="0.08 0.10 0.13 1" />
+  </visual>
+
+  <asset>
+    <mesh name="base" file="Furuta_Base.stl" scale="0.001 0.001 0.001" />
+    <!-- These are translation-only copies of the supplied STLs. Their vertex
+         origins are the measured central theta hub and alpha hinge. The CAD
+         center-to-center arm radius is 173 mm. -->
+    <mesh name="arm" file="Furuta_RotArm_ViewerAligned.stl"
+          scale="0.001 0.001 0.001" />
+    <mesh name="pendulum" file="Furuta_Pendulum_ViewerAligned.stl"
+          scale="0.001 0.001 0.001" />
+    <material name="base_mat" rgba="0.5 0.5 0.5 1" />
+    <material name="arm_mat" rgba="0.5 0.5 0.5 1" />
+    <material name="pendulum_mat" rgba="0.5 0.5 0.5 1" />
+    <material name="joint_mat" rgba="0.5 0.5 0.5 0.75" />
+  </asset>
+
+  <worldbody>
+    <geom name="floor" type="plane" size="1.2 1.2 0.02" rgba="0.10 0.12 0.15 1" />
+    <light pos="0.2 -0.5 1.4" dir="-0.1 0.3 -1" diffuse="0.8 0.8 0.8" />
+
+    <body name="base" pos="0 0 0">
+      <geom name="base_mesh" type="mesh" mesh="base" material="base_mat"
+            contype="0" conaffinity="0" />
+
+      <body name="arm" pos="0 0 0">
+        <joint name="theta" type="hinge" axis="0 0 1" />
+        <inertial pos="0.090 0 0" mass="0.2804"
+                  diaginertia="0.000001 0.002245537 0.002245537" />
+        <geom name="rotating_arm_stl" type="mesh" mesh="arm"
+              material="arm_mat" contype="0" conaffinity="0" />
+        <geom name="motor_axis" type="cylinder" pos="0 0 0.4060917"
+              size="0.008 0.014" material="joint_mat"
+              contype="0" conaffinity="0" />
+        <geom name="pendulum_pivot" type="cylinder"
+              pos="0.173 0.0000969 0.4060917"
+              quat="0.707106781 0.707106781 0 0"
+              size="0.010 0.017" material="joint_mat"
+              contype="0" conaffinity="0" />
+
+        <body name="pendulum" pos="0.173 0.0000969 0.4060917">
+          <joint name="alpha" type="hinge" axis="1 0 0" />
+          <inertial pos="0 0 -0.147" mass="0.020"
+                    diaginertia="0.000144060 0.000144060 0.000000100" />
+          <geom name="pendulum_stl" type="mesh" mesh="pendulum"
+                material="pendulum_mat" contype="0" conaffinity="0" />
+        </body>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

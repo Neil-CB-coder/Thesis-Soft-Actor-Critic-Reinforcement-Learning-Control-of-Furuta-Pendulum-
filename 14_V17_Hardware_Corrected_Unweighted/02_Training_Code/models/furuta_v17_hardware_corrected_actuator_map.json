@@ -1,0 +1,17 @@
+{
+  "model_version": "V17 high-amplitude hardware-corrected unweighted nominal",
+  "positive_deadzone_pwm": 46.37681159420291,
+  "negative_deadzone_pwm": 44.7530864197531,
+  "theta_frictionloss_dynamic": 0.001357255473850483,
+  "theta_frictionloss_static": 0.006348381306689352,
+  "theta_stribeck_velocity_rad_s": 0.1,
+  "actuator_time_constant_s": 0.006,
+  "provenance": {
+    "nominal_source": "V16 hardware trace commissioning_20261116_125022; 15-step multiple-shooting fit with alternating held-out windows",
+    "training_basis": "V16 step-30000 actor warm start; single five-state SAC policy",
+    "validation_status": "corrected model reproduces the V16 hardware theta-limit failure within 0.19 s",
+    "validation_data_used_for_training_or_tuning": true,
+    "fit_validation_normalized_rmse": 0.12978884325447707,
+    "nominal_validation_normalized_rmse": 0.23427897182333565
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "status": "development comparison only; reserved validation_v2 remains unrun",
+  "parameters": {
+    "K_tau_positive": 0.43750567904000964,
+    "K_tau_negative": 0.4161685293912005,
+    "b_theta": 0.05695774838549004,
+    "b_alpha": 0.0010648599158631885,
+    "positive_deadzone_pwm": 46.37681159420291,
+    "negative_deadzone_pwm": 44.7530864197531,
+    "theta_stiffness": 0.0,
+    "theta_frictionloss_dynamic": 0.001357255473850483,
+    "theta_frictionloss_static": 0.006348381306689352,
+    "theta_stribeck_velocity_rad_s": 0.1,
+    "actuator_time_constant_s": 0.07212272233554393,
+    "alpha_frictionloss": 0.0008706952233243643
+  },
+  "fit_diagnostics": {
+    "transition_speed_rad_s": 0.1,
+    "cost": 2.718320258313725,
+    "converged": true,
+    "at_search_boundary": false,
+    "jacobian_condition": 255.43762326351538,
+    "searches": [
+      {
+        "initial": [
+          0.43750567904000964,
+          0.4161685293912005,
+          0.05695774838549004,
+          0.001357255473850483,
+          0.004991125832838869,
+          0.07212272233554393
+        ],
+        "parameters": [
+          0.43750567904000964,
+          0.4161685293912005,
+          0.05695774838549004,
+          0.001357255473850483,
+          0.004991125832838869,
+          0.07212272233554393
+        ],
+        "cost": 2.718320258313725,
+        "success": true,
+        "active_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "initial": [
+          0.18,
+          0.22,
+          0.018,
+          0.0015,
+          0.025,
+          0.09
+        ],
+        "parameters": [
+          0.23929655348434103,
+          0.2285315932571418,
+          0.02459984761615147,
+          0.00014368751909610685,
+          0.037524687334416856,
+          0.002738325084687645
+        ],
+        "cost": 5.457565744328922,
+        "success": false,
+        "active_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "mean_rmse": {
+    "passive_damping": {
+      "theta_rmse_deg": 0.4770759199571031,
+      "alpha_rmse_deg": 2.2202230979186113,
+      "theta_dot_rmse_deg_s": 2.1938607606678717,
+      "alpha_dot_rmse_deg_s": 7.80978802622618
+    },
+    "legacy_powered_dynamics": {
+      "theta_rmse_deg": 3.0502146269690495,
+      "alpha_rmse_deg": 4.147282380644245,
+      "theta_dot_rmse_deg_s": 6.079274661625052,
+      "alpha_dot_rmse_deg_s": 26.582525874246343
+    },
+    "actuator_memory_identification": {
+      "theta_rmse_deg": 1.662145242931792,
+      "alpha_rmse_deg": 6.160684676750729,
+      "theta_dot_rmse_deg_s": 5.979948243553477,
+      "alpha_dot_rmse_deg_s": 25.862429934478673
+    }
+  }
+}

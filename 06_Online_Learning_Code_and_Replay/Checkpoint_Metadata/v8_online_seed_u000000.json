@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "output": "checkpoints\\v8_online_seed_u000000.pt",
+  "output_sha256": "5B000B55903D2DB013303452C857B725B8560DDE1FC0EC432D0C85AA1663FE29",
+  "online_update_count": 0,
+  "simulation_retained": 90000,
+  "hardware_conditions": {
+    "nominal_no_payload": 2166
+  },
+  "simulation_batch_fraction": 0.5,
+  "condition_capacity_each": 7500,
+  "agent_unchanged": true
+}

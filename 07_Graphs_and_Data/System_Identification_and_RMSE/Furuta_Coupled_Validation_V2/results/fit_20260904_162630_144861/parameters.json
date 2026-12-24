@@ -1,0 +1,76 @@
+{
+  "model_version": "V2 symmetric Coulomb friction",
+  "K_tau": 0.24809073951228197,
+  "b_theta": 0.06380752115238875,
+  "tau_c": 1.0000000428500502e-06,
+  "b_alpha": 0.0012228581978062454,
+  "converged": true,
+  "cost": 0.0399171247640085,
+  "jacobian_condition": 84487.57676478308,
+  "at_search_boundary": true,
+  "parameter_order": [
+    "K_tau",
+    "b_theta",
+    "tau_c",
+    "b_alpha"
+  ],
+  "fit_files": [
+    "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\work\\Furuta_Coupled_Validation_V2\\data\\legacy_converted\\trial1.csv",
+    "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\work\\Furuta_Coupled_Validation_V2\\data\\legacy_converted\\trial2.csv",
+    "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\work\\Furuta_Coupled_Validation_V2\\data\\legacy_converted\\trial3.csv",
+    "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\work\\Furuta_Coupled_Validation_V2\\data\\20260904_160039_812468_positive\\trial.csv",
+    "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\work\\Furuta_Coupled_Validation_V2\\data\\20260904_160408_935696_positive\\trial.csv",
+    "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\work\\Furuta_Coupled_Validation_V2\\data\\20260904_160612_832039_negative\\trial.csv"
+  ],
+  "fit_sha256": [
+    "1acc9dd249ee9e386ed3b7d6eab4f5647eb1969604d8524e6d09cff5af033304",
+    "727af4edfc4ff0110e145a37fce4f3dadb1c8046ef88e6b9b321d0f5457f8812",
+    "133e553c2429b3eb7fcab8410fb2243149277aacf9206458bdaff5db0ed6b6bd",
+    "174c1705f658d08525520fd83c284b96506646f919c7f33e832bcfbaa7d211e3",
+    "257e43460e9f5bb2a343e4ae58c41c8b8c613167f2c01cf3ffa5fcac7fb663d0",
+    "ac05bea31449430724d1c29fbebe1305cb8920a9d7342331436136827672d295"
+  ],
+  "model_status": "CANDIDATE, not validated",
+  "searches": [
+    {
+      "parameters": [
+        0.24809073951228197,
+        0.06380752115238875,
+        1.0000000428500502e-06,
+        0.0012228581978062454
+      ],
+      "cost": 0.0399171247640085,
+      "success": true
+    },
+    {
+      "parameters": [
+        0.2554068047031008,
+        0.05515733587584611,
+        0.005592838007021454,
+        0.0017173230134966
+      ],
+      "cost": 0.044295781641313405,
+      "success": true
+    },
+    {
+      "parameters": [
+        0.25568569003235797,
+        0.05525430663339448,
+        0.005580484962399876,
+        0.0017167533153288979
+      ],
+      "cost": 0.044295745991212915,
+      "success": true
+    },
+    {
+      "parameters": [
+        0.24368353721305103,
+        0.03504111732582058,
+        0.019041533405011874,
+        0.0018637607782856147
+      ],
+      "cost": 0.04363111767474752,
+      "success": true
+    }
+  ]
+}

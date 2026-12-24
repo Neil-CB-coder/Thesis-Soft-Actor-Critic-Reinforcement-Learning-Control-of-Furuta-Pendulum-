@@ -1,0 +1,44 @@
+{
+  "K_tau": 0.11999999999133051,
+  "b_theta": 0.017999999997220895,
+  "b_alpha": 0.001543,
+  "converged": true,
+  "cost": 2.111306371825356e-21,
+  "jacobian_condition": 3.2690477711551678,
+  "at_search_boundary": false,
+  "fit_files": [
+    "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\work\\verification-package\\synthetic1.csv",
+    "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\work\\verification-package\\synthetic2.csv"
+  ],
+  "fit_sha256": [
+    "b3dca8aa7652df56ad57ca541008d64fedd41af08534841eb4c00098a2b3b45c",
+    "074f23af998d766c434e2255543cf461d7c1ab436007157004c5b13f6695c9ef"
+  ],
+  "model_status": "CANDIDATE, not validated",
+  "searches": [
+    {
+      "parameters": [
+        0.11999999998653797,
+        0.017999999995897156
+      ],
+      "cost": 4.44792323651718e-21,
+      "success": true
+    },
+    {
+      "parameters": [
+        0.11999999911971104,
+        0.017999999792585757
+      ],
+      "cost": 1.0265939421572626e-17,
+      "success": true
+    },
+    {
+      "parameters": [
+        0.11999999999133051,
+        0.017999999997220895
+      ],
+      "cost": 2.111306371825356e-21,
+      "success": true
+    }
+  ]
+}
