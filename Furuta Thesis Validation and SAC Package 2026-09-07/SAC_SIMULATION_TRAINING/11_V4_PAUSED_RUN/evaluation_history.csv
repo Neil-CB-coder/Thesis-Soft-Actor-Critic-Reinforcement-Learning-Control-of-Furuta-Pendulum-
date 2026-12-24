@@ -1,0 +1,2 @@
+global_step,label,episodes,swing_up_success_rate_pct,swing_up_success_std_pct,swing_up_time_mean_s,swing_up_time_std_s,stabilization_time_mean_s,stabilization_time_std_s,balance_time_mean_s,balance_time_std_s,cumulative_reward_mean,cumulative_reward_std,theta_limit_activation_rate_pct,theta_guard_activation_rate_pct,theta_guard_episode_rate_pct,max_abs_theta_mean_deg,max_abs_theta_max_deg
+25000,step_000025000,10,0.0,0.0,,,,,0.0,0.0,-971.2161590397358,59.2968235673773,20.0,0.19478938397857318,20.0,37.88292543944294,157.3226158323551

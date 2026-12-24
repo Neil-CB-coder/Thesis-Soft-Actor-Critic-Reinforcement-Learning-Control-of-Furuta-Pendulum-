@@ -1,0 +1,192 @@
+{
+  "created_local_time": "2026-10-31 22:42:26 +0800",
+  "mode": "batch-training",
+  "checkpoint": "/home/neil/raspberry_pi_5/actor_v8_online_payload_50g_r250mm_u000005.npz",
+  "configuration": {
+    "firmware_id": "V8_SAC_HW_ENVELOPE_V2",
+    "serial_port": "auto",
+    "baud_rate": 115200,
+    "serial_open_delay_s": 2.0,
+    "control_hz": 100,
+    "encoder_counts_per_revolution": 4096,
+    "theta_zero_count": 2832,
+    "theta_direction": -1.0,
+    "alpha_upright_zero_count": 876,
+    "alpha_down_count": 2924,
+    "alpha_clockwise_sign": -1.0,
+    "motor_direction_firmware": -1,
+    "velocity_filter_cutoff_hz": 15.0,
+    "software_theta_limit_deg": 100.0,
+    "firmware_theta_limit_deg": 110.0,
+    "commissioning_pwm_limit": 255,
+    "commissioning_duration_s": 10.0,
+    "preflight_duration_s": 1.5,
+    "preflight_theta_deg": 3.0,
+    "preflight_alpha_down_error_deg": 10.0,
+    "preflight_theta_motion_deg": 1.0,
+    "preflight_alpha_motion_deg": 2.0,
+    "serial_stale_timeout_s": 0.08,
+    "actor_file": "actor_v8_online_payload_50g_r250mm_u000005.npz",
+    "envelope_stage": "payload_50g_r250mm_update_u000005",
+    "online_condition": "payload_50g_r250mm",
+    "payload_mass_g": 50.0,
+    "payload_radius_mm": 250.0,
+    "payload_reference": "pendulum_hinge_to_payload_center_of_mass",
+    "policy_alpha_sign": 1.0
+  },
+  "condition": "payload_50g_r250mm",
+  "duration_s": 5.0,
+  "start_seed": 46,
+  "requested_episode_count": 10,
+  "episodes": [
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261031_224240.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261031_224240.json",
+      "samples": 499,
+      "termination_reason": "duration_complete",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 46,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261031_224342.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261031_224342.json",
+      "samples": 102,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 47,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261031_224446.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261031_224446.json",
+      "samples": 105,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 48,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261031_224529.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261031_224529.json",
+      "samples": 102,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 49,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261031_224547.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261031_224547.json",
+      "samples": 102,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 50,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261031_224612.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261031_224612.json",
+      "samples": 105,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 51,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261031_224742.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261031_224742.json",
+      "samples": 105,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 52,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261031_224812.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261031_224812.json",
+      "samples": 105,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 53,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261031_224833.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261031_224833.json",
+      "samples": 106,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 54,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    },
+    {
+      "csv": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261031_224855.csv",
+      "json": "/home/neil/raspberry_pi_5/hardware_logs/commissioning_20261031_224855.json",
+      "samples": 103,
+      "termination_reason": "software_theta_limit",
+      "condition": "payload_50g_r250mm",
+      "exploration_seed": 55,
+      "verified_stop": {
+        "armed": false,
+        "applied_pwm": 0,
+        "fault": 0
+      }
+    }
+  ],
+  "preflight_rejections": [
+    {
+      "local_time": "2026-10-31 22:44:21 +0800",
+      "exploration_seed": 48,
+      "reason": "Preflight failed: theta is not at zero"
+    },
+    {
+      "local_time": "2026-10-31 22:45:09 +0800",
+      "exploration_seed": 49,
+      "reason": "Preflight failed: theta is not at zero"
+    },
+    {
+      "local_time": "2026-10-31 22:47:58 +0800",
+      "exploration_seed": 53,
+      "reason": "Preflight failed: theta is not at zero"
+    }
+  ],
+  "status": "complete",
+  "completed_episode_count": 10
+}

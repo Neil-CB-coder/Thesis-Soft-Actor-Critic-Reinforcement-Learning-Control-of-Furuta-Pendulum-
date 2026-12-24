@@ -1,0 +1,9 @@
+{
+  "units": "angles deg; velocities deg/s",
+  "rmse": {
+    "theta": 0.9974565688132138,
+    "alpha": 0.8973918071128032,
+    "theta_dot": 4.420224180598107,
+    "alpha_dot": 6.950359688998856
+  }
+}

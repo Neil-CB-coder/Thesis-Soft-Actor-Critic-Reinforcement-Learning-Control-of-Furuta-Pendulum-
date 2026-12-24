@@ -1,0 +1,8 @@
+quantity,value,unit
+best_alpha_joint_damping,0.0020916500663351887,N*m*s/rad
+theta_rmse,0.0012401446800303206,rad
+alpha_rmse,0.026897597301783968,rad
+theta_dot_rmse,0.002525467280485541,rad/s
+alpha_dot_rmse,0.19322762826265655,rad/s
+hardware_damping_ratio,0.20218260835193733,dimensionless
+hardware_log_decrement,1.2971395264332939,dimensionless

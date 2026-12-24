@@ -1,0 +1,122 @@
+{
+  "run_name": "furuta_sac_v9_capture_recalibrated",
+  "seed": 202610032,
+  "model": "hardware_fit_v4",
+  "environment": {
+    "episode_time_s": 10,
+    "theta_limit_deg": 100,
+    "theta_limit_penalty": 750,
+    "theta_guard_deg": 80,
+    "theta_guard_penalty_weight": 4,
+    "theta_velocity_scale_deg_s": 400,
+    "alpha_velocity_scale_deg_s": 1600,
+    "nominal_command_delay_steps": 2,
+    "capture_angle_deg": 45,
+    "domain_randomization": {
+      "positive_gear_multiplier": [
+        0.85,
+        1.15
+      ],
+      "negative_gear_multiplier": [
+        0.85,
+        1.15
+      ],
+      "theta_damping_multiplier": [
+        0.8,
+        1.2
+      ],
+      "alpha_damping_multiplier": [
+        0.65,
+        1.5
+      ],
+      "command_delay_steps": [
+        1,
+        3
+      ]
+    },
+    "reward_weights": {
+      "angle": 1,
+      "energy": 0.35,
+      "upright_bonus": 2,
+      "stable_bonus": 6,
+      "theta": 0.02,
+      "theta_dot": 0.001,
+      "alpha_dot": 0.0001,
+      "action": 0.001,
+      "capture_alpha_dot": 0.02,
+      "capture_theta_dot": 0.005,
+      "action_delta": 0.02
+    },
+    "initialization": {
+      "theta_deg": [
+        -5,
+        5
+      ],
+      "theta_dot_deg_s": [
+        -5,
+        5
+      ],
+      "alpha_dot_deg_s": [
+        -5,
+        5
+      ],
+      "alpha_ranges_deg": {
+        "upright": [
+          -15,
+          15
+        ],
+        "near": [
+          -60,
+          60
+        ],
+        "middle": [
+          -120,
+          120
+        ],
+        "uniform": [
+          -180,
+          180
+        ],
+        "downward": [
+          170,
+          190
+        ]
+      },
+      "curriculum": [
+        {
+          "until_progress": 1,
+          "probabilities": {
+            "downward": 0.5,
+            "upright": 0.3,
+            "near": 0.1,
+            "middle": 0.05,
+            "uniform": 0.05
+          }
+        }
+      ]
+    }
+  },
+  "agent": {
+    "hidden_dim": 256,
+    "learning_rate": 0.0001,
+    "alpha_learning_rate": 0.0001,
+    "gamma": 0.998,
+    "tau": 0.005
+  },
+  "training": {
+    "total_steps": 180000,
+    "replay_capacity": 120000,
+    "batch_size": 256,
+    "warmup_steps": 1,
+    "update_after": 1000,
+    "updates_per_step": 1,
+    "eval_interval": 10000,
+    "eval_episodes": 10,
+    "diagnostic_eval_modes": [
+      "upright",
+      "middle"
+    ],
+    "checkpoint_interval": 10000,
+    "log_interval": 1000
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "profile": "P120",
+  "stop_reason": "COMPLETE",
+  "complete": true,
+  "rest_check": {
+    "theta_mean_deg": 0.52734375,
+    "alpha_mean_deg": 179.560546875,
+    "theta_motion_deg": 0.0,
+    "alpha_motion_deg": 0.0
+  },
+  "max_abs_theta_deg": 15.205078125,
+  "peak_abs_theta_dot_deg_s": 97.2016246485465,
+  "peak_abs_alpha_dot_deg_s": 102.79518271647031,
+  "final_theta_deg": 15.205078125,
+  "samples": 399
+}

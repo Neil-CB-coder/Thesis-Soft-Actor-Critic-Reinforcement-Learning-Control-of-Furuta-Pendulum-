@@ -1,0 +1,160 @@
+Run directory: C:\Users\Neil Christian\Desktop\THESIS\FurutaSimulation_V5_Diagnostic\training_runs\v5_diagnostic_20260909
+Device: cpu
+Steps: 0 -> 120000
+Environment: validated V2, theta limit +/-155.0 deg
+step=1000 episode=2 buffer=1000 updates=pending
+step=2000 episode=3 buffer=2000 updates=pending
+step=3000 episode=4 buffer=3000 updates=pending
+step=4000 episode=5 buffer=4000 updates=pending
+step=5000 episode=6 buffer=5000 critic_1_loss=0.9988, critic_2_loss=1.054, actor_loss=-0.6768, alpha_loss=0, alpha=0.9997
+step=6000 episode=7 buffer=6000 critic_1_loss=0.06166, critic_2_loss=0.06217, actor_loss=-3.021, alpha_loss=-0.2527, alpha=0.8635
+step=7000 episode=8 buffer=7000 critic_1_loss=0.03113, critic_2_loss=0.03231, actor_loss=-5.753, alpha_loss=-0.7576, alpha=0.6397
+step=8000 episode=9 buffer=8000 critic_1_loss=0.03009, critic_2_loss=0.02821, actor_loss=-7.996, alpha_loss=-1.258, alpha=0.4739
+step=9000 episode=10 buffer=9000 critic_1_loss=0.02585, critic_2_loss=0.02405, actor_loss=-9.749, alpha_loss=-1.719, alpha=0.3519
+step=10000 episode=11 buffer=10000 critic_1_loss=0.02477, critic_2_loss=0.02258, actor_loss=-11.13, alpha_loss=-2.121, alpha=0.2624
+Evaluation: {"balance_time_mean_s": 0.0, "balance_time_std_s": 0.0, "closest_approach_mean_deg": 166.90029504129183, "closest_approach_min_deg": 144.5642732552565, "cumulative_reward_mean": 83.05975731712547, "cumulative_reward_std": 53.149983926182564, "episodes": 10, "initialization_mode": "downward", "label": "step_000010000", "max_abs_theta_max_deg": 21.520496857626352, "max_abs_theta_mean_deg": 8.936002370436661, "mean_abs_requested_action": 0.13701530661140565, "stabilization_time_mean_s": null, "stabilization_time_std_s": null, "swing_up_success_rate_pct": 0.0, "swing_up_success_std_pct": 0.0, "swing_up_time_mean_s": null, "swing_up_time_std_s": null, "theta_guard_activation_rate_pct": 0.0, "theta_guard_episode_rate_pct": 0.0, "theta_limit_activation_rate_pct": 0.0}
+step=11000 episode=12 buffer=11000 critic_1_loss=0.02579, critic_2_loss=0.02275, actor_loss=-12.48, alpha_loss=-2.444, alpha=0.1965
+step=12000 episode=15 buffer=12000 critic_1_loss=111.2, critic_2_loss=109.2, actor_loss=-16.54, alpha_loss=-2.346, alpha=0.1492
+step=13000 episode=16 buffer=13000 critic_1_loss=116, critic_2_loss=112.2, actor_loss=-19.42, alpha_loss=-1.852, alpha=0.1178
+step=14000 episode=17 buffer=14000 critic_1_loss=75.55, critic_2_loss=73.23, actor_loss=-21.7, alpha_loss=-1.219, alpha=0.09724
+step=15000 episode=20 buffer=15000 critic_1_loss=100.9, critic_2_loss=97.66, actor_loss=-25.02, alpha_loss=-0.8785, alpha=0.08184
+step=16000 episode=21 buffer=16000 critic_1_loss=145, critic_2_loss=141.7, actor_loss=-31.53, alpha_loss=-0.2024, alpha=0.07322
+step=17000 episode=22 buffer=17000 critic_1_loss=107.1, critic_2_loss=105.3, actor_loss=-35.58, alpha_loss=0.1372, alpha=0.07277
+step=18000 episode=23 buffer=18000 critic_1_loss=106.5, critic_2_loss=104.3, actor_loss=-37.82, alpha_loss=0.3044, alpha=0.08157
+step=19000 episode=24 buffer=19000 critic_1_loss=96.8, critic_2_loss=94.48, actor_loss=-40.35, alpha_loss=0.29, alpha=0.09786
+step=20000 episode=25 buffer=20000 critic_1_loss=77.48, critic_2_loss=75.62, actor_loss=-42.06, alpha_loss=0.1551, alpha=0.1101
+Evaluation: {"balance_time_mean_s": 0.0, "balance_time_std_s": 0.0, "closest_approach_mean_deg": 100.32913775986185, "closest_approach_min_deg": 100.32242641598341, "cumulative_reward_mean": 347.22607516347216, "cumulative_reward_std": 4.262825807931138, "episodes": 10, "initialization_mode": "downward", "label": "step_000020000", "max_abs_theta_max_deg": 82.67939209168016, "max_abs_theta_mean_deg": 82.64863506682869, "mean_abs_requested_action": 0.6595693863609456, "stabilization_time_mean_s": null, "stabilization_time_std_s": null, "swing_up_success_rate_pct": 0.0, "swing_up_success_std_pct": 0.0, "swing_up_time_mean_s": null, "swing_up_time_std_s": null, "theta_guard_activation_rate_pct": 0.0, "theta_guard_episode_rate_pct": 0.0, "theta_limit_activation_rate_pct": 0.0}
+step=21000 episode=26 buffer=21000 critic_1_loss=91.76, critic_2_loss=89.25, actor_loss=-43.76, alpha_loss=0.1251, alpha=0.1253
+step=22000 episode=28 buffer=22000 critic_1_loss=145.6, critic_2_loss=142.4, actor_loss=-47.94, alpha_loss=0.1208, alpha=0.137
+step=23000 episode=29 buffer=23000 critic_1_loss=177.7, critic_2_loss=172.1, actor_loss=-49.16, alpha_loss=0.008112, alpha=0.1461
+step=24000 episode=30 buffer=24000 critic_1_loss=145.1, critic_2_loss=141.2, actor_loss=-49.78, alpha_loss=-0.02316, alpha=0.1442
+step=25000 episode=31 buffer=25000 critic_1_loss=133.7, critic_2_loss=130.7, actor_loss=-51.33, alpha_loss=-0.1673, alpha=0.134
+step=26000 episode=32 buffer=26000 critic_1_loss=105.3, critic_2_loss=102.4, actor_loss=-54.11, alpha_loss=-0.211, alpha=0.1103
+step=27000 episode=33 buffer=27000 critic_1_loss=93.78, critic_2_loss=91.22, actor_loss=-55.79, alpha_loss=-0.1108, alpha=0.0965
+step=28000 episode=34 buffer=28000 critic_1_loss=103.5, critic_2_loss=100.8, actor_loss=-56.46, alpha_loss=0.01162, alpha=0.09284
+step=29000 episode=35 buffer=29000 critic_1_loss=133.4, critic_2_loss=129.6, actor_loss=-57.18, alpha_loss=0.006769, alpha=0.09187
+step=30000 episode=36 buffer=30000 critic_1_loss=106.3, critic_2_loss=104, actor_loss=-57.62, alpha_loss=0.1254, alpha=0.09749
+Evaluation: {"balance_time_mean_s": 0.0, "balance_time_std_s": 0.0, "closest_approach_mean_deg": 111.74350264793922, "closest_approach_min_deg": 107.47657145832987, "cumulative_reward_mean": 220.15584732167468, "cumulative_reward_std": 46.45528028545127, "episodes": 10, "initialization_mode": "downward", "label": "step_000030000", "max_abs_theta_max_deg": 59.28669086368183, "max_abs_theta_mean_deg": 52.84149418548277, "mean_abs_requested_action": 0.433186634370088, "stabilization_time_mean_s": null, "stabilization_time_std_s": null, "swing_up_success_rate_pct": 0.0, "swing_up_success_std_pct": 0.0, "swing_up_time_mean_s": null, "swing_up_time_std_s": null, "theta_guard_activation_rate_pct": 0.0, "theta_guard_episode_rate_pct": 0.0, "theta_limit_activation_rate_pct": 0.0}
+step=31000 episode=37 buffer=31000 critic_1_loss=104.3, critic_2_loss=102.4, actor_loss=-57.61, alpha_loss=0.1298, alpha=0.1118
+step=32000 episode=38 buffer=32000 critic_1_loss=55.06, critic_2_loss=54.55, actor_loss=-57.87, alpha_loss=0.05932, alpha=0.1186
+step=33000 episode=39 buffer=33000 critic_1_loss=71.16, critic_2_loss=69.44, actor_loss=-58.17, alpha_loss=0.1303, alpha=0.1342
+step=34000 episode=40 buffer=34000 critic_1_loss=52.41, critic_2_loss=51.15, actor_loss=-57.9, alpha_loss=0.03033, alpha=0.1463
+step=35000 episode=41 buffer=35000 critic_1_loss=64.42, critic_2_loss=62.75, actor_loss=-58.42, alpha_loss=-0.0385, alpha=0.1412
+step=36000 episode=42 buffer=36000 critic_1_loss=46.43, critic_2_loss=45.86, actor_loss=-58.63, alpha_loss=-0.04482, alpha=0.1374
+step=37000 episode=43 buffer=37000 critic_1_loss=70.73, critic_2_loss=69.02, actor_loss=-58.3, alpha_loss=0.009863, alpha=0.1323
+step=38000 episode=44 buffer=38000 critic_1_loss=56.3, critic_2_loss=54.46, actor_loss=-61.1, alpha_loss=-0.008459, alpha=0.1328
+step=39000 episode=45 buffer=39000 critic_1_loss=48.39, critic_2_loss=47.73, actor_loss=-61.58, alpha_loss=0.05595, alpha=0.138
+step=40000 episode=46 buffer=40000 critic_1_loss=56.28, critic_2_loss=54.98, actor_loss=-64.35, alpha_loss=0.03378, alpha=0.1453
+Evaluation: {"balance_time_mean_s": 0.0, "balance_time_std_s": 0.0, "closest_approach_mean_deg": 125.83589386806261, "closest_approach_min_deg": 98.60997504765616, "cumulative_reward_mean": 205.13885803156546, "cumulative_reward_std": 126.82344820867239, "episodes": 10, "initialization_mode": "downward", "label": "step_000040000", "max_abs_theta_max_deg": 68.73002844787142, "max_abs_theta_mean_deg": 65.36554146650134, "mean_abs_requested_action": 0.39774014132364244, "stabilization_time_mean_s": null, "stabilization_time_std_s": null, "swing_up_success_rate_pct": 0.0, "swing_up_success_std_pct": 0.0, "swing_up_time_mean_s": null, "swing_up_time_std_s": null, "theta_guard_activation_rate_pct": 0.0, "theta_guard_episode_rate_pct": 0.0, "theta_limit_activation_rate_pct": 0.0}
+step=41000 episode=47 buffer=41000 critic_1_loss=57.13, critic_2_loss=55.34, actor_loss=-65.58, alpha_loss=0.01385, alpha=0.1498
+step=42000 episode=48 buffer=42000 critic_1_loss=42.7, critic_2_loss=41.44, actor_loss=-65.66, alpha_loss=-0.04523, alpha=0.1463
+step=43000 episode=49 buffer=43000 critic_1_loss=46.99, critic_2_loss=45.99, actor_loss=-65.25, alpha_loss=0.03244, alpha=0.1441
+step=44000 episode=50 buffer=44000 critic_1_loss=57.37, critic_2_loss=56.36, actor_loss=-65.92, alpha_loss=-0.03882, alpha=0.1445
+step=45000 episode=51 buffer=45000 critic_1_loss=44.93, critic_2_loss=44.04, actor_loss=-66.15, alpha_loss=-0.06653, alpha=0.1358
+step=46000 episode=52 buffer=46000 critic_1_loss=54.23, critic_2_loss=52.69, actor_loss=-65.92, alpha_loss=-0.06647, alpha=0.1272
+step=47000 episode=53 buffer=47000 critic_1_loss=41.78, critic_2_loss=40.82, actor_loss=-67.54, alpha_loss=-0.09083, alpha=0.1164
+step=48000 episode=54 buffer=48000 critic_1_loss=49.18, critic_2_loss=48.5, actor_loss=-68.55, alpha_loss=0.02476, alpha=0.114
+step=49000 episode=55 buffer=49000 critic_1_loss=37.1, critic_2_loss=36.57, actor_loss=-68.29, alpha_loss=0.00226, alpha=0.1149
+step=50000 episode=56 buffer=50000 critic_1_loss=32.03, critic_2_loss=31.66, actor_loss=-67.58, alpha_loss=0.001616, alpha=0.1153
+Evaluation: {"balance_time_mean_s": 0.0, "balance_time_std_s": 0.0, "closest_approach_mean_deg": 111.16057059095965, "closest_approach_min_deg": 103.68854171445163, "cumulative_reward_mean": 255.45013020067194, "cumulative_reward_std": 71.26735015174823, "episodes": 10, "initialization_mode": "downward", "label": "step_000050000", "max_abs_theta_max_deg": 81.5945394854287, "max_abs_theta_mean_deg": 73.98989706472223, "mean_abs_requested_action": 0.48336286177087456, "stabilization_time_mean_s": null, "stabilization_time_std_s": null, "swing_up_success_rate_pct": 0.0, "swing_up_success_std_pct": 0.0, "swing_up_time_mean_s": null, "swing_up_time_std_s": null, "theta_guard_activation_rate_pct": 0.0, "theta_guard_episode_rate_pct": 0.0, "theta_limit_activation_rate_pct": 0.0}
+step=51000 episode=57 buffer=51000 critic_1_loss=27.66, critic_2_loss=27.01, actor_loss=-67.14, alpha_loss=0.01991, alpha=0.1175
+step=52000 episode=58 buffer=52000 critic_1_loss=32.01, critic_2_loss=31.67, actor_loss=-66.9, alpha_loss=-0.01825, alpha=0.1178
+step=53000 episode=59 buffer=53000 critic_1_loss=32.72, critic_2_loss=32.23, actor_loss=-67.35, alpha_loss=0.02588, alpha=0.1165
+step=54000 episode=60 buffer=54000 critic_1_loss=31.47, critic_2_loss=30.81, actor_loss=-69.85, alpha_loss=0.04969, alpha=0.1209
+step=55000 episode=61 buffer=55000 critic_1_loss=33.03, critic_2_loss=32.48, actor_loss=-72.98, alpha_loss=-0.01561, alpha=0.1239
+step=56000 episode=62 buffer=56000 critic_1_loss=28.65, critic_2_loss=27.95, actor_loss=-74.01, alpha_loss=0.009089, alpha=0.1196
+step=57000 episode=63 buffer=57000 critic_1_loss=31.08, critic_2_loss=30.03, actor_loss=-76.62, alpha_loss=-0.03175, alpha=0.1218
+step=58000 episode=64 buffer=58000 critic_1_loss=22.75, critic_2_loss=22.43, actor_loss=-85.56, alpha_loss=0.06757, alpha=0.122
+step=59000 episode=65 buffer=59000 critic_1_loss=27.77, critic_2_loss=27.13, actor_loss=-85.1, alpha_loss=0.02845, alpha=0.1307
+step=60000 episode=66 buffer=60000 critic_1_loss=17.49, critic_2_loss=17.16, actor_loss=-84.44, alpha_loss=0.09274, alpha=0.1373
+Evaluation: {"balance_time_mean_s": 0.0, "balance_time_std_s": 0.0, "closest_approach_mean_deg": 111.74652568966587, "closest_approach_min_deg": 83.09974242377025, "cumulative_reward_mean": 280.3745151504555, "cumulative_reward_std": 152.40433834646004, "episodes": 10, "initialization_mode": "downward", "label": "step_000060000", "max_abs_theta_max_deg": 111.51813782419899, "max_abs_theta_mean_deg": 77.75911518696577, "mean_abs_requested_action": 0.43241810994854024, "stabilization_time_mean_s": null, "stabilization_time_std_s": null, "swing_up_success_rate_pct": 0.0, "swing_up_success_std_pct": 0.0, "swing_up_time_mean_s": null, "swing_up_time_std_s": null, "theta_guard_activation_rate_pct": 0.0, "theta_guard_episode_rate_pct": 0.0, "theta_limit_activation_rate_pct": 0.0}
+step=61000 episode=67 buffer=61000 critic_1_loss=30.12, critic_2_loss=29.25, actor_loss=-83.26, alpha_loss=0.01972, alpha=0.1473
+step=62000 episode=68 buffer=62000 critic_1_loss=26.74, critic_2_loss=25.79, actor_loss=-83.26, alpha_loss=0.01778, alpha=0.1506
+step=63000 episode=69 buffer=63000 critic_1_loss=31.02, critic_2_loss=30.01, actor_loss=-83.02, alpha_loss=-0.01581, alpha=0.1487
+step=64000 episode=70 buffer=64000 critic_1_loss=17.26, critic_2_loss=16.49, actor_loss=-88.02, alpha_loss=0.012, alpha=0.1504
+step=65000 episode=71 buffer=65000 critic_1_loss=22.18, critic_2_loss=21.3, actor_loss=-96.18, alpha_loss=-0.00073, alpha=0.1526
+step=66000 episode=72 buffer=66000 critic_1_loss=18.94, critic_2_loss=18.39, actor_loss=-95.21, alpha_loss=0.01043, alpha=0.1508
+step=67000 episode=73 buffer=67000 critic_1_loss=22.02, critic_2_loss=21.42, actor_loss=-94.79, alpha_loss=0.007181, alpha=0.1525
+step=68000 episode=74 buffer=68000 critic_1_loss=24.85, critic_2_loss=24.34, actor_loss=-95.61, alpha_loss=0.01746, alpha=0.1555
+step=69000 episode=75 buffer=69000 critic_1_loss=24.69, critic_2_loss=24.28, actor_loss=-95.21, alpha_loss=-0.01951, alpha=0.1551
+step=70000 episode=76 buffer=70000 critic_1_loss=21.74, critic_2_loss=21.51, actor_loss=-95.57, alpha_loss=-0.02262, alpha=0.1512
+Evaluation: {"balance_time_mean_s": 0.0, "balance_time_std_s": 0.0, "closest_approach_mean_deg": 100.89128691723494, "closest_approach_min_deg": 93.13632291851047, "cumulative_reward_mean": 333.5874502663438, "cumulative_reward_std": 94.35605568129105, "episodes": 10, "initialization_mode": "downward", "label": "step_000070000", "max_abs_theta_max_deg": 93.56014298669893, "max_abs_theta_mean_deg": 86.68855808918349, "mean_abs_requested_action": 0.5805663316615304, "stabilization_time_mean_s": null, "stabilization_time_std_s": null, "swing_up_success_rate_pct": 0.0, "swing_up_success_std_pct": 0.0, "swing_up_time_mean_s": null, "swing_up_time_std_s": null, "theta_guard_activation_rate_pct": 0.0, "theta_guard_episode_rate_pct": 0.0, "theta_limit_activation_rate_pct": 0.0}
+step=71000 episode=77 buffer=71000 critic_1_loss=21.56, critic_2_loss=21.38, actor_loss=-95.61, alpha_loss=-0.03247, alpha=0.1468
+step=72000 episode=78 buffer=72000 critic_1_loss=19.61, critic_2_loss=19.64, actor_loss=-95.81, alpha_loss=-0.01026, alpha=0.1404
+step=73000 episode=79 buffer=73000 critic_1_loss=27.14, critic_2_loss=26.86, actor_loss=-99.53, alpha_loss=0.01291, alpha=0.1424
+step=74000 episode=80 buffer=74000 critic_1_loss=22.1, critic_2_loss=21.9, actor_loss=-114.5, alpha_loss=0.002053, alpha=0.143
+step=75000 episode=81 buffer=75000 critic_1_loss=28.6, critic_2_loss=28.07, actor_loss=-122, alpha_loss=-0.009038, alpha=0.1398
+step=76000 episode=82 buffer=76000 critic_1_loss=23.62, critic_2_loss=23.23, actor_loss=-128, alpha_loss=0.02877, alpha=0.1455
+step=77000 episode=83 buffer=77000 critic_1_loss=19.81, critic_2_loss=18.83, actor_loss=-136.9, alpha_loss=0.04382, alpha=0.1502
+step=78000 episode=84 buffer=78000 critic_1_loss=21.81, critic_2_loss=20.54, actor_loss=-138.3, alpha_loss=-0.0001513, alpha=0.1556
+step=79000 episode=85 buffer=79000 critic_1_loss=19.92, critic_2_loss=18.62, actor_loss=-137.4, alpha_loss=0.03683, alpha=0.1576
+step=80000 episode=86 buffer=80000 critic_1_loss=23.3, critic_2_loss=21.95, actor_loss=-139.2, alpha_loss=-0.01719, alpha=0.1619
+Evaluation: {"balance_time_mean_s": 0.0, "balance_time_std_s": 0.0, "closest_approach_mean_deg": 123.34637802503327, "closest_approach_min_deg": 87.64087565572328, "cumulative_reward_mean": 255.102333564539, "cumulative_reward_std": 168.61585115760943, "episodes": 10, "initialization_mode": "downward", "label": "step_000080000", "max_abs_theta_max_deg": 78.5722149286439, "max_abs_theta_mean_deg": 48.14714145431297, "mean_abs_requested_action": 0.45134279560285506, "stabilization_time_mean_s": null, "stabilization_time_std_s": null, "swing_up_success_rate_pct": 0.0, "swing_up_success_std_pct": 0.0, "swing_up_time_mean_s": null, "swing_up_time_std_s": null, "theta_guard_activation_rate_pct": 0.0, "theta_guard_episode_rate_pct": 0.0, "theta_limit_activation_rate_pct": 0.0}
+step=81000 episode=87 buffer=81000 critic_1_loss=20.97, critic_2_loss=19.49, actor_loss=-144.9, alpha_loss=-0.02168, alpha=0.1573
+step=82000 episode=88 buffer=82000 critic_1_loss=16.98, critic_2_loss=15.63, actor_loss=-157.9, alpha_loss=0.006912, alpha=0.1569
+step=83000 episode=89 buffer=83000 critic_1_loss=17.88, critic_2_loss=16.45, actor_loss=-172, alpha_loss=-0.05729, alpha=0.1501
+step=84000 episode=90 buffer=84000 critic_1_loss=18.01, critic_2_loss=16.89, actor_loss=-186, alpha_loss=-0.02872, alpha=0.1443
+step=85000 episode=91 buffer=85000 critic_1_loss=17.04, critic_2_loss=16.27, actor_loss=-195.3, alpha_loss=-0.03939, alpha=0.1374
+step=86000 episode=92 buffer=86000 critic_1_loss=18.04, critic_2_loss=17.12, actor_loss=-195.4, alpha_loss=0.02633, alpha=0.1375
+step=87000 episode=93 buffer=87000 critic_1_loss=13.09, critic_2_loss=12.18, actor_loss=-194.8, alpha_loss=0.01733, alpha=0.1386
+step=88000 episode=94 buffer=88000 critic_1_loss=17.5, critic_2_loss=16.53, actor_loss=-195.6, alpha_loss=-0.02915, alpha=0.1382
+step=89000 episode=95 buffer=89000 critic_1_loss=14.46, critic_2_loss=13.58, actor_loss=-201.4, alpha_loss=0.01586, alpha=0.1393
+step=90000 episode=96 buffer=90000 critic_1_loss=20.09, critic_2_loss=19.38, actor_loss=-212.6, alpha_loss=-0.02357, alpha=0.1389
+Evaluation: {"balance_time_mean_s": 0.0, "balance_time_std_s": 0.0, "closest_approach_mean_deg": 84.9158842599253, "closest_approach_min_deg": 84.90788474236939, "cumulative_reward_mean": 391.82516625371073, "cumulative_reward_std": 7.284424408880509, "episodes": 10, "initialization_mode": "downward", "label": "step_000090000", "max_abs_theta_max_deg": 78.71648218429291, "max_abs_theta_mean_deg": 77.90211463143878, "mean_abs_requested_action": 0.621999420822857, "stabilization_time_mean_s": null, "stabilization_time_std_s": null, "swing_up_success_rate_pct": 0.0, "swing_up_success_std_pct": 0.0, "swing_up_time_mean_s": null, "swing_up_time_std_s": null, "theta_guard_activation_rate_pct": 0.0, "theta_guard_episode_rate_pct": 0.0, "theta_limit_activation_rate_pct": 0.0}
+step=91000 episode=97 buffer=91000 critic_1_loss=17.14, critic_2_loss=16.32, actor_loss=-222.9, alpha_loss=-0.01984, alpha=0.1342
+step=92000 episode=98 buffer=92000 critic_1_loss=16.15, critic_2_loss=15.21, actor_loss=-223.8, alpha_loss=-0.02781, alpha=0.129
+step=93000 episode=100 buffer=93000 critic_1_loss=15.3, critic_2_loss=14.32, actor_loss=-223.7, alpha_loss=0.02922, alpha=0.1296
+step=94000 episode=101 buffer=94000 critic_1_loss=23.74, critic_2_loss=22.85, actor_loss=-224.7, alpha_loss=-0.04325, alpha=0.1279
+step=95000 episode=102 buffer=95000 critic_1_loss=49.27, critic_2_loss=48.02, actor_loss=-223.5, alpha_loss=0.06312, alpha=0.1281
+step=96000 episode=103 buffer=96000 critic_1_loss=27.65, critic_2_loss=26.8, actor_loss=-227.1, alpha_loss=0.03452, alpha=0.1367
+step=97000 episode=104 buffer=97000 critic_1_loss=30, critic_2_loss=28.97, actor_loss=-236.6, alpha_loss=-0.004139, alpha=0.1396
+step=98000 episode=105 buffer=98000 critic_1_loss=35.2, critic_2_loss=34.72, actor_loss=-238.7, alpha_loss=0.0005205, alpha=0.1414
+step=99000 episode=106 buffer=99000 critic_1_loss=32.07, critic_2_loss=31.53, actor_loss=-248.8, alpha_loss=0.04667, alpha=0.1444
+step=100000 episode=107 buffer=100000 critic_1_loss=20.73, critic_2_loss=19.91, actor_loss=-248.5, alpha_loss=0.01495, alpha=0.1489
+Evaluation: {"balance_time_mean_s": 0.0, "balance_time_std_s": 0.0, "closest_approach_mean_deg": 88.37412241784298, "closest_approach_min_deg": 88.24583234070047, "cumulative_reward_mean": 384.83609324164655, "cumulative_reward_std": 3.2192670423244403, "episodes": 10, "initialization_mode": "downward", "label": "step_000100000", "max_abs_theta_max_deg": 83.84757300580578, "max_abs_theta_mean_deg": 83.6808173523145, "mean_abs_requested_action": 0.6280471201725711, "stabilization_time_mean_s": null, "stabilization_time_std_s": null, "swing_up_success_rate_pct": 0.0, "swing_up_success_std_pct": 0.0, "swing_up_time_mean_s": null, "swing_up_time_std_s": null, "theta_guard_activation_rate_pct": 0.0, "theta_guard_episode_rate_pct": 0.0, "theta_limit_activation_rate_pct": 0.0}
+step=101000 episode=108 buffer=101000 critic_1_loss=18.96, critic_2_loss=18.18, actor_loss=-253.3, alpha_loss=0.05797, alpha=0.1584
+step=102000 episode=109 buffer=102000 critic_1_loss=50.96, critic_2_loss=50.54, actor_loss=-259.1, alpha_loss=-0.0003776, alpha=0.1638
+step=103000 episode=111 buffer=103000 critic_1_loss=62.26, critic_2_loss=61.72, actor_loss=-261.5, alpha_loss=-0.04174, alpha=0.1562
+step=104000 episode=112 buffer=104000 critic_1_loss=76.76, critic_2_loss=76.45, actor_loss=-267.7, alpha_loss=0.02796, alpha=0.1589
+step=105000 episode=113 buffer=105000 critic_1_loss=123.9, critic_2_loss=123.3, actor_loss=-267.8, alpha_loss=0.009476, alpha=0.1608
+step=106000 episode=114 buffer=106000 critic_1_loss=103, critic_2_loss=102.4, actor_loss=-264.9, alpha_loss=0.002146, alpha=0.1606
+step=107000 episode=115 buffer=107000 critic_1_loss=96.6, critic_2_loss=96.06, actor_loss=-265.1, alpha_loss=0.02463, alpha=0.1634
+step=108000 episode=116 buffer=108000 critic_1_loss=49.09, critic_2_loss=48.8, actor_loss=-265.2, alpha_loss=-0.07721, alpha=0.1578
+step=109000 episode=117 buffer=109000 critic_1_loss=79.16, critic_2_loss=78.72, actor_loss=-262, alpha_loss=0.037, alpha=0.1554
+step=110000 episode=118 buffer=110000 critic_1_loss=78.11, critic_2_loss=77.59, actor_loss=-263.4, alpha_loss=0.03785, alpha=0.1639
+Evaluation: {"balance_time_mean_s": 0.0, "balance_time_std_s": 0.0, "closest_approach_mean_deg": 84.06307571940343, "closest_approach_min_deg": 83.95414444742549, "cumulative_reward_mean": 411.48062983833086, "cumulative_reward_std": 5.695848093427257, "episodes": 10, "initialization_mode": "downward", "label": "step_000110000", "max_abs_theta_max_deg": 97.95997326510273, "max_abs_theta_mean_deg": 95.63243672427807, "mean_abs_requested_action": 0.6765848777213541, "stabilization_time_mean_s": null, "stabilization_time_std_s": null, "swing_up_success_rate_pct": 0.0, "swing_up_success_std_pct": 0.0, "swing_up_time_mean_s": null, "swing_up_time_std_s": null, "theta_guard_activation_rate_pct": 0.0, "theta_guard_episode_rate_pct": 0.0, "theta_limit_activation_rate_pct": 0.0}
+step=111000 episode=119 buffer=111000 critic_1_loss=77.59, critic_2_loss=77.31, actor_loss=-264.9, alpha_loss=0.03731, alpha=0.1702
+step=112000 episode=120 buffer=112000 critic_1_loss=67.76, critic_2_loss=67.61, actor_loss=-262.2, alpha_loss=0.00238, alpha=0.1737
+step=113000 episode=121 buffer=113000 critic_1_loss=67.97, critic_2_loss=67.64, actor_loss=-266.6, alpha_loss=-0.002101, alpha=0.1756
+step=114000 episode=122 buffer=114000 critic_1_loss=95.26, critic_2_loss=94.83, actor_loss=-267.1, alpha_loss=0.02251, alpha=0.177
+step=115000 episode=123 buffer=115000 critic_1_loss=84.25, critic_2_loss=84.02, actor_loss=-266.4, alpha_loss=0.002757, alpha=0.1788
+step=116000 episode=124 buffer=116000 critic_1_loss=61.06, critic_2_loss=60.97, actor_loss=-265.4, alpha_loss=-0.01703, alpha=0.1761
+step=117000 episode=125 buffer=117000 critic_1_loss=49.15, critic_2_loss=48.97, actor_loss=-262.5, alpha_loss=-0.0414, alpha=0.172
+step=118000 episode=126 buffer=118000 critic_1_loss=52.38, critic_2_loss=51.63, actor_loss=-271.4, alpha_loss=0.01055, alpha=0.167
+step=119000 episode=127 buffer=119000 critic_1_loss=67.46, critic_2_loss=67.36, actor_loss=-276.4, alpha_loss=0.01422, alpha=0.1726
+step=120000 episode=128 buffer=120000 critic_1_loss=61.07, critic_2_loss=60.56, actor_loss=-286, alpha_loss=0.01264, alpha=0.171
+Evaluation: {"balance_time_mean_s": 0.0, "balance_time_std_s": 0.0, "closest_approach_mean_deg": 84.2809129916594, "closest_approach_min_deg": 84.20715514485028, "cumulative_reward_mean": 401.651162348403, "cumulative_reward_std": 8.910826358997063, "episodes": 10, "initialization_mode": "downward", "label": "step_000120000", "max_abs_theta_max_deg": 89.38232117707723, "max_abs_theta_mean_deg": 87.60947795912764, "mean_abs_requested_action": 0.6738186851880572, "stabilization_time_mean_s": null, "stabilization_time_std_s": null, "swing_up_success_rate_pct": 0.0, "swing_up_success_std_pct": 0.0, "swing_up_time_mean_s": null, "swing_up_time_std_s": null, "theta_guard_activation_rate_pct": 0.0, "theta_guard_episode_rate_pct": 0.0, "theta_limit_activation_rate_pct": 0.0}
+Training complete.
+{
+  "label": "final_step_000120000",
+  "initialization_mode": "downward",
+  "episodes": 10,
+  "swing_up_success_rate_pct": 0.0,
+  "swing_up_success_std_pct": 0.0,
+  "swing_up_time_mean_s": null,
+  "swing_up_time_std_s": null,
+  "stabilization_time_mean_s": null,
+  "stabilization_time_std_s": null,
+  "balance_time_mean_s": 0.0,
+  "balance_time_std_s": 0.0,
+  "cumulative_reward_mean": 401.6987899100935,
+  "cumulative_reward_std": 8.057944215705492,
+  "theta_limit_activation_rate_pct": 0.0,
+  "theta_guard_activation_rate_pct": 0.0,
+  "theta_guard_episode_rate_pct": 0.0,
+  "max_abs_theta_mean_deg": 88.34360444961246,
+  "max_abs_theta_max_deg": 89.34469366493964,
+  "closest_approach_mean_deg": 84.29602683425482,
+  "closest_approach_min_deg": 84.26779356430164,
+  "mean_abs_requested_action": 0.6745482092974942
+}

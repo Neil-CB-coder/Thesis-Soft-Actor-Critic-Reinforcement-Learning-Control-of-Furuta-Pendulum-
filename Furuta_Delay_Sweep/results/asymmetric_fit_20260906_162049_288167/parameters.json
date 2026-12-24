@@ -1,0 +1,58 @@
+{
+  "K_tau_positive": 0.2548935167529259,
+  "K_tau_negative": 0.322935735854373,
+  "negative_to_positive_gain_ratio": 1.266943702484995,
+  "b_theta": 0.06268285974616077,
+  "b_alpha": 0.001543,
+  "converged": true,
+  "cost": 0.005996440226608218,
+  "jacobian_condition": 19.87198773164737,
+  "at_search_boundary": false,
+  "fit_files": [
+    "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\data\\20260906_161110_448602_short\\trial.csv",
+    "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\data\\20260906_161249_173934_reference\\trial.csv"
+  ],
+  "fit_sha256": [
+    "abd384d66c0ad10e73b4793f84d7a32cf71ae326c3257c81a968f01a9c7007b0",
+    "e54aa18f3d2167fc84590754796013d41f6345dbc64d679b9a6d37b08291a12f"
+  ],
+  "model_status": "ACCEPTED FOR MODEL DEVELOPMENT after untouched long-delay holdout; not final thesis validation",
+  "holdout": {
+    "file": "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\data\\20260906_161418_834337_long\\trial.csv",
+    "theta_rmse_deg": 0.9679155688484392,
+    "alpha_rmse_deg": 1.6884148299358266,
+    "theta_dot_rmse_deg_s": 7.163311283099325,
+    "alpha_dot_rmse_deg_s": 15.433312409185422,
+    "measured_final_theta_shift_deg": -3.8671874999999996,
+    "predicted_final_theta_shift_deg": -4.893734113312366
+  },
+  "searches": [
+    {
+      "parameters": [
+        0.2548935167529259,
+        0.322935735854373,
+        0.06268285974616077
+      ],
+      "cost": 0.005996440226608218,
+      "success": true
+    },
+    {
+      "parameters": [
+        0.2549148166138385,
+        0.3229614921944452,
+        0.06268709335704874
+      ],
+      "cost": 0.005996440261558919,
+      "success": true
+    },
+    {
+      "parameters": [
+        0.2548939499435965,
+        0.32293590940653644,
+        0.06268303191448399
+      ],
+      "cost": 0.0059964402365149504,
+      "success": true
+    }
+  ]
+}

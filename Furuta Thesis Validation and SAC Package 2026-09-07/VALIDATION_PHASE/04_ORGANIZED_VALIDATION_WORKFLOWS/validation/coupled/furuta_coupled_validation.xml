@@ -1,0 +1,85 @@
+<mujoco model="furuta_coupled_validation">
+
+  <compiler meshdir="meshes"
+            angle="radian"
+            autolimits="true"
+            inertiafromgeom="auto"/>
+
+  <option timestep="0.002"
+          gravity="0 0 -9.81"/>
+
+  <asset>
+    <mesh name="base"
+          file="Furuta_Base.stl"
+          scale="0.001 0.001 0.001"/>
+
+    <mesh name="arm"
+          file="Furuta_RotArm.stl"
+          scale="0.001 0.001 0.001"/>
+
+    <mesh name="pendulum"
+          file="Furuta_Pendulum.stl"
+          scale="0.001 0.001 0.001"
+          refpos="0 0 280"/>
+  </asset>
+
+  <worldbody>
+    <body name="base" pos="0 0 0">
+
+      <geom type="mesh"
+            mesh="base"
+            contype="0"
+            conaffinity="0"/>
+
+      <body name="arm" pos="0 0 0">
+
+        <joint name="theta"
+               type="hinge"
+               axis="0 0 1"
+               damping="0.318551"/>
+
+        <inertial
+            pos="0.090000 0 0"
+            mass="0.280400"
+            diaginertia="0.000001000 0.002245537 0.002245537"/>
+
+        <geom type="mesh"
+              mesh="arm"
+              pos="0 0 0.379141"
+              quat="0 0 0 1"
+              contype="0"
+              conaffinity="0"/>
+
+        <body name="pendulum"
+              pos="0.245000 0.0000969 0.4060917">
+
+          <joint name="alpha"
+                 type="hinge"
+                 axis="1 0 0"
+                 damping="0.001543"/>
+
+          <inertial
+              pos="0 0 -0.147000"
+              mass="0.020000"
+              diaginertia="0.000144060 0.000144060 0.000000100"/>
+
+          <geom type="mesh"
+                mesh="pendulum"
+                quat="0.707106781 0 0 -0.707106781"
+                contype="0"
+                conaffinity="0"/>
+
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <!-- Identified effective torque mapping: tau = 0.185793 * u -->
+    <motor name="arm_motor"
+           joint="theta"
+           gear="0.185793"
+           ctrlrange="-1 1"/>
+  </actuator>
+
+</mujoco>

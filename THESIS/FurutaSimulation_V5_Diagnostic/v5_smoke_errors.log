@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "C:\Users\Neil Christian\Desktop\Thesis\FurutaSimulation_V5_Diagnostic\train_sac.py", line 14, in <module>
+    from training_utils import (
+  File "C:\Users\Neil Christian\Desktop\Thesis\FurutaSimulation_V5_Diagnostic\training_utils.py", line 20, in <module>
+    from furuta_env import FurutaEnv
+  File "C:\Users\Neil Christian\Desktop\Thesis\FurutaSimulation_V5_Diagnostic\furuta_env.py", line 5, in <module>
+    import mujoco
+  File "C:\Users\Neil Christian\Desktop\Thesis\FurutaSimulation\.venv\Lib\site-packages\mujoco\__init__.py", line 38, in <module>
+    ctypes.WinDLL(os.path.join(os.path.dirname(__file__), 'mujoco.dll'))
+  File "C:\Users\Neil Christian\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\ctypes\__init__.py", line 379, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [WinError 4551] An Application Control policy has blocked this file

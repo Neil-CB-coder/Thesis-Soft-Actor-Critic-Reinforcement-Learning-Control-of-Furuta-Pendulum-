@@ -1,0 +1,32 @@
+Run directory: C:\Users\Neil Christian\Desktop\THESIS\FurutaSimulation\training_runs\full_curriculum_safety_v4_20260907
+Device: cpu
+Steps: 0 -> 600000
+Environment: validated V2, theta limit +/-155.0 deg
+step=1000 episode=2 buffer=1000 updates=pending
+step=2000 episode=3 buffer=2000 updates=pending
+step=3000 episode=4 buffer=3000 updates=pending
+step=4000 episode=5 buffer=4000 updates=pending
+step=5000 episode=6 buffer=5000 updates=pending
+step=6000 episode=7 buffer=6000 updates=pending
+step=7000 episode=8 buffer=7000 updates=pending
+step=8000 episode=9 buffer=8000 updates=pending
+step=9000 episode=10 buffer=9000 updates=pending
+step=10000 episode=11 buffer=10000 critic_1_loss=0.4095, critic_2_loss=0.3517, actor_loss=-0.1736, alpha_loss=0, alpha=0.9997
+step=11000 episode=12 buffer=11000 critic_1_loss=0.02948, critic_2_loss=0.02957, actor_loss=0.8662, alpha_loss=-0.2522, alpha=0.8635
+step=12000 episode=13 buffer=12000 critic_1_loss=0.01183, critic_2_loss=0.01215, actor_loss=3.268, alpha_loss=-0.7561, alpha=0.6396
+step=13000 episode=14 buffer=13000 critic_1_loss=0.007605, critic_2_loss=0.008288, actor_loss=6.259, alpha_loss=-1.26, alpha=0.4739
+step=14000 episode=15 buffer=14000 critic_1_loss=0.006798, critic_2_loss=0.007314, actor_loss=9.649, alpha_loss=-1.761, alpha=0.3511
+step=15000 episode=16 buffer=15000 critic_1_loss=0.007463, critic_2_loss=0.007824, actor_loss=13.33, alpha_loss=-2.255, alpha=0.2602
+step=16000 episode=17 buffer=16000 critic_1_loss=0.00775, critic_2_loss=0.007754, actor_loss=17.24, alpha_loss=-2.723, alpha=0.1931
+step=17000 episode=18 buffer=17000 critic_1_loss=0.008041, critic_2_loss=0.008722, actor_loss=21.43, alpha_loss=-3.166, alpha=0.1435
+step=18000 episode=19 buffer=18000 critic_1_loss=0.01009, critic_2_loss=0.01043, actor_loss=25.73, alpha_loss=-3.542, alpha=0.1068
+step=19000 episode=20 buffer=19000 critic_1_loss=0.01065, critic_2_loss=0.01085, actor_loss=29.89, alpha_loss=-3.731, alpha=0.08
+step=20000 episode=21 buffer=20000 critic_1_loss=0.01437, critic_2_loss=0.01544, actor_loss=34.2, alpha_loss=-3.201, alpha=0.06111
+step=21000 episode=22 buffer=21000 critic_1_loss=0.02013, critic_2_loss=0.02182, actor_loss=37.81, alpha_loss=-1.691, alpha=0.05004
+step=22000 episode=23 buffer=22000 critic_1_loss=0.01831, critic_2_loss=0.02111, actor_loss=41.29, alpha_loss=-1.005, alpha=0.04365
+step=23000 episode=24 buffer=23000 critic_1_loss=0.02651, critic_2_loss=0.02633, actor_loss=44.49, alpha_loss=-0.9317, alpha=0.0376
+step=24000 episode=25 buffer=24000 critic_1_loss=16.7, critic_2_loss=16.7, actor_loss=48.2, alpha_loss=-0.3408, alpha=0.03247
+step=25000 episode=29 buffer=25000 critic_1_loss=27.79, critic_2_loss=27.87, actor_loss=52.47, alpha_loss=-0.3121, alpha=0.03107
+Evaluation: {"balance_time_mean_s": 0.0, "balance_time_std_s": 0.0, "cumulative_reward_mean": -971.2161590397358, "cumulative_reward_std": 59.2968235673773, "episodes": 10, "label": "step_000025000", "max_abs_theta_max_deg": 157.3226158323551, "max_abs_theta_mean_deg": 37.88292543944294, "stabilization_time_mean_s": null, "stabilization_time_std_s": null, "swing_up_success_rate_pct": 0.0, "swing_up_success_std_pct": 0.0, "swing_up_time_mean_s": null, "swing_up_time_std_s": null, "theta_guard_activation_rate_pct": 0.19478938397857318, "theta_guard_episode_rate_pct": 20.0, "theta_limit_activation_rate_pct": 20.0}
+step=26000 episode=30 buffer=26000 critic_1_loss=40.32, critic_2_loss=40.6, actor_loss=56.62, alpha_loss=0.01954, alpha=0.0294
+step=27000 episode=31 buffer=27000 critic_1_loss=61.36, critic_2_loss=61.94, actor_loss=60.87, alpha_loss=-0.006113, alpha=0.02905

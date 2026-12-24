@@ -1,0 +1,4 @@
+episode,seed,initialization_mode,steps,swing_up_success,swing_up_time_s,stabilization_time_s,balance_time_s,cumulative_reward,theta_limit_reached
+1,203609822,downward,1000,False,,,0.0,-1000.0600590705872,False
+2,203609823,downward,1000,False,,,0.0,-1000.2346950769424,False
+3,203609824,downward,1000,False,,,0.0,-1000.0661454200745,False

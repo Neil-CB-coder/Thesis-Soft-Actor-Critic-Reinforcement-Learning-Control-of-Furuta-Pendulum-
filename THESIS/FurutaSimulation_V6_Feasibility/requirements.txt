@@ -1,0 +1,4 @@
+# Full project, including the SAC integration check.
+-r requirements-validation.txt
+gymnasium
+torch

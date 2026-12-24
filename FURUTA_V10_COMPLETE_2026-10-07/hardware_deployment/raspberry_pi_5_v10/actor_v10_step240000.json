@@ -1,0 +1,19 @@
+{
+  "format": "furuta_v10_deterministic_actor_numpy_v1",
+  "policy": "single_sac",
+  "checkpoint_step": 240000,
+  "checkpoint_sha256": "b877414f350814100f3d4235eacd95e26f99a6b23992a71cb17d31650bf3a9a4",
+  "training_run_name": "furuta_sac_v9_v8_centered_170deg",
+  "state_order": [
+    "theta_over_limit",
+    "sin_alpha",
+    "cos_alpha",
+    "theta_dot_over_scale",
+    "alpha_dot_over_scale"
+  ],
+  "theta_limit_deg": 170.0,
+  "theta_velocity_scale_deg_s": 400.0,
+  "alpha_velocity_scale_deg_s": 800.0,
+  "validation_observations": 4096,
+  "validation_max_abs_error": 1.3347715139389038e-05
+}

@@ -1,0 +1,14 @@
+{
+  "selected_checkpoint": "checkpoints/step_000170000.pt",
+  "reason": "Best combined downward progress, stabilization, and evaluation safety",
+  "downward_swing_up_success_pct": 0.0,
+  "downward_closest_approach_mean_deg": 85.61143315895897,
+  "downward_closest_approach_min_deg": 85.52618078679562,
+  "downward_max_abs_theta_deg": 81.787294,
+  "downward_theta_limit_activation_pct": 0.0,
+  "upright_success_pct": 100.0,
+  "upright_balance_time_mean_s": 9.404999999999843,
+  "middle_success_pct": 50.0,
+  "middle_balance_time_mean_s": 4.586999999999924,
+  "final_checkpoint_rejected_because": "Downward closest approach regressed to 116.55 degrees"
+}

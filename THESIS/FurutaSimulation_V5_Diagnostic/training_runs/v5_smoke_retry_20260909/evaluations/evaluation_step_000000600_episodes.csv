@@ -1,0 +1,4 @@
+episode,seed,initialization_mode,steps,swing_up_success,swing_up_time_s,stabilization_time_s,balance_time_s,theta_guard_activation_pct,theta_guard_reached,max_abs_theta_deg,closest_approach_deg,mean_abs_requested_action,cumulative_reward,theta_limit_reached
+1,203609693,downward,1000,False,,,0.0,0.0,False,8.487479930602985,177.6459666511331,0.007952311795204878,47.66816504568365,False
+2,203609694,downward,1000,False,,,0.0,0.0,False,6.049982210650895,177.90024093355433,0.007781805364880711,47.79306302173577,False
+3,203609695,downward,1000,False,,,0.0,0.0,False,6.2291777730548805,177.1653262392393,0.006067183954175562,47.917434602484235,False

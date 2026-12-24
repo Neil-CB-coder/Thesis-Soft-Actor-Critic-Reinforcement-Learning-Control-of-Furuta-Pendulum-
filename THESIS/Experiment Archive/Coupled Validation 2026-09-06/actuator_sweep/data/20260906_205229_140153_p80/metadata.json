@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "profile": "p80",
+  "command": "RUN_P80",
+  "pwm": 80,
+  "pulse_start_s": 0.75,
+  "pulse_duration_s": 0.15000000000000002,
+  "firmware": "READY,ACTUATOR_SWEEP_V1,2832,-1",
+  "rest_check": {
+    "theta_mean_deg": 0.3515625,
+    "alpha_mean_deg": 179.824951171875,
+    "theta_motion_deg": 0.0,
+    "alpha_motion_deg": 0.087890625
+  },
+  "stop_reason": "COMPLETE"
+}

@@ -1,0 +1,5 @@
+.venv/
+.matplotlib/
+__pycache__/
+*.pyc
+training_runs/

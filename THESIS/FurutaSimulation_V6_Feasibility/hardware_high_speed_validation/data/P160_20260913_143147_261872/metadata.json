@@ -1,0 +1,13 @@
+{
+  "profile": "P160",
+  "command": "RUN_P160",
+  "status": "complete",
+  "firmware": "READY,HIGH_SPEED_ID_V1,2832,-1,2924,1",
+  "rest_check": {
+    "theta_mean_deg": -0.791015625,
+    "alpha_mean_deg": 180.439453125,
+    "theta_motion_deg": 0.0,
+    "alpha_motion_deg": 0.0
+  },
+  "stop_reason": "COMPLETE"
+}

@@ -1,0 +1,30 @@
+{
+  "config": {
+    "serial_port": "COM4",
+    "theta_zero_count": 2832,
+    "theta_direction": -1,
+    "alpha_down_count": 2924,
+    "alpha_raw_clockwise_sign": 1,
+    "legacy_raw_to_mujoco_sign": -1,
+    "b_alpha": 0.001543
+  },
+  "profile": "short",
+  "command": "RUN_SHORT",
+  "status": "incomplete",
+  "stop_reason": null,
+  "planned_pulses": [
+    {
+      "start_s": 0.75,
+      "duration_s": 0.2,
+      "pwm": 100
+    },
+    {
+      "start_s": 1.5,
+      "duration_s": 0.2,
+      "pwm": -100
+    }
+  ],
+  "record_seconds": 6.0,
+  "firmware": "READY,DELAY_V1,2832,-1",
+  "error": "ValueError: Return arm near zero and pendulum near down before this diagnostic."
+}

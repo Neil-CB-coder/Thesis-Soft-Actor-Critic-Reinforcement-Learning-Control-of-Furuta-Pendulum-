@@ -1,0 +1,5 @@
+{
+  "path": "C:\\Users\\Neil Christian\\Desktop\\Furuta Thesis Validation and SAC Package 2026-09-07\\SAC_SIMULATION_TRAINING\\13_V6_HARDWARE_SUPPORTED_PROJECT\\demonstrations\\cem_successful_rollouts_v1.npz",
+  "transitions": 16000,
+  "replay_size_after_import": 120000
+}

@@ -1,0 +1,280 @@
+"""Shared construction, evaluation, logging, and plotting for SAC training."""
+
+import csv
+import json
+import math
+import os
+from pathlib import Path
+import random
+
+os.environ.setdefault(
+    "MPLCONFIGDIR", str(Path(__file__).resolve().parent / ".matplotlib")
+)
+import matplotlib
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import numpy as np
+import torch
+
+from furuta_env import FurutaEnv
+from sac_agent import SACAgent
+
+
+ROOT = Path(__file__).resolve().parent
+
+
+def load_config(path):
+    path = Path(path)
+    if not path.is_absolute():
+        path = ROOT / path
+    config = json.loads(path.read_text(encoding="utf-8"))
+    required = {"run_name", "seed", "model", "environment", "agent", "training"}
+    missing = required - set(config)
+    if missing:
+        raise ValueError(f"Missing configuration keys: {sorted(missing)}")
+    if config["model"] != "validated_v2":
+        raise ValueError("SAC training requires model='validated_v2'")
+
+    training = config["training"]
+    for name in (
+        "total_steps",
+        "replay_capacity",
+        "batch_size",
+        "warmup_steps",
+        "update_after",
+        "updates_per_step",
+        "eval_interval",
+        "eval_episodes",
+        "checkpoint_interval",
+        "log_interval",
+    ):
+        if int(training[name]) <= 0:
+            raise ValueError(f"training.{name} must be positive")
+    if int(training["batch_size"]) > int(training["replay_capacity"]):
+        raise ValueError("batch_size cannot exceed replay_capacity")
+    return config
+
+
+def set_global_seeds(seed):
+    seed = int(seed)
+    random.seed(seed)
+    np.random.seed(seed)
+    torch.manual_seed(seed)
+    if torch.cuda.is_available():
+        torch.cuda.manual_seed_all(seed)
+    if hasattr(torch.backends, "cudnn"):
+        torch.backends.cudnn.deterministic = True
+        torch.backends.cudnn.benchmark = False
+
+
+def build_env(config):
+    env_config = config["environment"]
+    return FurutaEnv.validated(
+        max_episode_time=float(env_config["episode_time_s"]),
+        theta_limit=np.deg2rad(float(env_config["theta_limit_deg"])),
+        reward_weights=env_config["reward_weights"],
+        theta_limit_penalty=float(env_config["theta_limit_penalty"]),
+        initialization=env_config.get("initialization"),
+    )
+
+
+def build_agent(env, config):
+    agent_config = config["agent"]
+    return SACAgent(
+        state_dim=int(env.observation_space.shape[0]),
+        action_dim=int(env.action_space.shape[0]),
+        action_low=env.action_space.low,
+        action_high=env.action_space.high,
+        hidden_dim=int(agent_config["hidden_dim"]),
+        learning_rate=float(agent_config["learning_rate"]),
+        gamma=float(agent_config["gamma"]),
+        tau=float(agent_config["tau"]),
+        alpha_learning_rate=float(agent_config["alpha_learning_rate"]),
+    )
+
+
+def append_csv(path, row, fieldnames=None):
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fieldnames = list(fieldnames or row.keys())
+    write_header = not path.exists() or path.stat().st_size == 0
+    with path.open("a", newline="", encoding="utf-8") as stream:
+        writer = csv.DictWriter(stream, fieldnames=fieldnames)
+        if write_header:
+            writer.writeheader()
+        writer.writerow(row)
+
+
+def write_csv(path, rows, fieldnames=None):
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    rows = list(rows)
+    if not rows:
+        return
+    fieldnames = list(fieldnames or rows[0].keys())
+    with path.open("w", newline="", encoding="utf-8") as stream:
+        writer = csv.DictWriter(stream, fieldnames=fieldnames)
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def _mean_std(values):
+    values = np.asarray([value for value in values if value is not None], dtype=float)
+    if values.size == 0:
+        return None, None
+    return float(np.mean(values)), float(np.std(values, ddof=0))
+
+
+def evaluate_policy(agent, config, episodes, seed_base, output_dir, label):
+    """Run deterministic trials and save proposal-aligned metrics and traces."""
+    env = build_env(config)
+    output_dir = Path(output_dir)
+    episode_rows = []
+    step_rows = []
+
+    for episode in range(1, int(episodes) + 1):
+        state, reset_info = env.reset(
+            seed=int(seed_base) + episode,
+            options={"initialization_mode": "downward"},
+        )
+        terminated = truncated = False
+        step_number = 0
+        while not (terminated or truncated):
+            action = agent.select_action(state, evaluate=True)
+            next_state, reward, terminated, truncated, info = env.step(action)
+            step_number += 1
+            step_rows.append(
+                {
+                    "episode": episode,
+                    "step": step_number,
+                    "time_s": info["time"],
+                    "theta_rad": float(next_state[0]),
+                    "alpha_rad": float(next_state[1]),
+                    "theta_dot_rad_s": float(next_state[2]),
+                    "alpha_dot_rad_s": float(next_state[3]),
+                    "theta_deg": float(np.rad2deg(next_state[0])),
+                    "alpha_error_deg": float(np.rad2deg(info["alpha_error"])),
+                    "requested_action": info["requested_action"],
+                    "applied_action": info["applied_action"],
+                    "requested_pwm": info["requested_pwm"],
+                    "applied_pwm": info["applied_pwm"],
+                    "effective_positive_control": info["effective_positive_control"],
+                    "effective_negative_control": info["effective_negative_control"],
+                    "reward": reward,
+                    "is_upright": info["is_upright"],
+                    "is_stable": info["is_stable"],
+                    "safety_envelope_activated": info[
+                        "safety_envelope_activated"
+                    ],
+                }
+            )
+            state = next_state
+
+        metrics = info["episode_metrics"]
+        episode_rows.append(
+            {
+                "episode": episode,
+                "seed": int(seed_base) + episode,
+                "initialization_mode": reset_info["initialization_mode"],
+                "steps": step_number,
+                "swing_up_success": bool(metrics["swing_up_success"]),
+                "swing_up_time_s": metrics["swing_up_time"],
+                "stabilization_time_s": metrics["stabilization_time"],
+                "balance_time_s": metrics["balance_time"],
+                "cumulative_reward": metrics["cumulative_reward"],
+                "theta_limit_reached": bool(info["theta_limit_reached"]),
+            }
+        )
+
+    swing_times = [row["swing_up_time_s"] for row in episode_rows]
+    stabilization_times = [row["stabilization_time_s"] for row in episode_rows]
+    balance_times = [row["balance_time_s"] for row in episode_rows]
+    returns = [row["cumulative_reward"] for row in episode_rows]
+    swing_mean, swing_std = _mean_std(swing_times)
+    stabilization_mean, stabilization_std = _mean_std(stabilization_times)
+    balance_mean, balance_std = _mean_std(balance_times)
+    return_mean, return_std = _mean_std(returns)
+    successes = sum(row["swing_up_success"] for row in episode_rows)
+    success_rate = successes / int(episodes)
+
+    summary = {
+        "label": str(label),
+        "episodes": int(episodes),
+        "swing_up_success_rate_pct": 100.0 * success_rate,
+        "swing_up_success_std_pct": 100.0
+        * math.sqrt(success_rate * (1.0 - success_rate)),
+        "swing_up_time_mean_s": swing_mean,
+        "swing_up_time_std_s": swing_std,
+        "stabilization_time_mean_s": stabilization_mean,
+        "stabilization_time_std_s": stabilization_std,
+        "balance_time_mean_s": balance_mean,
+        "balance_time_std_s": balance_std,
+        "cumulative_reward_mean": return_mean,
+        "cumulative_reward_std": return_std,
+        "theta_limit_activation_rate_pct": 100.0
+        * sum(row["theta_limit_reached"] for row in episode_rows)
+        / int(episodes),
+    }
+    for name, value in summary.items():
+        if isinstance(value, float) and not math.isfinite(value):
+            raise FloatingPointError(f"Non-finite evaluation metric: {name}")
+
+    prefix = output_dir / f"evaluation_{label}"
+    write_csv(prefix.with_name(prefix.name + "_episodes.csv"), episode_rows)
+    write_csv(prefix.with_name(prefix.name + "_steps.csv"), step_rows)
+    prefix.with_name(prefix.name + "_summary.json").write_text(
+        json.dumps(summary, indent=2), encoding="utf-8"
+    )
+    return summary
+
+
+def plot_progress(episodes_csv, evaluations_csv, output_path):
+    def read_rows(path):
+        path = Path(path)
+        if not path.exists() or path.stat().st_size == 0:
+            return []
+        with path.open(newline="", encoding="utf-8") as stream:
+            return list(csv.DictReader(stream))
+
+    episodes = read_rows(episodes_csv)
+    evaluations = read_rows(evaluations_csv)
+    fig, axes = plt.subplots(2, 2, figsize=(11, 7), constrained_layout=True)
+
+    if episodes:
+        x = [int(row["global_step"]) for row in episodes]
+        axes[0, 0].plot(
+            x, [float(row["cumulative_reward"]) for row in episodes], marker="o"
+        )
+        axes[0, 1].plot(
+            x, [float(row["balance_time_s"]) for row in episodes], marker="o"
+        )
+    axes[0, 0].set(title="Training episode return", xlabel="Environment step")
+    axes[0, 1].set(title="Training balance time", xlabel="Environment step", ylabel="s")
+
+    if evaluations:
+        x_eval = [int(row["global_step"]) for row in evaluations]
+        axes[1, 0].plot(
+            x_eval,
+            [float(row["swing_up_success_rate_pct"]) for row in evaluations],
+            marker="o",
+        )
+        axes[1, 1].plot(
+            x_eval,
+            [float(row["cumulative_reward_mean"]) for row in evaluations],
+            marker="o",
+        )
+    axes[1, 0].set(
+        title="Deterministic swing-up success",
+        xlabel="Environment step",
+        ylabel="%",
+        ylim=(-2, 102),
+    )
+    axes[1, 1].set(title="Deterministic mean return", xlabel="Environment step")
+    for axis in axes.flat:
+        axis.grid(alpha=0.3)
+
+    output_path = Path(output_path)
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    fig.savefig(output_path, dpi=160)
+    plt.close(fig)

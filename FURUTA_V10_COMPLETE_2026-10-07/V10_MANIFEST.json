@@ -1,0 +1,27 @@
+{
+  "policy_version": "V10",
+  "created_date": "2026-10-07",
+  "controller_type": "single_sac_no_runtime_hybrid",
+  "selected_checkpoint_step": 240000,
+  "completed_training_steps": 270000,
+  "selected_checkpoint": "training_config/v10_selected_step240000.pt",
+  "exported_actor": "hardware_deployment/raspberry_pi_5_v10/actor_v10_step240000.npz",
+  "source_training_run": "furuta_sac_v9_v8_centered_170deg",
+  "simulation_model": "hardware_supported_v3",
+  "observation_dimension": 5,
+  "simulation_theta_limit_deg": 170.0,
+  "simulation_theta_guard_deg": 140.0,
+  "hardware_firmware_id": "V8_SAC_HW_ENVELOPE_V2",
+  "hardware_firmware_changed": false,
+  "selection_basis": {
+    "evaluation_episodes_per_mode": 10,
+    "downward_swing_up_success_rate_pct": 100.0,
+    "downward_swing_up_time_mean_s": 2.38,
+    "downward_balance_time_mean_s": 5.642,
+    "downward_stabilization_time_mean_s": 8.966,
+    "upright_balance_time_mean_s": 7.146,
+    "middle_balance_time_mean_s": 5.984,
+    "theta_guard_activation_rate_pct": 0.0,
+    "theta_limit_activation_rate_pct": 0.0
+  }
+}

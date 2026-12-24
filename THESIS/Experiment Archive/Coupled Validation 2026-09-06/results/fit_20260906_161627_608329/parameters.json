@@ -1,0 +1,44 @@
+{
+  "K_tau": 0.3115440197541326,
+  "b_theta": 0.07748832021730753,
+  "b_alpha": 0.001543,
+  "converged": true,
+  "cost": 0.036350920210129894,
+  "jacobian_condition": 8.862218762919214,
+  "at_search_boundary": false,
+  "fit_files": [
+    "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\data\\20260906_161110_448602_short\\trial.csv",
+    "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\data\\20260906_161249_173934_reference\\trial.csv"
+  ],
+  "fit_sha256": [
+    "abd384d66c0ad10e73b4793f84d7a32cf71ae326c3257c81a968f01a9c7007b0",
+    "e54aa18f3d2167fc84590754796013d41f6345dbc64d679b9a6d37b08291a12f"
+  ],
+  "model_status": "CANDIDATE, not validated",
+  "searches": [
+    {
+      "parameters": [
+        0.31155318476649674,
+        0.07749058621624347
+      ],
+      "cost": 0.03635092026716944,
+      "success": true
+    },
+    {
+      "parameters": [
+        0.311562511196959,
+        0.07749289214081148
+      ],
+      "cost": 0.03635092034154077,
+      "success": true
+    },
+    {
+      "parameters": [
+        0.3115440197541326,
+        0.07748832021730753
+      ],
+      "cost": 0.036350920210129894,
+      "success": true
+    }
+  ]
+}

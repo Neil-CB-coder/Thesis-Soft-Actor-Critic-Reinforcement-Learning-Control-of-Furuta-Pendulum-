@@ -1,0 +1,32 @@
+{
+  "firmware": "FINAL_VALIDATION_V1",
+  "input": [
+    {
+      "start_s": 0.75,
+      "duration_s": 0.2,
+      "pwm": -80
+    },
+    {
+      "start_s": 2.0,
+      "duration_s": 0.2,
+      "pwm": 80
+    }
+  ],
+  "predicted_theta_min_deg": -18.970151837143067,
+  "predicted_theta_max_deg": 5.833714336365805e-14,
+  "predicted_alpha_min_deg": 170.30274375997078,
+  "predicted_alpha_max_deg": 189.673838060677,
+  "predicted_peak_theta_speed_deg_s": 78.90058356544985,
+  "predicted_peak_alpha_speed_deg_s": 84.86442491191511,
+  "predicted_final_theta_shift_deg": -3.900092927350937,
+  "firmware_theta_cutoff_deg": 30.0,
+  "thresholds_frozen_before_collection": {
+    "theta_rmse_deg": 2.0,
+    "alpha_rmse_deg": 3.0,
+    "theta_dot_rmse_deg_s": 12.0,
+    "alpha_dot_rmse_deg_s": 25.0,
+    "final_theta_shift_error_deg": 2.0
+  },
+  "model_sha256": "dc8d01067b874901facf4bf34e3095142446536295738c38efc816e789ac8713",
+  "parameters_sha256": "a6949a1f03b2de02a4d6049a86dc4ec6671105af65fcaaefd552db8d30b492ab"
+}

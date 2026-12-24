@@ -1,0 +1,74 @@
+{
+  "K_tau_positive": 0.37896030668538866,
+  "K_tau_negative": 0.611368740065451,
+  "b_theta": 0.08098189632763014,
+  "b_alpha": 0.001543,
+  "positive_deadzone_pwm": 46.77578256952094,
+  "negative_deadzone_pwm": 65.74697072478489,
+  "converged": true,
+  "cost": 0.09715176574586969,
+  "jacobian_condition": 38.72091056639587,
+  "at_search_boundary": false,
+  "model_status": "DEVELOPMENT MODEL; no unused validation trial",
+  "fit_files": [
+    "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\data\\20260906_161110_448602_short\\trial.csv",
+    "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\data\\20260906_161249_173934_reference\\trial.csv",
+    "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\data\\20260906_161418_834337_long\\trial.csv",
+    "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\final_validation\\data\\final_20260906_202842_707635\\trial.csv",
+    "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\actuator_sweep\\data\\20260906_204044_001148_p60\\trial.csv",
+    "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\actuator_sweep\\data\\20260906_204504_031655_n60\\trial.csv",
+    "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\actuator_sweep\\data\\20260906_205025_774478_n60\\trial.csv",
+    "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\actuator_sweep\\data\\20260906_205229_140153_p80\\trial.csv",
+    "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\actuator_sweep\\data\\20260906_205354_310413_n80\\trial.csv",
+    "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\actuator_sweep\\data\\20260906_205553_095285_p100\\trial.csv",
+    "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\actuator_sweep\\data\\20260906_205709_412897_n100\\trial.csv"
+  ],
+  "fit_sha256": [
+    "abd384d66c0ad10e73b4793f84d7a32cf71ae326c3257c81a968f01a9c7007b0",
+    "e54aa18f3d2167fc84590754796013d41f6345dbc64d679b9a6d37b08291a12f",
+    "cdf447b6c2aa032b788e9521cf2320d4e68fc1ed4039226ca21ce451ea5fa584",
+    "eb2acb1060093e8bae1533fdf3efb985c5a8e03a46ce4de88aa4b28af338d7f4",
+    "703b8b6cc6e2702e0cf7bf39bfb38cb44ee302a64ec4cc2ebababa70940d3142",
+    "35684e019c4371bc00531c556d533a48a9bcbe16b9b195acde79721101d83fcc",
+    "95c577b2116600798b07b04847a4ba2343369c9dcc5f1ce844dd73a8edbdb5bc",
+    "cb2fa7ca038752fd0d14bd0652ef498d770b7ada46380830835647a9cd315d0c",
+    "485a6cd8713d0accfa6db1901132314f9de061c7ff688c7e30140a5c71220d9b",
+    "de5c744da0fec3a636998e1418d8c2fcb45ddf41e16db1435feff7ff85985f0b",
+    "d2417f8eddb26e4f07f85d35e966b7a669b81c6ea9fa5530141e5cc74322636e"
+  ],
+  "searches": [
+    {
+      "parameters": [
+        0.3763460580062703,
+        0.5094190529549887,
+        0.08277955321486681,
+        45.93368820720646,
+        59.62894506692155
+      ],
+      "cost": 0.10621899532026652,
+      "success": true
+    },
+    {
+      "parameters": [
+        0.3762895485957275,
+        0.5093461697054897,
+        0.08276800179156342,
+        45.93320080243477,
+        59.62890019627018
+      ],
+      "cost": 0.10621899490211462,
+      "success": true
+    },
+    {
+      "parameters": [
+        0.37896030668538866,
+        0.611368740065451,
+        0.08098189632763014,
+        46.77578256952094,
+        65.74697072478489
+      ],
+      "cost": 0.09715176574586969,
+      "success": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "command": "RUN_FINAL_V2",
+  "model_sha256": "d7a6699190d95622931ad5909d21fc16ab184cc1fed7a5aee2999a55eba8493d",
+  "parameters_sha256": "956364a0a19dee5b3bdba77bc1cd6b0950815d966d844d73250bc2e19ae50a5d",
+  "actuator_map_sha256": "b5fb81c6be06ec7be2e55c52973b05aa212f068acdfc868c1a5607c82d98601d",
+  "simulator_code_sha256": "8f42daeb4ca884b86f093b6d02c762da465ae27bc01c016a1cbc63d47281ad3c",
+  "firmware": "READY,FINAL_VALIDATION_V2,2832,-1",
+  "rest_check": {
+    "theta_mean_deg": 1.7578125,
+    "alpha_mean_deg": 179.384765625,
+    "theta_motion_deg": 0.0,
+    "alpha_motion_deg": 0.0
+  },
+  "stop_reason": "COMPLETE"
+}

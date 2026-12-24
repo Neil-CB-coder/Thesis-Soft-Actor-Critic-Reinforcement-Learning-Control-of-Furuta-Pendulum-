@@ -1,0 +1,3 @@
+global_step,label,episodes,swing_up_success_rate_pct,swing_up_success_std_pct,swing_up_time_mean_s,swing_up_time_std_s,stabilization_time_mean_s,stabilization_time_std_s,balance_time_mean_s,balance_time_std_s,cumulative_reward_mean,cumulative_reward_std,theta_limit_activation_rate_pct
+600,step_000000600,3,0.0,0.0,,,,,0.0,0.0,-1000.2013340791067,0.447075590072019,0.0
+1200,step_000001200,3,0.0,0.0,,,,,0.0,0.0,-1000.3249153693517,0.4207194634464075,0.0

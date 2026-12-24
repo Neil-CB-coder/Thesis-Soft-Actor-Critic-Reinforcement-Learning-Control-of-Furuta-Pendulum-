@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "profile": "n100",
+  "command": "RUN_N100",
+  "pwm": -100,
+  "pulse_start_s": 0.75,
+  "pulse_duration_s": 0.15000000000000002,
+  "firmware": "READY,ACTUATOR_SWEEP_V1,2832,-1",
+  "rest_check": {
+    "theta_mean_deg": -0.884033203125,
+    "alpha_mean_deg": 179.912109375,
+    "theta_motion_deg": 0.08789062499999989,
+    "alpha_motion_deg": 0.0
+  },
+  "stop_reason": "COMPLETE"
+}

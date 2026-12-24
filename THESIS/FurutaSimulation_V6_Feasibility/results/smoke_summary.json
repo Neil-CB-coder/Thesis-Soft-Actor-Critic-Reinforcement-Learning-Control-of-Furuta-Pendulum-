@@ -1,0 +1,23 @@
+{
+  "label": "smoke",
+  "parameter_scales": {
+    "theta_damping": 1.0,
+    "alpha_damping": 1.0,
+    "theta_stiffness": 1.0,
+    "motor_torque": 1.0
+  },
+  "segment_time_requested_s": 0.25,
+  "steps_per_segment": 25,
+  "actions": [
+    1.0,
+    -1.0,
+    -1.0,
+    0.2805262423611222
+  ],
+  "objective": 0.5402536977944951,
+  "closest_approach_deg": 96.50754719847785,
+  "max_abs_theta_deg": 102.25446836612659,
+  "mean_abs_action": 0.8201315605902799,
+  "reached_upright": false,
+  "terminated_at_limit": false
+}

@@ -1,0 +1,109 @@
+{
+  "purpose": "model development after failed final validation; not validation data",
+  "repeat_counts": {
+    "p60": 1,
+    "p80": 1,
+    "p100": 1,
+    "n60": 2,
+    "n80": 1,
+    "n100": 1
+  },
+  "trials": [
+    {
+      "profile": "n100",
+      "pwm": -100,
+      "input_area_s": -0.05883450980392159,
+      "powered_theta_change_deg": -5.537109374999999,
+      "total_theta_shift_deg": -10.4572265625,
+      "direction_aligned_total_shift_deg": 10.4572265625,
+      "peak_theta_speed_deg_s": 72.09924866260408,
+      "peak_alpha_speed_deg_s": 81.17806794602755,
+      "peak_alpha_departure_from_down_deg": 7.558593750000006,
+      "file": "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\actuator_sweep\\data\\20260906_205709_412897_n100\\trial.csv"
+    },
+    {
+      "profile": "n80",
+      "pwm": -80,
+      "input_area_s": -0.047070117647058846,
+      "powered_theta_change_deg": -3.33984375,
+      "total_theta_shift_deg": -5.800781249999999,
+      "direction_aligned_total_shift_deg": 5.800781249999999,
+      "peak_theta_speed_deg_s": 43.058767059425,
+      "peak_alpha_speed_deg_s": 47.990857747460836,
+      "peak_alpha_departure_from_down_deg": 3.955078125000009,
+      "file": "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\actuator_sweep\\data\\20260906_205354_310413_n80\\trial.csv"
+    },
+    {
+      "profile": "n60",
+      "pwm": -60,
+      "input_area_s": -0.035301647058823535,
+      "powered_theta_change_deg": -0.615234375,
+      "total_theta_shift_deg": -0.5273437499999999,
+      "direction_aligned_total_shift_deg": 0.5273437499999999,
+      "peak_theta_speed_deg_s": 7.75295461199964,
+      "peak_alpha_speed_deg_s": 8.159039125796436,
+      "peak_alpha_departure_from_down_deg": 0.6152343749999883,
+      "file": "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\actuator_sweep\\data\\20260906_204504_031655_n60\\trial.csv"
+    },
+    {
+      "profile": "n60",
+      "pwm": -60,
+      "input_area_s": -0.03530070588235295,
+      "powered_theta_change_deg": 0.0,
+      "total_theta_shift_deg": 0.0,
+      "direction_aligned_total_shift_deg": -0.0,
+      "peak_theta_speed_deg_s": 4.235456299321692e-15,
+      "peak_alpha_speed_deg_s": 2.133063865151874,
+      "peak_alpha_departure_from_down_deg": 0.17578124999999303,
+      "file": "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\actuator_sweep\\data\\20260906_205025_774478_n60\\trial.csv"
+    },
+    {
+      "profile": "p60",
+      "pwm": 60,
+      "input_area_s": 0.03530635294117646,
+      "powered_theta_change_deg": 1.0546875,
+      "total_theta_shift_deg": 2.724609375,
+      "direction_aligned_total_shift_deg": 2.724609375,
+      "peak_theta_speed_deg_s": 21.1520151727621,
+      "peak_alpha_speed_deg_s": 20.27694858236367,
+      "peak_alpha_departure_from_down_deg": 1.3183593750000113,
+      "file": "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\actuator_sweep\\data\\20260906_204044_001148_p60\\trial.csv"
+    },
+    {
+      "profile": "p80",
+      "pwm": 80,
+      "input_area_s": 0.0470663529411765,
+      "powered_theta_change_deg": 3.2519531249999996,
+      "total_theta_shift_deg": 6.328125000000001,
+      "direction_aligned_total_shift_deg": 6.328125000000001,
+      "peak_theta_speed_deg_s": 42.66314060442681,
+      "peak_alpha_speed_deg_s": 43.49548927320628,
+      "peak_alpha_departure_from_down_deg": 3.8671874999999996,
+      "file": "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\actuator_sweep\\data\\20260906_205229_140153_p80\\trial.csv"
+    },
+    {
+      "profile": "p100",
+      "pwm": 100,
+      "input_area_s": 0.05884235294117645,
+      "powered_theta_change_deg": 6.152343750000001,
+      "total_theta_shift_deg": 11.513671874999998,
+      "direction_aligned_total_shift_deg": 11.513671874999998,
+      "peak_theta_speed_deg_s": 70.06008625425392,
+      "peak_alpha_speed_deg_s": 77.1431673692919,
+      "peak_alpha_departure_from_down_deg": 7.734374999999999,
+      "file": "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\actuator_sweep\\data\\20260906_205553_095285_p100\\trial.csv"
+    }
+  ],
+  "positive": {
+    "slope_deg_per_pwm": 0.21972656249999994,
+    "intercept_deg": -10.722656249999991,
+    "estimated_deadzone_pwm": 48.79999999999997,
+    "r_squared": 0.9893153937475268
+  },
+  "negative": {
+    "slope_deg_per_pwm": 0.25684037642045443,
+    "intercept_deg": -15.066690340909076,
+    "estimated_deadzone_pwm": 58.661689220718586,
+    "r_squared": 0.9961553550908891
+  }
+}

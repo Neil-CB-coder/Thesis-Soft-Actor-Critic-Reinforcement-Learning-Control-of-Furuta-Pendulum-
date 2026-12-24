@@ -1,0 +1,2 @@
+global_step,episode,initialization_mode,episode_steps,termination_reason,swing_up_success,swing_up_time_s,stabilization_time_s,balance_time_s,theta_guard_activation_pct,theta_guard_reached,max_abs_theta_deg,closest_approach_deg,mean_abs_requested_action,cumulative_reward
+121000,127,downward,1000,time_limit,False,,,0.0,0.0,False,51.033363478205224,112.08704477073687,0.5210827589596156,156.90574835208022

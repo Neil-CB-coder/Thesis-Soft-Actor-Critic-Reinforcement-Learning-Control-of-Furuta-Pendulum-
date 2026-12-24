@@ -1,0 +1,13 @@
+{
+  "profile": "N140",
+  "command": "RUN_N140",
+  "status": "complete",
+  "firmware": "READY,HIGH_SPEED_ID_V1,2832,-1,2924,1",
+  "rest_check": {
+    "theta_mean_deg": 0.3134765625,
+    "alpha_mean_deg": 179.915771484375,
+    "theta_motion_deg": 0.087890625,
+    "alpha_motion_deg": 0.087890625
+  },
+  "stop_reason": "COMPLETE"
+}

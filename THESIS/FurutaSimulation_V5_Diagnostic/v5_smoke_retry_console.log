@@ -1,0 +1,42 @@
+Run directory: C:\Users\Neil Christian\Desktop\THESIS\FurutaSimulation_V5_Diagnostic\training_runs\v5_smoke_retry_20260909
+Device: cpu
+Steps: 0 -> 1200
+Environment: validated V2, theta limit +/-155.0 deg
+step=100 episode=1 buffer=100 updates=pending
+step=200 episode=1 buffer=200 critic_1_loss=0.613, critic_2_loss=0.6834, actor_loss=-1.806, alpha_loss=-0.01817, alpha=0.989
+step=300 episode=1 buffer=300 critic_1_loss=0.09444, critic_2_loss=0.09789, actor_loss=-2.282, alpha_loss=-0.06163, alpha=0.9637
+step=400 episode=1 buffer=400 critic_1_loss=0.04517, critic_2_loss=0.04719, actor_loss=-2.532, alpha_loss=-0.1122, alpha=0.9352
+step=500 episode=1 buffer=500 critic_1_loss=0.03209, critic_2_loss=0.0347, actor_loss=-2.787, alpha_loss=-0.1627, alpha=0.9076
+step=600 episode=1 buffer=600 critic_1_loss=0.02636, critic_2_loss=0.02892, actor_loss=-3.055, alpha_loss=-0.2129, alpha=0.8807
+Evaluation: {"balance_time_mean_s": 0.0, "balance_time_std_s": 0.0, "closest_approach_mean_deg": 177.57051127464226, "closest_approach_min_deg": 177.1653262392393, "cumulative_reward_mean": 47.792887556634554, "cumulative_reward_std": 0.10176394606438056, "episodes": 3, "initialization_mode": "downward", "label": "step_000000600", "max_abs_theta_max_deg": 8.487479930602985, "max_abs_theta_mean_deg": 6.9222133047695875, "mean_abs_requested_action": 0.0072671003714203835, "stabilization_time_mean_s": null, "stabilization_time_std_s": null, "swing_up_success_rate_pct": 0.0, "swing_up_success_std_pct": 0.0, "swing_up_time_mean_s": null, "swing_up_time_std_s": null, "theta_guard_activation_rate_pct": 0.0, "theta_guard_episode_rate_pct": 0.0, "theta_limit_activation_rate_pct": 0.0}
+step=700 episode=1 buffer=700 critic_1_loss=0.01997, critic_2_loss=0.02205, actor_loss=-3.329, alpha_loss=-0.2638, alpha=0.8547
+step=800 episode=1 buffer=800 critic_1_loss=0.01684, critic_2_loss=0.01857, actor_loss=-3.569, alpha_loss=-0.3144, alpha=0.8294
+step=900 episode=1 buffer=900 critic_1_loss=0.01642, critic_2_loss=0.01808, actor_loss=-3.858, alpha_loss=-0.3648, alpha=0.8049
+step=1000 episode=2 buffer=1000 critic_1_loss=0.01374, critic_2_loss=0.01496, actor_loss=-4.088, alpha_loss=-0.4152, alpha=0.7811
+step=1100 episode=2 buffer=1100 critic_1_loss=0.01344, critic_2_loss=0.01431, actor_loss=-4.385, alpha_loss=-0.4656, alpha=0.758
+step=1200 episode=2 buffer=1200 critic_1_loss=0.0138, critic_2_loss=0.0144, actor_loss=-4.643, alpha_loss=-0.5163, alpha=0.7356
+Evaluation: {"balance_time_mean_s": 0.0, "balance_time_std_s": 0.0, "closest_approach_mean_deg": 176.45224082951162, "closest_approach_min_deg": 175.0634174844379, "cumulative_reward_mean": 48.15601440277474, "cumulative_reward_std": 0.5430011975238886, "episodes": 3, "initialization_mode": "downward", "label": "step_000001200", "max_abs_theta_max_deg": 8.04340749775179, "max_abs_theta_mean_deg": 5.349337848200794, "mean_abs_requested_action": 0.015547742292284965, "stabilization_time_mean_s": null, "stabilization_time_std_s": null, "swing_up_success_rate_pct": 0.0, "swing_up_success_std_pct": 0.0, "swing_up_time_mean_s": null, "swing_up_time_std_s": null, "theta_guard_activation_rate_pct": 0.0, "theta_guard_episode_rate_pct": 0.0, "theta_limit_activation_rate_pct": 0.0}
+Training complete.
+{
+  "label": "final_step_000001200",
+  "initialization_mode": "downward",
+  "episodes": 3,
+  "swing_up_success_rate_pct": 0.0,
+  "swing_up_success_std_pct": 0.0,
+  "swing_up_time_mean_s": null,
+  "swing_up_time_std_s": null,
+  "stabilization_time_mean_s": null,
+  "stabilization_time_std_s": null,
+  "balance_time_mean_s": 0.0,
+  "balance_time_std_s": 0.0,
+  "cumulative_reward_mean": 48.38001530162484,
+  "cumulative_reward_std": 0.46869324596945533,
+  "theta_limit_activation_rate_pct": 0.0,
+  "theta_guard_activation_rate_pct": 0.0,
+  "theta_guard_episode_rate_pct": 0.0,
+  "max_abs_theta_mean_deg": 6.173219883027866,
+  "max_abs_theta_max_deg": 7.507305949797489,
+  "closest_approach_mean_deg": 175.34798137909843,
+  "closest_approach_min_deg": 172.77509920680853,
+  "mean_abs_requested_action": 0.015642929224142184
+}

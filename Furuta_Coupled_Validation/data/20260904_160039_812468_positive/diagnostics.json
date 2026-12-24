@@ -1,0 +1,27 @@
+[
+  {
+    "file": "C:\\Users\\Neil Christian\\Desktop\\Furuta_Coupled_Validation\\data\\20260904_160039_812468_positive\\trial.csv",
+    "profile": "positive",
+    "samples": 499,
+    "initial_theta_deg": 0.3515625,
+    "initial_alpha_deg": 179.560546875,
+    "initial_peak_speed_deg_s": [
+      4.0828155380529205e-15,
+      1.6284439969093206e-12
+    ],
+    "net_theta_shift_deg": 17.578125,
+    "final_theta_speed_deg_s": 1.9019664526628077e-13,
+    "peak_theta_speed_deg_s": 86.35017396867597,
+    "peak_alpha_speed_deg_s": 99.58246872661346,
+    "pulses": [
+      {
+        "start_s": 0.7402,
+        "end_s": 0.94022,
+        "normalized_input_area_s": 0.07843921568627449,
+        "powered_theta_change_deg": 10.458984375,
+        "coast_theta_change_deg": 7.119140625,
+        "peak_theta_speed_deg_s": 86.35017396867597
+      }
+    ]
+  }
+]

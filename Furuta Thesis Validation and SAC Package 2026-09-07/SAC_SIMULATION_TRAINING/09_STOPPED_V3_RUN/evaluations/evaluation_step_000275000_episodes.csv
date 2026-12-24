@@ -1,0 +1,11 @@
+episode,seed,initialization_mode,steps,swing_up_success,swing_up_time_s,stabilization_time_s,balance_time_s,cumulative_reward,theta_limit_reached
+1,203884072,downward,53,False,,,0.0,-193.6011289358139,True
+2,203884073,downward,53,False,,,0.0,-193.92299836874008,True
+3,203884074,downward,54,False,,,0.0,-194.50124102830887,True
+4,203884075,downward,52,False,,,0.0,-192.96956378221512,True
+5,203884076,downward,49,False,,,0.0,-190.76830863952637,True
+6,203884077,downward,50,False,,,0.0,-191.58425110578537,True
+7,203884078,downward,53,False,,,0.0,-193.94949799776077,True
+8,203884079,downward,51,False,,,0.0,-192.56887501478195,True
+9,203884080,downward,51,False,,,0.0,-192.58611279726028,True
+10,203884081,downward,49,False,,,0.0,-190.9967304468155,True

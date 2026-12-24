@@ -1,0 +1,11 @@
+STM32F103C8T6 + RASPBERRY PI 5 MIGRATION
+
+Pin map locked because the replacement board has not yet been wired:
+- DRV8871 IN1 PA0; IN2 PA1
+- TCA9548A SCL PB6; SDA PB7
+- Raspberry Pi UART: STM32 PA9 TX, PA10 RX
+- Programming: ST-Link SWD using PA13 SWDIO and PA14 SWCLK
+
+The STM32 firmware and Raspberry Pi 5 actor package are now present. The old
+Arduino Nano firmware is retained only as an archive and must not be uploaded.
+See WIRING_STM32_RPI5.md and raspberry_pi_5/README_RPI5.md before wiring.

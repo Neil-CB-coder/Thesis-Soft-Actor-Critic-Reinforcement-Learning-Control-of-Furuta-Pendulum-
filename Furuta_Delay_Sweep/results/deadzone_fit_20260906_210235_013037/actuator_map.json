@@ -1,0 +1,11 @@
+{
+  "input": "normalized PWM command",
+  "positive": "max((255*u-positive_deadzone_pwm)/(255-positive_deadzone_pwm), 0)",
+  "negative": "min((255*u+negative_deadzone_pwm)/(255-negative_deadzone_pwm), 0)",
+  "parameters": {
+    "positive_deadzone_pwm": 46.77578256952094,
+    "negative_deadzone_pwm": 65.74697072478489,
+    "K_tau_positive": 0.37896030668538866,
+    "K_tau_negative": 0.611368740065451
+  }
+}

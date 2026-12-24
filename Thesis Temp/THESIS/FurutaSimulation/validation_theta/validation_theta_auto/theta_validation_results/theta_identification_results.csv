@@ -1,0 +1,7 @@
+parameter,value,unit
+effective_torque_gain,0.18579283307906852,N*m per normalized input
+theta_damping,0.3185514508953225,N*m*s/rad
+theta_rmse,0.013149450362481059,rad
+theta_rmse,0.7534080086869351,deg
+theta_dot_rmse,0.07711482606126666,rad/s
+theta_dot_rmse,4.4183540711960285,deg/s

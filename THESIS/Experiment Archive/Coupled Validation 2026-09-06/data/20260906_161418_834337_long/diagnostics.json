@@ -1,0 +1,51 @@
+[
+  {
+    "file": "C:\\Users\\Neil Christian\\Desktop\\Furuta_Delay_Sweep\\data\\20260906_161418_834337_long\\trial.csv",
+    "profile": "long",
+    "samples": 599,
+    "initial_theta_deg": 1.142578125,
+    "initial_alpha_deg": 179.296875,
+    "initial_peak_speed_deg_s": [
+      1.2722218725854067e-14,
+      4.393652168349934
+    ],
+    "end_of_record_theta_shift_deg": -3.8671874999999996,
+    "final_theta_speed_deg_s": 2.313897253155324e-14,
+    "peak_theta_speed_deg_s": 96.34823249562425,
+    "peak_alpha_speed_deg_s": 113.9619275192014,
+    "pulses": [
+      {
+        "start_s": 0.740224,
+        "end_s": 0.940268,
+        "normalized_input_area_s": 0.07844862745098038,
+        "powered_theta_change_deg": 9.667968749999998,
+        "coast_theta_change_deg": 7.646484375000001,
+        "peak_theta_speed_deg_s": 87.5644546096504
+      },
+      {
+        "start_s": 2.490688,
+        "end_s": 2.690708,
+        "normalized_input_area_s": -0.07843921568627446,
+        "powered_theta_change_deg": -11.07421875,
+        "coast_theta_change_deg": -10.107421875,
+        "peak_theta_speed_deg_s": 96.34823249562425
+      }
+    ],
+    "second_pulse_state": {
+      "time_s": 2.490688,
+      "theta_deg": 18.45703125,
+      "alpha_deg": 179.47265625,
+      "theta_dot_deg_s": -1.9577271090329066e-13,
+      "alpha_dot_deg_s": 14.935571168188872,
+      "velocity_method": "linear slope of five samples strictly before second pulse"
+    },
+    "common_post_pulse_window": {
+      "start_s": 5.190708,
+      "end_s": 5.690708,
+      "theta_shift_deg": -3.8671874999999996,
+      "peak_theta_speed_deg_s": 1.7113831922590818e-14,
+      "peak_alpha_speed_deg_s": 9.321613573043558e-10
+    },
+    "net_theta_shift_deg": -3.8671874999999996
+  }
+]

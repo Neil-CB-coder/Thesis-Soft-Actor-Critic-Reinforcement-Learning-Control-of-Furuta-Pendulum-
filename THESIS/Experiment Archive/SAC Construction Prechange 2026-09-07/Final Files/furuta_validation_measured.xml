@@ -1,0 +1,163 @@
+<mujoco model="furuta_validation_measured">
+
+  <!--
+    Preliminary measured-parameter validation model.
+
+    Rotating arm:
+      mass                = 0.2804 kg
+      total length        = 0.310 m
+      theta-to-alpha      = 0.245 m
+
+    Pendulum:
+      mass                = 0.0200 kg
+      total length        = 0.294 m
+      pivot-to-COM        = 0.147 m
+
+    The STL files below are used only for visualization.
+    Explicit <inertial> elements control the validation dynamics.
+  -->
+
+  <compiler meshdir="meshes"
+            angle="radian"
+            autolimits="true"
+            inertiafromgeom="auto"/>
+
+  <option timestep="0.002"
+          gravity="0 0 -9.81"/>
+
+  <asset>
+
+    <mesh name="base"
+          file="Furuta_Base.stl"
+          scale="0.001 0.001 0.001"/>
+
+    <!--
+      Updated rotating-arm STL:
+        - exported about a local theta frame
+        - physical arm extends toward -X in the STL
+        - visual mesh is rotated 180 deg about Z so the pendulum
+          remains on +X, preserving the existing MuJoCo convention
+        - Z translation restores the CAD assembly height
+    -->
+    <mesh name="arm"
+          file="Furuta_RotArm.stl"
+          scale="0.001 0.001 0.001"/>
+
+    <!--
+      Updated pendulum STL:
+        - pivot center is at approximately (0, 0, 280) mm
+        - refpos moves that pivot to the pendulum body origin
+    -->
+    <mesh name="pendulum"
+          file="Furuta_Pendulum.stl"
+          scale="0.001 0.001 0.001"
+          refpos="0 0 280"/>
+
+  </asset>
+
+
+  <worldbody>
+
+    <body name="base"
+          pos="0 0 0">
+
+      <geom type="mesh"
+            mesh="base"
+            contype="0"
+            conaffinity="0"/>
+
+
+      <body name="arm"
+            pos="0 0 0">
+
+        <joint name="theta"
+               type="hinge"
+               axis="0 0 1"
+               damping="0.318551"/>
+
+        <!--
+          Preliminary uniform-arm inertial model.
+          Dynamics remain independent of the visual STL transform.
+        -->
+        <inertial
+            pos="0.090000 0 0"
+            mass="0.280400"
+            diaginertia="0.000001000 0.002245537 0.002245537"/>
+
+        <!--
+          Updated arm STL visual alignment:
+            pos  = +379.141 mm in Z
+            quat = 180 deg about +Z
+        -->
+        <geom type="mesh"
+              mesh="arm"
+              pos="0 0 0.379141"
+              quat="0 0 0 1"
+              contype="0"
+              conaffinity="0"/>
+
+
+        <!--
+          Measured theta-pivot to alpha-pivot distance = 0.245 m.
+
+          The alpha-pivot height is retained from the assembled CAD
+          reference and aligns with the updated arm after the visual
+          Z translation above.
+        -->
+        <body name="pendulum"
+              pos="0.245000 0.0000969 0.4060917">
+
+          <joint name="alpha"
+                 type="hinge"
+                 axis="1 0 0"
+                 damping="0.001543"/>
+
+          <!--
+            Uniform pendulum rod:
+              L = 0.294 m
+              m = 0.020 kg
+              COM = L/2 = 0.147 m below alpha pivot
+
+            I_COM = (1/12)mL^2
+                  = 0.000144060 kg*m^2
+          -->
+          <inertial
+              pos="0 0 -0.147000"
+              mass="0.020000"
+              diaginertia="0.000144060 0.000144060 0.000000100"/>
+
+          <!--
+            The new pendulum STL's pivot feature is oriented along
+            its local Y axis. Rotate the visual mesh -90 deg about Z
+            so it aligns with the MuJoCo alpha hinge axis (+X).
+          -->
+          <geom type="mesh"
+                mesh="pendulum"
+                quat="0.707106781 0 0 -0.707106781"
+                contype="0"
+                conaffinity="0"/>
+
+        </body>
+
+      </body>
+
+    </body>
+
+  </worldbody>
+
+
+  <actuator>
+
+    <!--
+      Torque-style MuJoCo motor.
+      Hardware PWM must not be interpreted directly as joint torque
+      until actuator mapping is identified.
+    -->
+    <motor name="arm_motor"
+           joint="theta"
+           gear="0.185793"
+           ctrlrange="-1 1"/>
+
+  </actuator>
+
+</mujoco>

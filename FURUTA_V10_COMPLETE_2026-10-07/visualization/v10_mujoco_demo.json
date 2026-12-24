@@ -1,0 +1,12 @@
+{
+  "checkpoint": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\FURUTA_V10_COMPLETE_2026-10-07\\training_archive\\v10_centered_170deg_270k_full\\checkpoints\\step_000240000.pt",
+  "checkpoint_step": 240000,
+  "output": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\single_sac_recalibration\\artifacts\\v10_mujoco_demo.webp",
+  "frames": 251,
+  "fps": 20,
+  "swing_up_success": true,
+  "swing_up_time_s": 2.409999999999956,
+  "balance_time_s": 5.099999999999936,
+  "max_abs_theta_deg": 88.72950535658576,
+  "theta_limit_reached": false
+}

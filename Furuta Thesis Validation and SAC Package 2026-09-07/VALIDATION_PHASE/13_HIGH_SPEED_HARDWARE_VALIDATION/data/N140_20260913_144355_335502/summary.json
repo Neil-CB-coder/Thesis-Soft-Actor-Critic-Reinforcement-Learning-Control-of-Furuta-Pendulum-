@@ -1,0 +1,16 @@
+{
+  "profile": "N140",
+  "stop_reason": "COMPLETE",
+  "complete": true,
+  "rest_check": {
+    "theta_mean_deg": 0.3134765625,
+    "alpha_mean_deg": 179.915771484375,
+    "theta_motion_deg": 0.087890625,
+    "alpha_motion_deg": 0.087890625
+  },
+  "max_abs_theta_deg": 19.423828125,
+  "peak_abs_theta_dot_deg_s": 116.00968233712548,
+  "peak_abs_alpha_dot_deg_s": 123.85765712274836,
+  "final_theta_deg": -19.072265625,
+  "samples": 399
+}

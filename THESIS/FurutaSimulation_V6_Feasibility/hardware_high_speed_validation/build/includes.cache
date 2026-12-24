@@ -1,0 +1,182 @@
+[
+  {
+    "added_include_path": "C:\\Users\\Neil Christian\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino"
+  },
+  {
+    "added_include_path": "C:\\Users\\Neil Christian\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\eightanaloginputs"
+  },
+  {
+    "compile": {
+      "source_path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\FurutaSimulation_V6_Feasibility\\hardware_high_speed_validation\\build\\sketch\\firmware.ino.cpp",
+      "object_path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\FurutaSimulation_V6_Feasibility\\hardware_high_speed_validation\\build\\sketch\\firmware.ino.cpp.o",
+      "depfile_path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\FurutaSimulation_V6_Feasibility\\hardware_high_speed_validation\\build\\sketch\\firmware.ino.cpp.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\Neil Christian\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
+        "-c",
+        "-g",
+        "-Os",
+        "-w",
+        "-std=gnu++11",
+        "-fpermissive",
+        "-fno-exceptions",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-fno-threadsafe-statics",
+        "-Wno-error=narrowing",
+        "-flto",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-mmcu=atmega328p",
+        "-DF_CPU=16000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_AVR_NANO",
+        "-DARDUINO_ARCH_AVR",
+        "-IC:\\Users\\Neil Christian\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
+        "-IC:\\Users\\Neil Christian\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\eightanaloginputs",
+        "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\FurutaSimulation_V6_Feasibility\\hardware_high_speed_validation\\build\\sketch\\firmware.ino.cpp",
+        "-o",
+        "nul"
+      ]
+    }
+  },
+  {
+    "missing_include_h": "Wire.h"
+  },
+  {
+    "added_include_path": "C:\\Users\\Neil Christian\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\libraries\\Wire\\src"
+  },
+  {
+    "compile": {
+      "source_path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\FurutaSimulation_V6_Feasibility\\hardware_high_speed_validation\\build\\sketch\\firmware.ino.cpp",
+      "object_path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\FurutaSimulation_V6_Feasibility\\hardware_high_speed_validation\\build\\sketch\\firmware.ino.cpp.o",
+      "depfile_path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\FurutaSimulation_V6_Feasibility\\hardware_high_speed_validation\\build\\sketch\\firmware.ino.cpp.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\Neil Christian\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
+        "-c",
+        "-g",
+        "-Os",
+        "-w",
+        "-std=gnu++11",
+        "-fpermissive",
+        "-fno-exceptions",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-fno-threadsafe-statics",
+        "-Wno-error=narrowing",
+        "-flto",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-mmcu=atmega328p",
+        "-DF_CPU=16000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_AVR_NANO",
+        "-DARDUINO_ARCH_AVR",
+        "-IC:\\Users\\Neil Christian\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
+        "-IC:\\Users\\Neil Christian\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\eightanaloginputs",
+        "-IC:\\Users\\Neil Christian\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\libraries\\Wire\\src",
+        "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\FurutaSimulation_V6_Feasibility\\hardware_high_speed_validation\\build\\sketch\\firmware.ino.cpp",
+        "-o",
+        "nul"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  },
+  {
+    "compile": {
+      "source_path": "C:\\Users\\Neil Christian\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\libraries\\Wire\\src\\Wire.cpp",
+      "object_path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\FurutaSimulation_V6_Feasibility\\hardware_high_speed_validation\\build\\libraries\\Wire\\Wire.cpp.o",
+      "depfile_path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\FurutaSimulation_V6_Feasibility\\hardware_high_speed_validation\\build\\libraries\\Wire\\Wire.cpp.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\Neil Christian\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
+        "-c",
+        "-g",
+        "-Os",
+        "-w",
+        "-std=gnu++11",
+        "-fpermissive",
+        "-fno-exceptions",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-fno-threadsafe-statics",
+        "-Wno-error=narrowing",
+        "-flto",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-mmcu=atmega328p",
+        "-DF_CPU=16000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_AVR_NANO",
+        "-DARDUINO_ARCH_AVR",
+        "-IC:\\Users\\Neil Christian\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
+        "-IC:\\Users\\Neil Christian\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\eightanaloginputs",
+        "-IC:\\Users\\Neil Christian\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\libraries\\Wire\\src",
+        "C:\\Users\\Neil Christian\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\libraries\\Wire\\src\\Wire.cpp",
+        "-o",
+        "nul"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  },
+  {
+    "compile": {
+      "source_path": "C:\\Users\\Neil Christian\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\libraries\\Wire\\src\\utility\\twi.c",
+      "object_path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\FurutaSimulation_V6_Feasibility\\hardware_high_speed_validation\\build\\libraries\\Wire\\utility\\twi.c.o",
+      "depfile_path": "C:\\Users\\Neil Christian\\Documents\\Codex\\2026-09-03\\i-w\\FurutaSimulation_V6_Feasibility\\hardware_high_speed_validation\\build\\libraries\\Wire\\utility\\twi.c.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\Neil Christian\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
+        "-c",
+        "-g",
+        "-Os",
+        "-w",
+        "-std=gnu++11",
+        "-fpermissive",
+        "-fno-exceptions",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-fno-threadsafe-statics",
+        "-Wno-error=narrowing",
+        "-flto",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-mmcu=atmega328p",
+        "-DF_CPU=16000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_AVR_NANO",
+        "-DARDUINO_ARCH_AVR",
+        "-IC:\\Users\\Neil Christian\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
+        "-IC:\\Users\\Neil Christian\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\eightanaloginputs",
+        "-IC:\\Users\\Neil Christian\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\libraries\\Wire\\src",
+        "C:\\Users\\Neil Christian\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\libraries\\Wire\\src\\utility\\twi.c",
+        "-o",
+        "nul"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  }
+]

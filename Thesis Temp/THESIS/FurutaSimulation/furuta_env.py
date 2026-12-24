@@ -1,0 +1,225 @@
+import gymnasium as gym
+import mujoco
+import numpy as np
+
+
+class FurutaEnv(gym.Env):
+    def __init__(self, xml_path="furuta.xml"):
+        # MuJoCo model and simulation data
+        self.model = mujoco.MjModel.from_xml_path(xml_path)
+        self.data = mujoco.MjData(self.model)
+
+        # Timing
+        self.frame_skip = 5
+        self.physics_dt = self.model.opt.timestep
+        self.control_dt = self.physics_dt * self.frame_skip
+
+        # Temporary development limits; replace after hardware commissioning
+        self.max_episode_time = 10.0  # seconds
+        self.temp_theta_limit = np.deg2rad(30)
+
+        # Evaluation thresholds from the proposal
+        self.upright_angle = np.deg2rad(10)
+        self.stable_alpha_dot = np.deg2rad(20)
+
+        # State: [theta, alpha, theta_dot, alpha_dot]
+        self.observation_space = gym.spaces.Box(
+            low=-np.inf,
+            high=np.inf,
+            shape=(4,),
+            dtype=np.float32,
+        )
+
+        # Read actuator limits directly from the MuJoCo model
+        action_low = self.model.actuator_ctrlrange[0, 0]
+        action_high = self.model.actuator_ctrlrange[0, 1]
+
+        self.action_space = gym.spaces.Box(
+            low=np.array([action_low], dtype=np.float32),
+            high=np.array([action_high], dtype=np.float32),
+            dtype=np.float32,
+        )
+
+    def get_state(self):
+        theta = self.data.qpos[0]
+
+        # Thesis convention: alpha = 0 means upright.
+        # Keep alpha continuous instead of wrapping at +/- pi.
+        alpha = self.data.qpos[1] - np.pi
+
+        theta_dot = self.data.qvel[0]
+        alpha_dot = self.data.qvel[1]
+
+        return np.array(
+            [theta, alpha, theta_dot, alpha_dot],
+            dtype=np.float32,
+        )
+
+    def reset(self, seed=None, options=None):
+        super().reset(seed=seed)
+
+        # Reset MuJoCo state
+        mujoco.mj_resetData(self.model, self.data)
+
+        # Episode tracking
+        self.has_swung_up = False
+        self.swing_up_time = None
+        self.stable_start_time = None
+        self.stabilization_time = None
+        self.balance_time = 0.0
+        self.episode_reward = 0.0
+        self.episode_metrics = None
+
+        # Temporary randomized initial conditions
+        theta = self.np_random.uniform(
+            low=np.deg2rad(-10),
+            high=np.deg2rad(10),
+        )
+
+        alpha_thesis = self.np_random.uniform(
+            low=np.deg2rad(170),
+            high=np.deg2rad(190),
+        )
+
+        theta_dot = self.np_random.uniform(
+            low=np.deg2rad(-5),
+            high=np.deg2rad(5),
+        )
+
+        alpha_dot = self.np_random.uniform(
+            low=np.deg2rad(-5),
+            high=np.deg2rad(5),
+        )
+
+        # Convert thesis alpha back to the MuJoCo raw joint coordinate
+        raw_alpha = alpha_thesis + np.pi
+
+        self.data.qpos[0] = theta
+        self.data.qpos[1] = raw_alpha
+        self.data.qvel[0] = theta_dot
+        self.data.qvel[1] = alpha_dot
+
+        mujoco.mj_forward(self.model, self.data)
+
+        observation = self.get_state()
+        info = {}
+
+        return observation, info
+
+    def step(self, action):
+        # Clip the requested action to the MuJoCo actuator limits
+        action_value = float(
+            np.clip(
+                action[0],
+                self.action_space.low[0],
+                self.action_space.high[0],
+            )
+        )
+
+        # Apply one control action for one controller interval
+        self.data.ctrl[0] = action_value
+        for _ in range(self.frame_skip):
+            mujoco.mj_step(self.model, self.data)
+
+        observation = self.get_state()
+
+        alpha = observation[1]
+        alpha_dot = observation[3]
+        alpha_error = self.angle_to_upright(alpha)
+
+        is_upright = abs(alpha_error) <= self.upright_angle
+        is_stable = (
+            abs(alpha_error) <= self.upright_angle
+            and abs(alpha_dot) <= self.stable_alpha_dot
+        )
+
+        # Track current uninterrupted stable period and accumulated balance time
+        if is_stable:
+            if self.stable_start_time is None:
+                self.stable_start_time = self.data.time
+            self.balance_time += self.control_dt
+        else:
+            self.stable_start_time = None
+
+        # Record the first entry into the upright zone
+        if is_upright and not self.has_swung_up:
+            self.has_swung_up = True
+            self.swing_up_time = self.data.time
+
+        # Reward and cumulative episode return
+        reward = self.compute_reward(observation, action_value)
+        self.episode_reward += reward
+
+        # Temporary episode-ending conditions
+        terminated = bool(abs(observation[0]) >= self.temp_theta_limit)
+        truncated = bool(self.data.time >= self.max_episode_time)
+        episode_done = terminated or truncated
+
+        # Finalize trial-level metrics only when the episode ends
+        if episode_done:
+            if is_stable:
+                self.stabilization_time = self.stable_start_time
+            else:
+                self.stabilization_time = None
+
+            swing_up_success = self.has_swung_up
+
+            self.episode_metrics = {
+                "swing_up_success": swing_up_success,
+                "swing_up_time": self.swing_up_time,
+                "stabilization_time": self.stabilization_time,
+                "balance_time": self.balance_time,
+                "cumulative_reward": self.episode_reward,
+            }
+        else:
+            swing_up_success = None
+
+        info = {
+            "time": self.data.time,
+            "applied_action": action_value,
+            "theta_limit_reached": bool(
+                abs(observation[0]) >= self.temp_theta_limit
+            ),
+            "is_upright": bool(is_upright),
+            "is_stable": bool(is_stable),
+            "alpha_error": float(alpha_error),
+            "has_swung_up": self.has_swung_up,
+            "swing_up_time": self.swing_up_time,
+            "stable_start_time": self.stable_start_time,
+            "stabilization_time": self.stabilization_time,
+            "balance_time": self.balance_time,
+            "swing_up_success": swing_up_success,
+            "episode_reward": self.episode_reward,
+            "episode_metrics": self.episode_metrics,
+        }
+
+        return observation, reward, terminated, truncated, info
+
+    def compute_reward(self, state, action_value):
+        theta = state[0]
+        alpha = state[1]
+        theta_dot = state[2]
+        alpha_dot = state[3]
+
+        # Temporary reward weights; tune during implementation
+        w1 = 1.0
+        w2 = 0.1
+        w3 = 0.01
+        w4 = 0.01
+        w5 = 0.01
+
+        reward = (
+            w1 * np.cos(alpha)
+            - w2 * theta**2
+            - w3 * theta_dot**2
+            - w4 * alpha_dot**2
+            - w5 * action_value**2
+        )
+
+        return float(reward)
+
+    def angle_to_upright(self, alpha):
+        return np.arctan2(
+            np.sin(alpha),
+            np.cos(alpha),
+        )

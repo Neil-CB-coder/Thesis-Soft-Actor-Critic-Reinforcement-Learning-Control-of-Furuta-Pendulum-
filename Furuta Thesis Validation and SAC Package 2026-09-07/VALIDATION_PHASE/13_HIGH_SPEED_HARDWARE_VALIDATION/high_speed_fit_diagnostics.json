@@ -1,0 +1,120 @@
+{
+  "baseline": {
+    "motor_torque": 1.0,
+    "theta_damping": 1.0,
+    "alpha_damping": 1.0,
+    "theta_stiffness": 1.0
+  },
+  "fitted": {
+    "motor_torque": 1.0500000000000003,
+    "theta_damping": 0.8,
+    "alpha_damping": 1.8,
+    "theta_stiffness": 1.0
+  },
+  "trials": {
+    "N120": {
+      "baseline": {
+        "theta_rmse_deg": 4.752490947858701,
+        "alpha_rmse_deg": 6.49555498921711,
+        "theta_dot_rmse_deg_s": 6.36327840149239,
+        "alpha_dot_rmse_deg_s": 51.331013115418294,
+        "measured_max_abs_theta_deg": 18.45703125,
+        "predicted_max_abs_theta_deg": 14.480305671691895,
+        "measured_peak_abs_theta_dot_deg_s": 97.07301504816658,
+        "predicted_peak_abs_theta_dot_deg_s": 88.45604705810547,
+        "measured_peak_abs_alpha_dot_deg_s": 107.93436259138502,
+        "predicted_peak_abs_alpha_dot_deg_s": 77.65435028076172
+      },
+      "fitted": {
+        "theta_rmse_deg": 3.0213831142221688,
+        "alpha_rmse_deg": 6.064662217744024,
+        "theta_dot_rmse_deg_s": 4.9473506542145635,
+        "alpha_dot_rmse_deg_s": 48.1324136714065,
+        "measured_max_abs_theta_deg": 18.45703125,
+        "predicted_max_abs_theta_deg": 18.373783111572266,
+        "measured_peak_abs_theta_dot_deg_s": 97.07301504816658,
+        "predicted_peak_abs_theta_dot_deg_s": 101.07315063476562,
+        "measured_peak_abs_alpha_dot_deg_s": 107.93436259138502,
+        "predicted_peak_abs_alpha_dot_deg_s": 78.30827331542969
+      }
+    },
+    "N140": {
+      "baseline": {
+        "theta_rmse_deg": 5.609387172947668,
+        "alpha_rmse_deg": 7.580088480155967,
+        "theta_dot_rmse_deg_s": 8.18056907137819,
+        "alpha_dot_rmse_deg_s": 60.468167162771984,
+        "measured_max_abs_theta_deg": 19.423828125,
+        "predicted_max_abs_theta_deg": 15.037214279174805,
+        "measured_peak_abs_theta_dot_deg_s": 115.93568308791157,
+        "predicted_peak_abs_theta_dot_deg_s": 107.34270477294922,
+        "measured_peak_abs_alpha_dot_deg_s": 123.74023047300761,
+        "predicted_peak_abs_alpha_dot_deg_s": 103.20201873779297
+      },
+      "fitted": {
+        "theta_rmse_deg": 3.63936498668269,
+        "alpha_rmse_deg": 7.0613573337017685,
+        "theta_dot_rmse_deg_s": 6.581413200164768,
+        "alpha_dot_rmse_deg_s": 56.69366601343599,
+        "measured_max_abs_theta_deg": 19.423828125,
+        "predicted_max_abs_theta_deg": 19.37337875366211,
+        "measured_peak_abs_theta_dot_deg_s": 115.93568308791157,
+        "predicted_peak_abs_theta_dot_deg_s": 121.10838317871094,
+        "measured_peak_abs_alpha_dot_deg_s": 123.74023047300761,
+        "predicted_peak_abs_alpha_dot_deg_s": 104.43566131591797
+      }
+    },
+    "P120": {
+      "baseline": {
+        "theta_rmse_deg": 2.921255601321137,
+        "alpha_rmse_deg": 5.735416250767891,
+        "theta_dot_rmse_deg_s": 6.267523810913229,
+        "alpha_dot_rmse_deg_s": 47.743784087580885,
+        "measured_max_abs_theta_deg": 15.205078125,
+        "predicted_max_abs_theta_deg": 13.891044616699219,
+        "measured_peak_abs_theta_dot_deg_s": 97.11974836661848,
+        "predicted_peak_abs_theta_dot_deg_s": 86.7847900390625,
+        "measured_peak_abs_alpha_dot_deg_s": 102.64739220892652,
+        "predicted_peak_abs_alpha_dot_deg_s": 76.73908233642578
+      },
+      "fitted": {
+        "theta_rmse_deg": 1.893492411585344,
+        "alpha_rmse_deg": 5.294960025035021,
+        "theta_dot_rmse_deg_s": 5.798932972367403,
+        "alpha_dot_rmse_deg_s": 44.6409389711033,
+        "measured_max_abs_theta_deg": 15.205078125,
+        "predicted_max_abs_theta_deg": 17.730749130249023,
+        "measured_peak_abs_theta_dot_deg_s": 97.11974836661848,
+        "predicted_peak_abs_theta_dot_deg_s": 99.24989318847656,
+        "measured_peak_abs_alpha_dot_deg_s": 102.64739220892652,
+        "predicted_peak_abs_alpha_dot_deg_s": 77.22789764404297
+      }
+    },
+    "P160": {
+      "baseline": {
+        "theta_rmse_deg": 7.799352583942371,
+        "alpha_rmse_deg": 9.209523218325314,
+        "theta_dot_rmse_deg_s": 9.372747040993755,
+        "alpha_dot_rmse_deg_s": 73.4234515839703,
+        "measured_max_abs_theta_deg": 23.203125,
+        "predicted_max_abs_theta_deg": 17.131559371948242,
+        "measured_peak_abs_theta_dot_deg_s": 143.29316617756405,
+        "predicted_peak_abs_theta_dot_deg_s": 124.35784912109375,
+        "measured_peak_abs_alpha_dot_deg_s": 147.6058514086449,
+        "predicted_peak_abs_alpha_dot_deg_s": 119.32057189941406
+      },
+      "fitted": {
+        "theta_rmse_deg": 5.456829301888625,
+        "alpha_rmse_deg": 8.593393938460121,
+        "theta_dot_rmse_deg_s": 7.232507556212681,
+        "alpha_dot_rmse_deg_s": 68.99351146810963,
+        "measured_max_abs_theta_deg": 23.203125,
+        "predicted_max_abs_theta_deg": 22.161235809326172,
+        "measured_peak_abs_theta_dot_deg_s": 143.29316617756405,
+        "predicted_peak_abs_theta_dot_deg_s": 140.25904846191406,
+        "measured_peak_abs_alpha_dot_deg_s": 147.6058514086449,
+        "predicted_peak_abs_alpha_dot_deg_s": 120.86245727539062
+      }
+    }
+  }
+}

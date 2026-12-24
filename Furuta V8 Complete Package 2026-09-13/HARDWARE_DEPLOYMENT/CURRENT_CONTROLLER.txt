@@ -1,0 +1,5 @@
+ACTIVE CONTROLLER: Arduino Nano
+
+The Nano is the selected final low-level controller for encoder acquisition, PWM, and safety interlocks.
+The Raspberry Pi 5 runs SAC inference and the future online-learning process.
+Use WIRING_NANO_RPI5.md. STM32 files remain archived as an alternative implementation.

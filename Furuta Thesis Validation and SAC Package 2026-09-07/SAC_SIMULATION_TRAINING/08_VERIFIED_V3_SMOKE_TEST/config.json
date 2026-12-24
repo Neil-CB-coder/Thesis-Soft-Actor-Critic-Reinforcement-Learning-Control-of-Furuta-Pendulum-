@@ -1,0 +1,90 @@
+{
+  "run_name": "furuta_sac_curriculum_v3_smoke",
+  "seed": 202609071,
+  "model": "validated_v2",
+  "environment": {
+    "episode_time_s": 10.0,
+    "theta_limit_deg": 155.0,
+    "theta_limit_penalty": 150.0,
+    "reward_weights": {
+      "upright": 1.0,
+      "theta": 0.02,
+      "theta_dot": 0.001,
+      "alpha_dot": 0.0002,
+      "action": 0.001
+    },
+    "initialization": {
+      "theta_deg": [
+        -10.0,
+        10.0
+      ],
+      "theta_dot_deg_s": [
+        -5.0,
+        5.0
+      ],
+      "alpha_dot_deg_s": [
+        -5.0,
+        5.0
+      ],
+      "alpha_ranges_deg": {
+        "downward": [
+          170.0,
+          190.0
+        ],
+        "uniform": [
+          -180.0,
+          180.0
+        ],
+        "upright": [
+          -15.0,
+          15.0
+        ]
+      },
+      "curriculum": [
+        {
+          "until_progress": 0.25,
+          "probabilities": {
+            "downward": 0.2,
+            "uniform": 0.4,
+            "upright": 0.4
+          }
+        },
+        {
+          "until_progress": 0.6,
+          "probabilities": {
+            "downward": 0.4,
+            "uniform": 0.4,
+            "upright": 0.2
+          }
+        },
+        {
+          "until_progress": 1.0,
+          "probabilities": {
+            "downward": 0.7,
+            "uniform": 0.2,
+            "upright": 0.1
+          }
+        }
+      ]
+    }
+  },
+  "agent": {
+    "hidden_dim": 256,
+    "learning_rate": 0.0003,
+    "alpha_learning_rate": 0.0003,
+    "gamma": 0.998,
+    "tau": 0.005
+  },
+  "training": {
+    "total_steps": 1500,
+    "replay_capacity": 5000,
+    "batch_size": 64,
+    "warmup_steps": 200,
+    "update_after": 200,
+    "updates_per_step": 1,
+    "eval_interval": 750,
+    "eval_episodes": 3,
+    "checkpoint_interval": 750,
+    "log_interval": 250
+  }
+}

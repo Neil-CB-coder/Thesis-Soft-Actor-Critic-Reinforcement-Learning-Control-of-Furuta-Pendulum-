@@ -1,0 +1,2 @@
+profile,second_start_s,theta_before_deg,alpha_before_deg,theta_dot_before_deg_s,alpha_dot_before_deg_s,matched_window_theta_shift_deg,matched_window_peak_theta_speed_deg_s,matched_window_peak_alpha_speed_deg_s
+reference,1.990476,20.302734375,181.318359375,-2.5166097498992103e-13,-37.78551546256049,-3.6035156249999996,3.876054975516877e-15,0.23658118422548471

@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "command": "RUN_FINAL",
+  "model_sha256": "dc8d01067b874901facf4bf34e3095142446536295738c38efc816e789ac8713",
+  "parameters_sha256": "a6949a1f03b2de02a4d6049a86dc4ec6671105af65fcaaefd552db8d30b492ab",
+  "firmware": "READY,FINAL_VALIDATION_V1,2832,-1",
+  "rest_check": {
+    "theta_mean_deg": 0.263671875,
+    "alpha_mean_deg": 179.823486328125,
+    "theta_motion_deg": 0.0,
+    "alpha_motion_deg": 0.087890625
+  },
+  "stop_reason": "COMPLETE"
+}

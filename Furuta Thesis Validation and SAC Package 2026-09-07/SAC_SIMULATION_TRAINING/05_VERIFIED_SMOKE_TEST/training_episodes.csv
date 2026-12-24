@@ -1,0 +1,2 @@
+global_step,episode,episode_steps,termination_reason,swing_up_success,swing_up_time_s,stabilization_time_s,balance_time_s,cumulative_reward
+1000,1,1000,time_limit,False,,,0.0,-1007.9262247681618

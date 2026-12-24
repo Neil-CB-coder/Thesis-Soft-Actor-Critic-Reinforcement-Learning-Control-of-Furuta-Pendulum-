@@ -1,0 +1,17 @@
+{
+  "status": "diagnostic_fit_only",
+  "trial_files": [
+    "C:\\Users\\Neil Christian\\Desktop\\THESIS\\FurutaSimulation_V6_Feasibility\\hardware_high_speed_validation\\data\\N120_20260913_142730_637819\\trial.csv",
+    "C:\\Users\\Neil Christian\\Desktop\\THESIS\\FurutaSimulation_V6_Feasibility\\hardware_high_speed_validation\\data\\N140_20260913_144355_335502\\trial.csv",
+    "C:\\Users\\Neil Christian\\Desktop\\THESIS\\FurutaSimulation_V6_Feasibility\\hardware_high_speed_validation\\data\\P120_20260913_142459_132680\\trial.csv",
+    "C:\\Users\\Neil Christian\\Desktop\\THESIS\\FurutaSimulation_V6_Feasibility\\hardware_high_speed_validation\\data\\P160_20260913_143147_261872\\trial.csv"
+  ],
+  "motor_torque_scale": 1.0500000000000003,
+  "theta_damping_scale": 0.8,
+  "alpha_damping_scale": 1.8,
+  "cost": 7.427407280229847,
+  "evaluations": 500,
+  "success": true,
+  "at_bound": true,
+  "note": "Revalidation is required before replacing the frozen XML."
+}
